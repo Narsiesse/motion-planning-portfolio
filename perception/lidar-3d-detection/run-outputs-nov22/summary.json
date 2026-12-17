@@ -1,0 +1,29 @@
+{
+  "session": "LiDAR 3D object detection - pretrained PointPillars (ONNX) on one KITTI frame",
+  "detector": "PointPillars, OpenPCDet-trained KITTI checkpoint exported to ONNX by NVIDIA's CUDA-PointPillars project; run with ONNX Runtime - nothing trained in this notebook",
+  "data": "MMDetection3D demo frame 000008.bin (KITTI, Velodyne HDL-64E), pinned at repo tag v1.4.0",
+  "data_sha256": "3b9de6cc966534900f6a1bdc93b21772e47a334eb2ef18082021956520d902d1",
+  "model_sha256": "b48eada794191301b1255a327542b772152fd9a9364b2c7c184e11e58bcbf517",
+  "model_repair": "Published graph repaired for a standard runtime: ReduceMax keepdims list->int; PPScatterPlugin replaced by standard-op scatter (spill-row ScatterND). All original weight tensors verified byte-identical before/after.",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "n_points": 17238,
+  "n_voxels": 3947,
+  "score_threshold": 0.3,
+  "candidates_at_decode_threshold": 262,
+  "after_nms": 24,
+  "kept_detections": 11,
+  "per_class_kept": {
+    "Car": 10,
+    "Pedestrian": 1,
+    "Cyclist": 0
+  },
+  "versions": {
+    "python": "3.13.18",
+    "onnxruntime": "1.32.0",
+    "onnx": "1.23.2",
+    "numpy": "2.4.6"
+  },
+  "honest_scope": "Counts and plots for ONE frame; no accuracy metric is computed or claimed (the demo frame ships without labels)"
+}

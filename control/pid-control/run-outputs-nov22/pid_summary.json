@@ -1,0 +1,61 @@
+{
+  "session": "PID control - follow the path, tune one knob at a time",
+  "project": "Programme map row 6 - PID control project",
+  "plant": {
+    "model": "kinematic bicycle",
+    "speed_mps": 8.0,
+    "wheelbase_m": 2.7,
+    "dt_s": 0.05,
+    "max_steer_rad": 0.5,
+    "steer_bias_rad": 0.015,
+    "note": "bias is in the plant only; the controller cannot see it"
+  },
+  "reference_path": "y_ref(x) = 1.75*(tanh((x-50)/10) - tanh((x-120)/10)) - smooth double lane change, 3.5 m over and back, x 0..200 m",
+  "ground_truth": "the reference path itself - error is measured, not estimated",
+  "error_definition": "cross-track error e = y - y_ref(x), metres",
+  "stages": [
+    {
+      "setting": "Kp=0.08, Ki=0, Kd=0",
+      "change_made": "first setting - P only",
+      "prediction": "rough tracking; lag/overshoot on the swings; a lingering offset from the steering bias",
+      "rmse_m": 0.6751,
+      "max_abs_m": 1.753,
+      "tail_abs_m": 0.4553
+    },
+    {
+      "setting": "Kp=0.08, Ki=0, Kd=0.08",
+      "change_made": "added D only (Kp unchanged)",
+      "prediction": "swings shrink, RMSE and max down; a steady offset remains - D has little to say when the error barely changes",
+      "rmse_m": 0.241,
+      "max_abs_m": 0.5324,
+      "tail_abs_m": 0.1894
+    },
+    {
+      "setting": "Kp=0.08, Ki=0.01, Kd=0.08",
+      "change_made": "added I only (Kp, Kd unchanged)",
+      "prediction": "tail error falls hard as the integral cancels the bias; RMSE improves only modestly",
+      "rmse_m": 0.1853,
+      "max_abs_m": 0.4619,
+      "tail_abs_m": 0.0258
+    },
+    {
+      "setting": "Kp=1.20, Ki=0, Kd=0",
+      "change_made": "P multiplied by 15 (deliberately bad)",
+      "prediction": "oscillation - each correction overshoots into a bigger opposite error; worse than Stage 1",
+      "rmse_m": 4.6292,
+      "max_abs_m": 10.3858,
+      "tail_abs_m": 5.9581
+    }
+  ],
+  "reading": {
+    "stage1_to_2": "adding D: judge on RMSE and max error",
+    "stage2_to_3": "adding I: judge on tail (last 5 s) error first",
+    "stage4": "deliberately bad Kp=1.20 - oscillation, measured"
+  },
+  "limits": [
+    "fixed speed",
+    "no sensor noise (D unfiltered)",
+    "vertical-gap error, exact only for gentle slopes",
+    "no tyre slip, steering lag, or changing disturbances"
+  ]
+}

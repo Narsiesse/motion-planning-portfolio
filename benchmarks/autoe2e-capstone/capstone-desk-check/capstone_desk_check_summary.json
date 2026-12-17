@@ -1,0 +1,67 @@
+{
+  "check": "AutoE2E capstone desk machinery check",
+  "notebook": "autoe2e-capstone.ipynb",
+  "all_ok": true,
+  "results": {
+    "notebook_fresh": {
+      "ok": true,
+      "detail": "34 cells, 22 code, no stored outputs, no execution counts"
+    },
+    "cells_parse": {
+      "ok": true,
+      "detail": "all code cells parse"
+    },
+    "repair_embed_byte_identical": {
+      "ok": true,
+      "detail": "embedded 12271 chars vs staged 12271 chars"
+    },
+    "repair_script_parses": {
+      "ok": true,
+      "detail": "staged repair script parses"
+    },
+    "aggregator_embed_byte_identical": {
+      "ok": true,
+      "detail": "common-code cell == capstone_aggregate.py"
+    },
+    "census_embed_matches": {
+      "ok": true,
+      "detail": "embedded census: 117 partitions, 11035 samples"
+    },
+    "constants_on_record": {
+      "ok": true,
+      "detail": "all on-record constants present"
+    },
+    "D1_identity_real_metrics": {
+      "ok": true,
+      "detail": "single-partition pooling of the real 110-sample stateful metrics returns ADE@3s 0.41203834197737954 (input 0.41203834197737954)"
+    },
+    "D2_synthetic_split_exact": {
+      "ok": true,
+      "detail": "pooled ADE@3s 0.3181818181818182 vs hand-computed 0.3181818181818182"
+    },
+    "D2_bev_available_refused": {
+      "ok": true,
+      "detail": "pooling refuses a BEV-available partition, as designed"
+    },
+    "D3_validate_outcomes": {
+      "ok": true,
+      "detail": "part-aa: True (verified); part-bb: False (unparseable output file: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)); part-cc: False (metrics sample_count 25 != census 30); part-dd: False (metrics file missing)"
+    },
+    "D3_partial_aggregation_labelled": {
+      "ok": true,
+      "detail": "status PARTIAL, finished 1/4 units, role labelled interim"
+    },
+    "D3_zip_restore_still_valid": {
+      "ok": true,
+      "detail": "restored unit validates: verified"
+    },
+    "eval_template_generates_parseable_script": {
+      "ok": true,
+      "detail": "write_partition_eval produced a fully substituted, parseable script"
+    },
+    "probe_template_parses": {
+      "ok": true,
+      "detail": "substituted probe script parses"
+    }
+  }
+}

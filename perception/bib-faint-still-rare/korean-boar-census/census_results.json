@@ -1,0 +1,170 @@
+{
+ "korean_wild_dataset_test": {
+  "total_files_on_disk": 3009,
+  "total_bytes_on_disk": 536812820,
+  "per_split": {
+   "train": {
+    "images": 800,
+    "label_txts": 800,
+    "jsons": 800
+   },
+   "validation": {
+    "images": 200,
+    "label_txts": 200,
+    "jsons": 200
+   }
+  },
+  "pairing": {
+   "train": {
+    "img_no_txt": 0,
+    "txt_no_img": 0,
+    "img_no_json": 0,
+    "json_no_img": 0
+   },
+   "validation": {
+    "img_no_txt": 0,
+    "txt_no_img": 0,
+    "img_no_json": 0,
+    "json_no_img": 0
+   }
+  },
+  "yolo": {
+   "boxes": 1000,
+   "class_counts": {
+    "0": 1000
+   },
+   "bad_lines": 0,
+   "out_of_range_boxes": 0,
+   "empty_label_files": 0
+  },
+  "box_area_frac": {
+   "n": 1000,
+   "lt1pct": 0,
+   "lt5pct": 646,
+   "median": 0.040203847203125004,
+   "min": 0.011153144290123445,
+   "max": 0.3723278204089507
+  },
+  "jsons": {
+   "parse_failures": 0,
+   "day_counts": {
+    "night": 1000
+   },
+   "type_counts": {
+    "IR": 1000
+   },
+   "category_counts": {
+    "inermis": 1006,
+    "pygargus": 2
+   },
+   "annotations": 1008,
+   "bbox_out_of_bounds": 0,
+   "licence_field_counts": {
+    "Attribution-NonCommercial-ShareAlike License": 1000
+   },
+   "dims_from_json": {
+    "(1920, 1080)": 1000
+   }
+  },
+  "metadata": {
+   "raw_lines": 1001,
+   "records": 1001,
+   "parse_failures": 0,
+   "boxes": 1000,
+   "class_counts": {
+    "0": 1000
+   },
+   "literal_path_join": 1000,
+   "basename_join": 1000,
+   "duplicate_filenames": 0
+  },
+  "dims_pil": {
+   "(1920, 1080)": 1000
+  },
+  "dims_pil_failures": [],
+  "pil_sample": {
+   "sampled": 40,
+   "ok": 40,
+   "failures": []
+  }
+ },
+ "mesdwaeji-1": {
+  "total_files_on_disk": 777,
+  "total_bytes_on_disk": 56551868,
+  "licence_files_present": [],
+  "per_split": {
+   "train": {
+    "images": 267,
+    "label_txts": 267
+   },
+   "val": {
+    "images": 76,
+    "label_txts": 76
+   },
+   "test": {
+    "images": 44,
+    "label_txts": 44
+   }
+  },
+  "pairing": {
+   "train": {
+    "img_no_txt": 0,
+    "txt_no_img": 0
+   },
+   "val": {
+    "img_no_txt": 0,
+    "txt_no_img": 0
+   },
+   "test": {
+    "img_no_txt": 0,
+    "txt_no_img": 0
+   }
+  },
+  "yolo": {
+   "boxes": 758,
+   "class_counts": {
+    "0": 700,
+    "1": 58
+   },
+   "bad_lines": 0,
+   "out_of_range_boxes": 0,
+   "empty_label_files": 0,
+   "images_with_wild_boar": 385,
+   "images_with_Animal": 43,
+   "boar_boxes_with_same_image_Animal_twin_IoU>=0.9": 9,
+   "boxes_per_image_median": 1
+  },
+  "boar_box_area_frac": {
+   "n": 700,
+   "lt1pct": 2,
+   "lt5pct": 98,
+   "median": 0.177744468008,
+   "min": 0.006123046875,
+   "max": 0.994532112893
+  },
+  "animal_box_area_frac": {
+   "n": 58,
+   "lt1pct": 0,
+   "lt5pct": 4,
+   "median": 0.28530710772,
+   "min": 0.018546709709,
+   "max": 0.9419054186579999
+  },
+  "dims_pil": {
+   "(640, 640)": 387
+  },
+  "dims_pil_failures": [],
+  "pil_sample": {
+   "sampled": 40,
+   "ok": 40,
+   "failures": []
+  },
+  "night_ir_proxy": {
+   "method": "sample of 120 images (seed 20261201), mean HSV saturation per image; mean saturation < 0.05 counted as grayscale-consistent (IR/night-style capture). PROXY ONLY - no day/night field exists in this set.",
+   "sampled": 120,
+   "grayscale_consistent": 1,
+   "median_mean_saturation": 0.2361457521219976,
+   "median_mean_brightness_0_255": 116.64133406232914
+  }
+ }
+}

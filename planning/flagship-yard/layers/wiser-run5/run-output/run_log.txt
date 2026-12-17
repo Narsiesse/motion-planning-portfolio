@@ -1,0 +1,33 @@
+======================================================================
+run_all started 2026-12-04T03:28:41+0000
+------------------------------------------------------------
+STAGE wiser-run5: code/wiser_run5.py
+GetDistance check (FROBI house numbers): 34 28 (expect 34 28)
+WORLD CHECK: footprint-package world == wiser-run4.py blocked set: True (8908 blocked cells)
+TRAILER SET: 13 entry-row reefers (624 cells, starts [70, 74, 78, 82, 86, 90, 94, 98, 101, 105, 109, 113, 117]), docked blocks 2 (1230 cells), stored blocks 2 (1428 cells); total trailer cells 3282; all inside the blocked set: True
+HIS ROAD (entry preset): 137 steps, cost 1458
+POINT A* (Runs 2-4 machinery): 92 steps, cost 1188
+POINT A* corners: [(75, 150), (109, 116), (116, 116), (116, 99), (117, 99), (150, 66)]
+Point A* cells inside the trailer-row band: 16
+FOOTPRINT A* (this run): 102 steps, cost 1248 (5794 expansions, 2.0 s)
+FOOTPRINT A* corners: [(75, 150), (76, 150), (105, 121), (108, 121), (109, 120), (117, 120), (118, 119), (119, 119), (121, 117), (122, 117), (123, 116), (125, 116), (126, 115), (126, 114), (128, 112), (129, 112), (132, 109), (133, 109), (135, 107), (135, 81), (150, 66)]
+GRADE (a) [his road]: path cells on trailer ground: 0
+GRADE (a) [his road]: swept footprint vs trailer ground: contact poses 0 of 593, min trailer clearance 4.35 m, peak articulation 30.8 deg
+GRADE (a) [point A*]: path cells on trailer ground: 0
+GRADE (a) [point A*]: swept footprint vs trailer ground: contact poses 195 of 503, min trailer clearance 0.0 m, peak articulation 51.8 deg
+  first trailer contact: tractor at hitch (105.5, 119.5) vs trailer cell (109, 115)
+GRADE (a) [footprint planner]: path cells on trailer ground: 0
+GRADE (a) [footprint planner]: swept footprint vs trailer ground: contact poses 0 of 523, min trailer clearance 0.2 m, peak articulation 44.8 deg
+SWEPT FOOTPRINT (footprint route, full blocked set): contact poses 0 of 523, min clearance 0.2 m, peak articulation 44.8 deg
+COMPARISON: footprint 1248 vs his road 1458 (-210); point A* 1188 vs his road 1458 (-270)
+map saved: run-output/wiser-run5-map.svg
+summary written: run-output/wiser_run5_summary.json
+route written: run-output/route.json
+SMOKE PASS
+END STATE: all stages done or gate-stopped
+summary written: run-output/run_all_summary.json
+======================================================================
+run_all started 2026-12-04T03:29:05+0000
+SKIP (marker exists): wiser-run5
+END STATE: all stages done or gate-stopped
+summary written: run-output/run_all_summary.json

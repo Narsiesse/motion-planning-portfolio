@@ -1,0 +1,18 @@
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 14
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2018_03_06/0006] 100 frames
+[2018_03_06/0006] done (100 frames cumulative)
+[2018_03_06/0010] 100 frames
+[2018_03_06/0010] done (200 frames cumulative)
+[2018_03_07/0004] 100 frames
+[2018_03_07/0004] done (300 frames cumulative)
+[2019_02_27/0008] 96 frames
+[2019_02_27/0008] done (396 frames cumulative)
+[2019_02_27/0009] 100 frames
+[2019_02_27/0009] done (496 frames cumulative)
+[2019_02_27/0020] 98 frames
+[2019_02_27/0020] done (594 frames cumulative)
+[2019_02_27/0031] 100 frames

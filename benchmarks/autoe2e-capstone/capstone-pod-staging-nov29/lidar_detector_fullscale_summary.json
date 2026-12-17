@@ -1,0 +1,1584 @@
+{
+  "notebook": "lidar-detector-fullscale (rung 4: full-scale retrain + our detector feeding the stack)",
+  "smoke_mode": false,
+  "census": {
+    "label_files": 7481,
+    "candidates": 7481,
+    "velodyne_present": 7481,
+    "calib_present": 7481,
+    "frames_with_all_three": 7481,
+    "velodyne_bytes_fetched": 0,
+    "calib_bytes_fetched": 0,
+    "smoke": false
+  },
+  "split": {
+    "kind": "contiguous blocks (frozen)",
+    "train_frames": 4489,
+    "val_frames": 1496,
+    "test_frames": 1496,
+    "train_labels": {
+      "Car": 16768,
+      "Pedestrian": 2720,
+      "Cyclist": 996
+    },
+    "val_labels": {
+      "Car": 5874,
+      "Pedestrian": 891,
+      "Cyclist": 321
+    },
+    "test_labels": {
+      "Car": 5595,
+      "Pedestrian": 867,
+      "Cyclist": 292
+    },
+    "encoded_totals": {
+      "Pedestrian": 4478,
+      "Car": 28237,
+      "Cyclist": 1609
+    }
+  },
+  "artifact_member_digest": "062120661adeff5a16ecf4843e9299b962280c27286ac1ebe93d57db04e7fad7",
+  "device": "cuda",
+  "torch_version": "2.7.1+cu126",
+  "params": 122187,
+  "epochs_configured": 40,
+  "epochs_trained": 40,
+  "full_run": true,
+  "predictions_graded_on": "the full 40-epoch run",
+  "lr": 0.003,
+  "lr_min": 0.0003,
+  "seed": 7,
+  "aug_flip_p": 0.5,
+  "cap_points_kept": 325399779,
+  "points_total": 375046186,
+  "epoch_means": [
+    {
+      "epoch": 1,
+      "total": 0.3734580982956968,
+      "heat": 0.0939311097357584,
+      "reg": 0.2795269886663693,
+      "lr": 0.002995838400539723
+    },
+    {
+      "epoch": 2,
+      "total": 0.2899030666636736,
+      "heat": 0.05914171072620194,
+      "reg": 0.23076135572398737,
+      "lr": 0.002983379259803436
+    },
+    {
+      "epoch": 3,
+      "total": 0.26642690578093436,
+      "heat": 0.04996511684900772,
+      "reg": 0.2164617888446865,
+      "lr": 0.0029626993925368633
+    },
+    {
+      "epoch": 4,
+      "total": 0.24961747521711738,
+      "heat": 0.04398544764210109,
+      "reg": 0.20563202758134408,
+      "lr": 0.0029339262969984574
+    },
+    {
+      "epoch": 5,
+      "total": 0.2370478203395698,
+      "heat": 0.03991261985103997,
+      "reg": 0.1971352004887373,
+      "lr": 0.002897237368890237
+    },
+    {
+      "epoch": 6,
+      "total": 0.2303927902159866,
+      "heat": 0.038344477437454005,
+      "reg": 0.19204831269575295,
+      "lr": 0.0028528588076542965
+    },
+    {
+      "epoch": 7,
+      "total": 0.22399775523777016,
+      "heat": 0.035947357347858734,
+      "reg": 0.1880503979719649,
+      "lr": 0.0028010642218780244
+    },
+    {
+      "epoch": 8,
+      "total": 0.21702478610518153,
+      "heat": 0.03328685992264381,
+      "reg": 0.18373792626064933,
+      "lr": 0.0027421729424061793
+    },
+    {
+      "epoch": 9,
+      "total": 0.2138660664822243,
+      "heat": 0.03255024668651677,
+      "reg": 0.18131581970566657,
+      "lr": 0.002676548053560042
+    },
+    {
+      "epoch": 10,
+      "total": 0.20898217387355517,
+      "heat": 0.030762684900543076,
+      "reg": 0.17821948885532604,
+      "lr": 0.002604594154601839
+    },
+    {
+      "epoch": 11,
+      "total": 0.20431278812433254,
+      "heat": 0.029136114466284363,
+      "reg": 0.17517667379513246,
+      "lr": 0.0025267548652457483
+    },
+    {
+      "epoch": 12,
+      "total": 0.20158619941989203,
+      "heat": 0.028094547166542798,
+      "reg": 0.17349165228358765,
+      "lr": 0.002443510090594839
+    },
+    {
+      "epoch": 13,
+      "total": 0.1988381469690926,
+      "heat": 0.02706937341002499,
+      "reg": 0.17176877345211802,
+      "lr": 0.002355373062366531
+    },
+    {
+      "epoch": 14,
+      "total": 0.1947699183286233,
+      "heat": 0.02547589098866307,
+      "reg": 0.1692940272066363,
+      "lr": 0.002262887174648388
+    },
+    {
+      "epoch": 15,
+      "total": 0.19188358340655945,
+      "heat": 0.025187629875487373,
+      "reg": 0.16669595359180825,
+      "lr": 0.002166622633692871
+    },
+    {
+      "epoch": 16,
+      "total": 0.18896094349335973,
+      "heat": 0.024477047960710225,
+      "reg": 0.16448389543778488,
+      "lr": 0.002067172942406179
+    },
+    {
+      "epoch": 17,
+      "total": 0.1855090460214099,
+      "heat": 0.02278286356002376,
+      "reg": 0.1627261823391358,
+      "lr": 0.0019651512412054727
+    },
+    {
+      "epoch": 18,
+      "total": 0.1836772425736407,
+      "heat": 0.02243805463650088,
+      "reg": 0.16123918804248155,
+      "lr": 0.001861186527804312
+    },
+    {
+      "epoch": 19,
+      "total": 0.1798587006008044,
+      "heat": 0.020990609532642483,
+      "reg": 0.1588680910825809,
+      "lr": 0.0017559197792325909
+    },
+    {
+      "epoch": 20,
+      "total": 0.17807305251861455,
+      "heat": 0.020533750584243435,
+      "reg": 0.15753930196619148,
+      "lr": 0.00165
+    },
+    {
+      "epoch": 21,
+      "total": 0.17475838847174133,
+      "heat": 0.019681861654567555,
+      "reg": 0.15507652680622985,
+      "lr": 0.0015440802207674095
+    },
+    {
+      "epoch": 22,
+      "total": 0.1724857422895605,
+      "heat": 0.01845526368279752,
+      "reg": 0.15403047865756664,
+      "lr": 0.0014388134721956887
+    },
+    {
+      "epoch": 23,
+      "total": 0.16974495587428365,
+      "heat": 0.01807190061877877,
+      "reg": 0.15167305529230446,
+      "lr": 0.0013348487587945279
+    },
+    {
+      "epoch": 24,
+      "total": 0.16807428949763992,
+      "heat": 0.017724162560811288,
+      "reg": 0.15035012696418845,
+      "lr": 0.0012328270575938211
+    },
+    {
+      "epoch": 25,
+      "total": 0.16618473840250653,
+      "heat": 0.017243027541093282,
+      "reg": 0.14894171081538135,
+      "lr": 0.001133377366307129
+    },
+    {
+      "epoch": 26,
+      "total": 0.16376368827608723,
+      "heat": 0.01658195779305329,
+      "reg": 0.14718173048754635,
+      "lr": 0.0010371128253516121
+    },
+    {
+      "epoch": 27,
+      "total": 0.16099500954565052,
+      "heat": 0.015792281090563645,
+      "reg": 0.1452027284987329,
+      "lr": 0.0009446269376334694
+    },
+    {
+      "epoch": 28,
+      "total": 0.15922018468203003,
+      "heat": 0.015101090085592704,
+      "reg": 0.14411909466347533,
+      "lr": 0.0008564899094051616
+    },
+    {
+      "epoch": 29,
+      "total": 0.1567009932429074,
+      "heat": 0.014493915189991609,
+      "reg": 0.14220707806806093,
+      "lr": 0.0007732451347542524
+    },
+    {
+      "epoch": 30,
+      "total": 0.15541084625749518,
+      "heat": 0.014323103137045753,
+      "reg": 0.1410877430941399,
+      "lr": 0.000695405845398161
+    },
+    {
+      "epoch": 31,
+      "total": 0.15398668534748233,
+      "heat": 0.01393363432965776,
+      "reg": 0.14005305098880502,
+      "lr": 0.0006234519464399583
+    },
+    {
+      "epoch": 32,
+      "total": 0.15209034389385107,
+      "heat": 0.01341291861850065,
+      "reg": 0.13867742517466375,
+      "lr": 0.0005578270575938211
+    },
+    {
+      "epoch": 33,
+      "total": 0.15102982310218063,
+      "heat": 0.013051793433529881,
+      "reg": 0.13797802967906303,
+      "lr": 0.0004989357781219755
+    },
+    {
+      "epoch": 34,
+      "total": 0.1494528804807684,
+      "heat": 0.012556570994239392,
+      "reg": 0.13689630953970558,
+      "lr": 0.00044714119234570346
+    },
+    {
+      "epoch": 35,
+      "total": 0.14847329653623498,
+      "heat": 0.012338508168959173,
+      "reg": 0.13613478835911974,
+      "lr": 0.00040276263110976284
+    },
+    {
+      "epoch": 36,
+      "total": 0.14668350012797227,
+      "heat": 0.01184103939862794,
+      "reg": 0.13484246070617276,
+      "lr": 0.0003660737030015427
+    },
+    {
+      "epoch": 37,
+      "total": 0.1460593949549446,
+      "heat": 0.011803897898545143,
+      "reg": 0.13425549702944164,
+      "lr": 0.0003373006074631366
+    },
+    {
+      "epoch": 38,
+      "total": 0.14534715660822828,
+      "heat": 0.011626986126145931,
+      "reg": 0.1337201705326526,
+      "lr": 0.00031662074019656413
+    },
+    {
+      "epoch": 39,
+      "total": 0.1447765158289296,
+      "heat": 0.01146400039573672,
+      "reg": 0.1333125154476378,
+      "lr": 0.0003041615994602772
+    },
+    {
+      "epoch": 40,
+      "total": 0.14397099097792534,
+      "heat": 0.011258166403129804,
+      "reg": 0.13271282457137232,
+      "lr": 0.0003
+    }
+  ],
+  "ref_thresh": 0.3,
+  "ref_decoded_total": 166551,
+  "ref_decoded_total_test": 162226,
+  "decoded_per_label_val": 23.504233700254023,
+  "grade_at_ref": {
+    "iou0.5_all_Car": {
+      "tp": 3834,
+      "fp": 110850,
+      "fn": 2040,
+      "ignored": 0,
+      "precision": 0.03343099298943183,
+      "recall": 0.6527068437180796
+    },
+    "iou0.5_all_Pedestrian": {
+      "tp": 46,
+      "fp": 29038,
+      "fn": 845,
+      "ignored": 0,
+      "precision": 0.001581625636088571,
+      "recall": 0.051627384960718295
+    },
+    "iou0.5_all_Cyclist": {
+      "tp": 32,
+      "fp": 22751,
+      "fn": 289,
+      "ignored": 0,
+      "precision": 0.0014045560286178292,
+      "recall": 0.09968847352024922
+    },
+    "iou0.5_moderate_Car": {
+      "tp": 2330,
+      "fp": 110843,
+      "fn": 913,
+      "ignored": 1511,
+      "precision": 0.020587949422565453,
+      "recall": 0.7184705519580635
+    },
+    "iou0.5_moderate_Pedestrian": {
+      "tp": 41,
+      "fp": 28967,
+      "fn": 690,
+      "ignored": 76,
+      "precision": 0.0014134031991174848,
+      "recall": 0.0560875512995896
+    },
+    "iou0.5_moderate_Cyclist": {
+      "tp": 17,
+      "fp": 22635,
+      "fn": 193,
+      "ignored": 131,
+      "precision": 0.0007504856083348049,
+      "recall": 0.08095238095238096
+    },
+    "iou0.7_all_Car": {
+      "tp": 1391,
+      "fp": 113293,
+      "fn": 4483,
+      "ignored": 0,
+      "precision": 0.012128980502947228,
+      "recall": 0.23680626489615253
+    },
+    "iou0.7_all_Pedestrian": {
+      "tp": 2,
+      "fp": 29082,
+      "fn": 889,
+      "ignored": 0,
+      "precision": 6.876633200385091e-05,
+      "recall": 0.002244668911335578
+    },
+    "iou0.7_all_Cyclist": {
+      "tp": 1,
+      "fp": 22782,
+      "fn": 320,
+      "ignored": 0,
+      "precision": 4.389237589430716e-05,
+      "recall": 0.003115264797507788
+    },
+    "iou0.7_moderate_Car": {
+      "tp": 901,
+      "fp": 113293,
+      "fn": 2342,
+      "ignored": 490,
+      "precision": 0.007890081790636987,
+      "recall": 0.27782917052112244
+    },
+    "iou0.7_moderate_Pedestrian": {
+      "tp": 2,
+      "fp": 29078,
+      "fn": 729,
+      "ignored": 4,
+      "precision": 6.87757909215956e-05,
+      "recall": 0.0027359781121751026
+    },
+    "iou0.7_moderate_Cyclist": {
+      "tp": 1,
+      "fp": 22768,
+      "fn": 209,
+      "ignored": 14,
+      "precision": 4.391936404760859e-05,
+      "recall": 0.004761904761904762
+    }
+  },
+  "grade_at_ref_test": {
+    "iou0.5_all_Car": {
+      "tp": 3698,
+      "fp": 107058,
+      "fn": 1897,
+      "ignored": 0,
+      "precision": 0.0333887103181769,
+      "recall": 0.6609472743521001
+    },
+    "iou0.5_all_Pedestrian": {
+      "tp": 47,
+      "fp": 28816,
+      "fn": 820,
+      "ignored": 0,
+      "precision": 0.0016283823580362402,
+      "recall": 0.05420991926182238
+    },
+    "iou0.5_all_Cyclist": {
+      "tp": 28,
+      "fp": 22579,
+      "fn": 264,
+      "ignored": 0,
+      "precision": 0.0012385544300437918,
+      "recall": 0.0958904109589041
+    },
+    "iou0.5_moderate_Car": {
+      "tp": 2231,
+      "fp": 107052,
+      "fn": 872,
+      "ignored": 1473,
+      "precision": 0.02041488612135465,
+      "recall": 0.7189816306799871
+    },
+    "iou0.5_moderate_Pedestrian": {
+      "tp": 34,
+      "fp": 28740,
+      "fn": 642,
+      "ignored": 89,
+      "precision": 0.0011816222979078334,
+      "recall": 0.05029585798816568
+    },
+    "iou0.5_moderate_Cyclist": {
+      "tp": 15,
+      "fp": 22473,
+      "fn": 187,
+      "ignored": 119,
+      "precision": 0.0006670224119530416,
+      "recall": 0.07425742574257425
+    },
+    "iou0.7_all_Car": {
+      "tp": 1362,
+      "fp": 109394,
+      "fn": 4233,
+      "ignored": 0,
+      "precision": 0.012297302177760122,
+      "recall": 0.24343163538873994
+    },
+    "iou0.7_all_Pedestrian": {
+      "tp": 1,
+      "fp": 28862,
+      "fn": 866,
+      "ignored": 0,
+      "precision": 3.464643314970724e-05,
+      "recall": 0.0011534025374855825
+    },
+    "iou0.7_all_Cyclist": {
+      "tp": 1,
+      "fp": 22606,
+      "fn": 291,
+      "ignored": 0,
+      "precision": 4.4234086787278275e-05,
+      "recall": 0.003424657534246575
+    },
+    "iou0.7_moderate_Car": {
+      "tp": 889,
+      "fp": 109394,
+      "fn": 2214,
+      "ignored": 473,
+      "precision": 0.00806107922345239,
+      "recall": 0.2864969384466645
+    },
+    "iou0.7_moderate_Pedestrian": {
+      "tp": 0,
+      "fp": 28855,
+      "fn": 676,
+      "ignored": 8,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "iou0.7_moderate_Cyclist": {
+      "tp": 1,
+      "fp": 22594,
+      "fn": 201,
+      "ignored": 12,
+      "precision": 4.425757911042266e-05,
+      "recall": 0.0049504950495049506
+    }
+  },
+  "stack_picks_grade": {
+    "val_iou0.5_Car": {
+      "tp": 3832,
+      "fp": 82622,
+      "fn": 2042,
+      "ignored": 0,
+      "precision": 0.044324149258565246,
+      "recall": 0.6523663602315287
+    },
+    "val_iou0.5_Pedestrian": {
+      "tp": 46,
+      "fp": 25874,
+      "fn": 845,
+      "ignored": 0,
+      "precision": 0.0017746913580246914,
+      "recall": 0.051627384960718295
+    },
+    "val_iou0.5_Cyclist": {
+      "tp": 32,
+      "fp": 17044,
+      "fn": 289,
+      "ignored": 0,
+      "precision": 0.0018739751698289998,
+      "recall": 0.09968847352024922
+    },
+    "val_iou0.7_Car": {
+      "tp": 1391,
+      "fp": 85063,
+      "fn": 4483,
+      "ignored": 0,
+      "precision": 0.01608948111134245,
+      "recall": 0.23680626489615253
+    },
+    "val_iou0.7_Pedestrian": {
+      "tp": 2,
+      "fp": 25918,
+      "fn": 889,
+      "ignored": 0,
+      "precision": 7.716049382716049e-05,
+      "recall": 0.002244668911335578
+    },
+    "val_iou0.7_Cyclist": {
+      "tp": 1,
+      "fp": 17075,
+      "fn": 320,
+      "ignored": 0,
+      "precision": 5.856172405715624e-05,
+      "recall": 0.003115264797507788
+    },
+    "test_iou0.5_Car": {
+      "tp": 3695,
+      "fp": 79873,
+      "fn": 1900,
+      "ignored": 0,
+      "precision": 0.04421548918246219,
+      "recall": 0.6604110813226095
+    },
+    "test_iou0.5_Pedestrian": {
+      "tp": 47,
+      "fp": 25669,
+      "fn": 820,
+      "ignored": 0,
+      "precision": 0.0018276559340488412,
+      "recall": 0.05420991926182238
+    },
+    "test_iou0.5_Cyclist": {
+      "tp": 28,
+      "fp": 17037,
+      "fn": 264,
+      "ignored": 0,
+      "precision": 0.0016407852329329035,
+      "recall": 0.0958904109589041
+    },
+    "test_iou0.7_Car": {
+      "tp": 1362,
+      "fp": 82206,
+      "fn": 4233,
+      "ignored": 0,
+      "precision": 0.016298104537622055,
+      "recall": 0.24343163538873994
+    },
+    "test_iou0.7_Pedestrian": {
+      "tp": 1,
+      "fp": 25715,
+      "fn": 866,
+      "ignored": 0,
+      "precision": 3.888629646912428e-05,
+      "recall": 0.0011534025374855825
+    },
+    "test_iou0.7_Cyclist": {
+      "tp": 1,
+      "fp": 17064,
+      "fn": 291,
+      "ignored": 0,
+      "precision": 5.8599472604746556e-05,
+      "recall": 0.003424657534246575
+    }
+  },
+  "sweep": {
+    "Car": [
+      {
+        "thresh": 0.05,
+        "precision": 0.02397470031624605,
+        "recall": 0.6530473272046305,
+        "tp": 3836,
+        "fp": 156166,
+        "fn": 2038
+      },
+      {
+        "thresh": 0.1,
+        "precision": 0.024703920040700933,
+        "recall": 0.6530473272046305,
+        "tp": 3836,
+        "fp": 151443,
+        "fn": 2038
+      },
+      {
+        "thresh": 0.15,
+        "precision": 0.02545505219081999,
+        "recall": 0.6530473272046305,
+        "tp": 3836,
+        "fp": 146861,
+        "fn": 2038
+      },
+      {
+        "thresh": 0.2,
+        "precision": 0.026770697392020433,
+        "recall": 0.6530473272046305,
+        "tp": 3836,
+        "fp": 139455,
+        "fn": 2038
+      },
+      {
+        "thresh": 0.25,
+        "precision": 0.029420562181232502,
+        "recall": 0.6530473272046305,
+        "tp": 3836,
+        "fp": 126549,
+        "fn": 2038
+      },
+      {
+        "thresh": 0.3,
+        "precision": 0.03343099298943183,
+        "recall": 0.6527068437180796,
+        "tp": 3834,
+        "fp": 110850,
+        "fn": 2040
+      },
+      {
+        "thresh": 0.35,
+        "precision": 0.03838604362369059,
+        "recall": 0.6525366019748042,
+        "tp": 3833,
+        "fp": 96021,
+        "fn": 2041
+      },
+      {
+        "thresh": 0.4,
+        "precision": 0.044324149258565246,
+        "recall": 0.6523663602315287,
+        "tp": 3832,
+        "fp": 82622,
+        "fn": 2042
+      },
+      {
+        "thresh": 0.45,
+        "precision": 0.051319156918706706,
+        "recall": 0.6520258767449779,
+        "tp": 3830,
+        "fp": 70801,
+        "fn": 2044
+      },
+      {
+        "thresh": 0.5,
+        "precision": 0.05956215282640153,
+        "recall": 0.651685393258427,
+        "tp": 3828,
+        "fp": 60441,
+        "fn": 2046
+      },
+      {
+        "thresh": 0.55,
+        "precision": 0.06895930211600158,
+        "recall": 0.6513449097718761,
+        "tp": 3826,
+        "fp": 51656,
+        "fn": 2048
+      },
+      {
+        "thresh": 0.6,
+        "precision": 0.07996567817006048,
+        "recall": 0.6504937010554989,
+        "tp": 3821,
+        "fp": 43962,
+        "fn": 2053
+      },
+      {
+        "thresh": 0.65,
+        "precision": 0.09310319607986543,
+        "recall": 0.650153217568948,
+        "tp": 3819,
+        "fp": 37200,
+        "fn": 2055
+      },
+      {
+        "thresh": 0.7,
+        "precision": 0.10900297619047619,
+        "recall": 0.6484508001361934,
+        "tp": 3809,
+        "fp": 31135,
+        "fn": 2065
+      },
+      {
+        "thresh": 0.75,
+        "precision": 0.1290541457456914,
+        "recall": 0.6475995914198162,
+        "tp": 3804,
+        "fp": 25672,
+        "fn": 2070
+      },
+      {
+        "thresh": 0.8,
+        "precision": 0.15683923255044657,
+        "recall": 0.6457269322437862,
+        "tp": 3793,
+        "fp": 20391,
+        "fn": 2081
+      },
+      {
+        "thresh": 0.85,
+        "precision": 0.1956205138874441,
+        "recall": 0.6402791964589717,
+        "tp": 3761,
+        "fp": 15465,
+        "fn": 2113
+      },
+      {
+        "thresh": 0.9,
+        "precision": 0.26091534465814964,
+        "recall": 0.6327885597548519,
+        "tp": 3717,
+        "fp": 10529,
+        "fn": 2157
+      },
+      {
+        "thresh": 0.95,
+        "precision": 0.4121774289451778,
+        "recall": 0.5900578821927136,
+        "tp": 3466,
+        "fp": 4943,
+        "fn": 2408
+      }
+    ],
+    "Pedestrian": [
+      {
+        "thresh": 0.05,
+        "precision": 0.0005606610925578334,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 82000,
+        "fn": 845
+      },
+      {
+        "thresh": 0.1,
+        "precision": 0.0008047726517258875,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 57113,
+        "fn": 845
+      },
+      {
+        "thresh": 0.15,
+        "precision": 0.0010135060700200498,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 45341,
+        "fn": 845
+      },
+      {
+        "thresh": 0.2,
+        "precision": 0.0012023314775608353,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 38213,
+        "fn": 845
+      },
+      {
+        "thresh": 0.25,
+        "precision": 0.0013915358320476753,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 33011,
+        "fn": 845
+      },
+      {
+        "thresh": 0.3,
+        "precision": 0.001581625636088571,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 29038,
+        "fn": 845
+      },
+      {
+        "thresh": 0.35,
+        "precision": 0.0017746913580246914,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 25874,
+        "fn": 845
+      },
+      {
+        "thresh": 0.4,
+        "precision": 0.0019800275482093664,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 23186,
+        "fn": 845
+      },
+      {
+        "thresh": 0.45,
+        "precision": 0.0022038039572653666,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 20827,
+        "fn": 845
+      },
+      {
+        "thresh": 0.5,
+        "precision": 0.0024500665778961384,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 18729,
+        "fn": 845
+      },
+      {
+        "thresh": 0.55,
+        "precision": 0.002724957052307328,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 16835,
+        "fn": 845
+      },
+      {
+        "thresh": 0.6,
+        "precision": 0.0030313014827018122,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 15129,
+        "fn": 845
+      },
+      {
+        "thresh": 0.65,
+        "precision": 0.0034170257019759324,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 13416,
+        "fn": 845
+      },
+      {
+        "thresh": 0.7,
+        "precision": 0.003898305084745763,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 11754,
+        "fn": 845
+      },
+      {
+        "thresh": 0.75,
+        "precision": 0.004530680587018616,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 10107,
+        "fn": 845
+      },
+      {
+        "thresh": 0.8,
+        "precision": 0.005404135338345864,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 8466,
+        "fn": 845
+      },
+      {
+        "thresh": 0.85,
+        "precision": 0.006759735488611315,
+        "recall": 0.051627384960718295,
+        "tp": 46,
+        "fp": 6759,
+        "fn": 845
+      },
+      {
+        "thresh": 0.9,
+        "precision": 0.008759421470767977,
+        "recall": 0.04826038159371493,
+        "tp": 43,
+        "fp": 4866,
+        "fn": 848
+      },
+      {
+        "thresh": 0.95,
+        "precision": 0.015104570100697134,
+        "recall": 0.04377104377104377,
+        "tp": 39,
+        "fp": 2543,
+        "fn": 852
+      }
+    ],
+    "Cyclist": [
+      {
+        "thresh": 0.05,
+        "precision": 0.00040204540600304045,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 79561,
+        "fn": 289
+      },
+      {
+        "thresh": 0.1,
+        "precision": 0.0006019223896318868,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 53131,
+        "fn": 289
+      },
+      {
+        "thresh": 0.15,
+        "precision": 0.0007983832738704124,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 40049,
+        "fn": 289
+      },
+      {
+        "thresh": 0.2,
+        "precision": 0.0009946846538808243,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 32139,
+        "fn": 289
+      },
+      {
+        "thresh": 0.25,
+        "precision": 0.001192650292572025,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 26799,
+        "fn": 289
+      },
+      {
+        "thresh": 0.3,
+        "precision": 0.0014045560286178292,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 22751,
+        "fn": 289
+      },
+      {
+        "thresh": 0.35,
+        "precision": 0.0016329029953564321,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 19565,
+        "fn": 289
+      },
+      {
+        "thresh": 0.4,
+        "precision": 0.0018739751698289998,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 17044,
+        "fn": 289
+      },
+      {
+        "thresh": 0.45,
+        "precision": 0.002128367143332225,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 15003,
+        "fn": 289
+      },
+      {
+        "thresh": 0.5,
+        "precision": 0.0024218572617876336,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 13181,
+        "fn": 289
+      },
+      {
+        "thresh": 0.55,
+        "precision": 0.002728512960436562,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 11696,
+        "fn": 289
+      },
+      {
+        "thresh": 0.6,
+        "precision": 0.003097773475314618,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 10298,
+        "fn": 289
+      },
+      {
+        "thresh": 0.65,
+        "precision": 0.00355792750722704,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 8962,
+        "fn": 289
+      },
+      {
+        "thresh": 0.7,
+        "precision": 0.00409731113956466,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 7778,
+        "fn": 289
+      },
+      {
+        "thresh": 0.75,
+        "precision": 0.004786836200448766,
+        "recall": 0.09968847352024922,
+        "tp": 32,
+        "fp": 6653,
+        "fn": 289
+      },
+      {
+        "thresh": 0.8,
+        "precision": 0.005597688696280245,
+        "recall": 0.09657320872274143,
+        "tp": 31,
+        "fp": 5507,
+        "fn": 290
+      },
+      {
+        "thresh": 0.85,
+        "precision": 0.007216014897579144,
+        "recall": 0.09657320872274143,
+        "tp": 31,
+        "fp": 4265,
+        "fn": 290
+      },
+      {
+        "thresh": 0.9,
+        "precision": 0.009793988517392773,
+        "recall": 0.09034267912772585,
+        "tp": 29,
+        "fp": 2932,
+        "fn": 292
+      },
+      {
+        "thresh": 0.95,
+        "precision": 0.01727574750830565,
+        "recall": 0.08099688473520249,
+        "tp": 26,
+        "fp": 1479,
+        "fn": 295
+      }
+    ]
+  },
+  "picks": {
+    "Car": 0.3,
+    "Pedestrian": 0.3,
+    "Cyclist": 0.3
+  },
+  "prediction_grades": {
+    "S1_census": true,
+    "S2_flood_shrinks": false,
+    "S3_car_moves_up": false,
+    "S4_pedestrian_narrows": true,
+    "S5_strict_bar_bites": true,
+    "S6_ordering": true,
+    "S7_split_honest": true,
+    "S8_partb_record_smaller": false,
+    "S9_partb_tracks": false
+  },
+  "timings_s": {
+    "prep": {
+      "acquire_s": 1.5968356132507324,
+      "prep_loop_s": 716.7597966194153,
+      "checker_s": 0.4166877269744873
+    },
+    "part_a": {
+      "load_s": 60.94781970977783,
+      "feature_build_s": 1409.0237393379211,
+      "train_s": 0.0,
+      "decode_s": 3889.5537757873535,
+      "grade_s": 4374.540014743805
+    },
+    "part_b_acquisition_s": 5.3385540999879595,
+    "part_b_stages_ms_per_frame": {
+      "detect": 1214.58,
+      "threshold": 0.02,
+      "match_a": 8.82,
+      "match_b": 8.66,
+      "score": 0.02,
+      "persist": 0.13
+    }
+  },
+  "checkpoint_file": "lidar_detector_fullscale_checkpoint.pt",
+  "checkpoint_sha256": "c37fa8eb54f2b3ada49d3e1880ffad39c0e36906d195a3b363a5c6f4ea8e32f9",
+  "checkpoint_member_digest": "862e2ab8dd4463725a6c4051ac0fe0b47c556c4e9548dd1aae1da9d6c400d24d",
+  "last_checkpoint_file": "lidar_detector_fullscale_last.pt",
+  "last_checkpoint_sha256": "da3d244b706339592b62979f8607ea9714c31d1759025104036d7d855685d810",
+  "part_b": {
+    "sequence": "00",
+    "frames": 200,
+    "record_totals_at_0.30": {
+      "car": 9711,
+      "pedestrian": 3562,
+      "cyclist": 2500
+    },
+    "record_total": 15773,
+    "stream_totals_at_picks": {
+      "car": 7912,
+      "pedestrian": 3180,
+      "cyclist": 1796
+    },
+    "arm_a_thresholds_plain_matcher": {
+      "car": {
+        "detections": 7912,
+        "unique_tracks": 1998,
+        "length_median": 2.0,
+        "length_p90": 9,
+        "length_max": 59,
+        "share_detections_in_tracks_ge5": 0.64,
+        "deaths": {
+          "lost": 1920,
+          "gap": 0,
+          "end_of_run": 78
+        }
+      },
+      "pedestrian": {
+        "detections": 3180,
+        "unique_tracks": 890,
+        "length_median": 2.0,
+        "length_p90": 9,
+        "length_max": 57,
+        "share_detections_in_tracks_ge5": 0.613,
+        "deaths": {
+          "lost": 845,
+          "gap": 0,
+          "end_of_run": 45
+        }
+      },
+      "cyclist": {
+        "detections": 1796,
+        "unique_tracks": 590,
+        "length_median": 2.0,
+        "length_p90": 7,
+        "length_max": 44,
+        "share_detections_in_tracks_ge5": 0.553,
+        "deaths": {
+          "lost": 565,
+          "gap": 0,
+          "end_of_run": 25
+        }
+      }
+    },
+    "arm_b_thresholds_egocomp_matcher": {
+      "car": {
+        "detections": 7912,
+        "unique_tracks": 1730,
+        "length_median": 2.0,
+        "length_p90": 10,
+        "length_max": 69,
+        "share_detections_in_tracks_ge5": 0.707,
+        "deaths": {
+          "lost": 1659,
+          "gap": 0,
+          "end_of_run": 71
+        }
+      },
+      "pedestrian": {
+        "detections": 3180,
+        "unique_tracks": 692,
+        "length_median": 2.0,
+        "length_p90": 13,
+        "length_max": 59,
+        "share_detections_in_tracks_ge5": 0.718,
+        "deaths": {
+          "lost": 658,
+          "gap": 0,
+          "end_of_run": 34
+        }
+      },
+      "cyclist": {
+        "detections": 1796,
+        "unique_tracks": 473,
+        "length_median": 2,
+        "length_p90": 9,
+        "length_max": 45,
+        "share_detections_in_tracks_ge5": 0.674,
+        "deaths": {
+          "lost": 454,
+          "gap": 0,
+          "end_of_run": 19
+        }
+      }
+    },
+    "arm_b_persistence_surgery": {
+      "Car/K1": {
+        "detections_total": 7912,
+        "reported": 7912,
+        "removed": 0,
+        "bite": 0.0,
+        "removed_by_track_length": {},
+        "persistent_share_of_reported": 0.7069
+      },
+      "Car/K2": {
+        "detections_total": 7912,
+        "reported": 7231,
+        "removed": 681,
+        "bite": 0.0861,
+        "removed_by_track_length": {
+          "1": 681
+        },
+        "persistent_share_of_reported": 0.7735
+      },
+      "Car/K3": {
+        "detections_total": 7912,
+        "reported": 6647,
+        "removed": 1265,
+        "bite": 0.1599,
+        "removed_by_track_length": {
+          "1": 681,
+          "2": 584
+        },
+        "persistent_share_of_reported": 0.8414
+      },
+      "Pedestrian/K1": {
+        "detections_total": 3180,
+        "reported": 3180,
+        "removed": 0,
+        "bite": 0.0,
+        "removed_by_track_length": {},
+        "persistent_share_of_reported": 0.7182
+      },
+      "Pedestrian/K2": {
+        "detections_total": 3180,
+        "reported": 2899,
+        "removed": 281,
+        "bite": 0.0884,
+        "removed_by_track_length": {
+          "1": 281
+        },
+        "persistent_share_of_reported": 0.7879
+      },
+      "Pedestrian/K3": {
+        "detections_total": 3180,
+        "reported": 2645,
+        "removed": 535,
+        "bite": 0.1682,
+        "removed_by_track_length": {
+          "1": 281,
+          "2": 254
+        },
+        "persistent_share_of_reported": 0.8635
+      },
+      "Cyclist/K1": {
+        "detections_total": 1796,
+        "reported": 1796,
+        "removed": 0,
+        "bite": 0.0,
+        "removed_by_track_length": {},
+        "persistent_share_of_reported": 0.6737
+      },
+      "Cyclist/K2": {
+        "detections_total": 1796,
+        "reported": 1571,
+        "removed": 225,
+        "bite": 0.1253,
+        "removed_by_track_length": {
+          "1": 225
+        },
+        "persistent_share_of_reported": 0.7702
+      },
+      "Cyclist/K3": {
+        "detections_total": 1796,
+        "reported": 1411,
+        "removed": 385,
+        "bite": 0.2144,
+        "removed_by_track_length": {
+          "1": 225,
+          "2": 160
+        },
+        "persistent_share_of_reported": 0.8575
+      }
+    },
+    "arm_b_delay_bill": {
+      "K1": 0.0,
+      "K2": 0.0807,
+      "K3": 0.1613
+    }
+  },
+  "side_by_side_vs_pointpillars_composed": {
+    "record_totals_at_0.30": {
+      "pointpillars_composed": {
+        "car": 1941,
+        "pedestrian": 124,
+        "cyclist": 99
+      },
+      "ours": {
+        "car": 9711,
+        "pedestrian": 3562,
+        "cyclist": 2500
+      }
+    },
+    "stream_at_picks": {
+      "pointpillars_composed": {
+        "car": 1725,
+        "pedestrian": 70,
+        "cyclist": 47
+      },
+      "ours": {
+        "car": 7912,
+        "pedestrian": 3180,
+        "cyclist": 1796
+      }
+    },
+    "arm_a_total_tracks": {
+      "pointpillars_composed": 262,
+      "ours": 3478
+    },
+    "arm_b_total_tracks": {
+      "pointpillars_composed": 181,
+      "ours": 2895
+    },
+    "arm_b_car_lost": {
+      "pointpillars_composed": 87,
+      "ours": 1659
+    },
+    "arm_b_car_median_length": {
+      "pointpillars_composed": 5,
+      "ours": 2.0
+    },
+    "persistence_K3_shares": {
+      "pointpillars_composed": {
+        "Car": 0.9946,
+        "Pedestrian": 0.4444,
+        "Cyclist": 0.0
+      },
+      "ours": {
+        "Car": 0.8414,
+        "Pedestrian": 0.8635,
+        "Cyclist": 0.8575
+      }
+    }
+  },
+  "pointpillars_reference": {
+    "totals_at_0.30": {
+      "car": 1941,
+      "pedestrian": 124,
+      "cyclist": 99
+    },
+    "stream_at_picks": {
+      "car": 1725,
+      "pedestrian": 70,
+      "cyclist": 47
+    },
+    "arm_a": {
+      "car": {
+        "detections": 1725,
+        "unique_tracks": 181,
+        "length_median": 1,
+        "length_p90": 38,
+        "length_max": 74,
+        "share_detections_in_tracks_ge5": 0.899,
+        "deaths": {
+          "lost": 168,
+          "gap": 0,
+          "end_of_run": 13
+        }
+      },
+      "pedestrian": {
+        "detections": 70,
+        "unique_tracks": 47,
+        "length_median": 1,
+        "length_p90": 3,
+        "length_max": 5,
+        "share_detections_in_tracks_ge5": 0.143,
+        "deaths": {
+          "lost": 46,
+          "gap": 0,
+          "end_of_run": 1
+        }
+      },
+      "cyclist": {
+        "detections": 47,
+        "unique_tracks": 34,
+        "length_median": 1.0,
+        "length_p90": 2,
+        "length_max": 5,
+        "share_detections_in_tracks_ge5": 0.106,
+        "deaths": {
+          "lost": 34,
+          "gap": 0,
+          "end_of_run": 0
+        }
+      }
+    },
+    "arm_b": {
+      "car": {
+        "detections": 1725,
+        "unique_tracks": 99,
+        "length_median": 5,
+        "length_p90": 53,
+        "length_max": 75,
+        "share_detections_in_tracks_ge5": 0.966,
+        "deaths": {
+          "lost": 87,
+          "gap": 0,
+          "end_of_run": 12
+        }
+      },
+      "pedestrian": {
+        "detections": 70,
+        "unique_tracks": 46,
+        "length_median": 1.0,
+        "length_p90": 3,
+        "length_max": 7,
+        "share_detections_in_tracks_ge5": 0.171,
+        "deaths": {
+          "lost": 45,
+          "gap": 0,
+          "end_of_run": 1
+        }
+      },
+      "cyclist": {
+        "detections": 47,
+        "unique_tracks": 36,
+        "length_median": 1.0,
+        "length_p90": 2,
+        "length_max": 3,
+        "share_detections_in_tracks_ge5": 0.0,
+        "deaths": {
+          "lost": 36,
+          "gap": 0,
+          "end_of_run": 0
+        }
+      }
+    },
+    "arm_a_total": 262,
+    "arm_b_total": 181,
+    "surgery": {
+      "Car/K1": {
+        "detections_total": 1725,
+        "reported": 1725,
+        "removed": 0,
+        "bite": 0.0,
+        "removed_by_track_length": {},
+        "persistent_share_of_reported": 0.9658
+      },
+      "Car/K2": {
+        "detections_total": 1725,
+        "reported": 1685,
+        "removed": 40,
+        "bite": 0.0232,
+        "removed_by_track_length": {
+          "1": 40
+        },
+        "persistent_share_of_reported": 0.9887
+      },
+      "Car/K3": {
+        "detections_total": 1725,
+        "reported": 1675,
+        "removed": 50,
+        "bite": 0.029,
+        "removed_by_track_length": {
+          "1": 40,
+          "2": 10
+        },
+        "persistent_share_of_reported": 0.9946
+      },
+      "Pedestrian/K1": {
+        "detections_total": 70,
+        "reported": 70,
+        "removed": 0,
+        "bite": 0.0,
+        "removed_by_track_length": {},
+        "persistent_share_of_reported": 0.1714
+      },
+      "Pedestrian/K2": {
+        "detections_total": 70,
+        "reported": 35,
+        "removed": 35,
+        "bite": 0.5,
+        "removed_by_track_length": {
+          "1": 35
+        },
+        "persistent_share_of_reported": 0.3429
+      },
+      "Pedestrian/K3": {
+        "detections_total": 70,
+        "reported": 27,
+        "removed": 43,
+        "bite": 0.6143,
+        "removed_by_track_length": {
+          "1": 35,
+          "2": 8
+        },
+        "persistent_share_of_reported": 0.4444
+      },
+      "Cyclist/K1": {
+        "detections_total": 47,
+        "reported": 47,
+        "removed": 0,
+        "bite": 0.0,
+        "removed_by_track_length": {},
+        "persistent_share_of_reported": 0.0
+      },
+      "Cyclist/K2": {
+        "detections_total": 47,
+        "reported": 19,
+        "removed": 28,
+        "bite": 0.5957,
+        "removed_by_track_length": {
+          "1": 28
+        },
+        "persistent_share_of_reported": 0.0
+      },
+      "Cyclist/K3": {
+        "detections_total": 47,
+        "reported": 9,
+        "removed": 38,
+        "bite": 0.8085,
+        "removed_by_track_length": {
+          "1": 28,
+          "2": 10
+        },
+        "persistent_share_of_reported": 0.0
+      }
+    },
+    "delay_bill": {
+      "K1": 0.0,
+      "K2": 0.0316,
+      "K3": 0.0632
+    },
+    "shares_K3": {
+      "Car": 0.9946,
+      "Pedestrian": 0.4444,
+      "Cyclist": 0.0
+    }
+  },
+  "borrowed_reference_only": "The Part B comparison is against the composed run's PointPillars record on the same 200 sequence-00 frames (its desk + Colab runs, identical): record 1,941/124/99 at 0.30, stream 1,725/70/47 at the picks, arm A 262 tracks, arm B 181 tracks. Structural comparison only - sequence 00 has no labels, so no accuracy is computed or claimed for either stream there.",
+  "claim_fence": "Part A: our detector, graded with the Layer 3 machinery on the frozen block split of all KITTI object frames with label+velodyne+calib (val and test reported separately; test never trained on or tuned against). BEV IoU; ground truth is the artifact's encoded labels (checker-proved exact in section 1); no unscored-class ignore pool exists in this population, so FP counts run harsher than the borrowed record's. Part B: structural grading only - no precision or recall on sequence 00, for our detector or for PointPillars."
+}

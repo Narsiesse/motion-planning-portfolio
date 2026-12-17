@@ -1,0 +1,10 @@
+{
+  "nuplan_original_pristine_inspector": {
+    "accepted": false,
+    "error": "ValueError: Reactive checkpoint metrics_sha256 does not match its payload"
+  },
+  "nuplan_repaired_pristine_inspector": {
+    "accepted": true,
+    "legacy_warning": false
+  }
+}

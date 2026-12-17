@@ -1,0 +1,921 @@
+{
+ "notebook": "lidar-nuscenes-union-local",
+ "build": "rung 8b - the fairer ruler: rung 8's detections re-graded under two category rulers",
+ "smoke_mode": false,
+ "dataset": {
+  "version": "v1.0-mini",
+  "dataroot": "C:\\content\\lidar_nuscenes_mini\\nuscenes",
+  "scenes": 10,
+  "key_frames": 404,
+  "annotations_total": 18538,
+  "annotations_by_category": {
+   "human.pedestrian.adult": 4765,
+   "vehicle.car": 7619,
+   "movable_object.trafficcone": 1378,
+   "vehicle.bicycle": 243,
+   "human.pedestrian.construction_worker": 193,
+   "vehicle.truck": 649,
+   "vehicle.motorcycle": 471,
+   "movable_object.barrier": 2323,
+   "vehicle.bus.rigid": 353,
+   "vehicle.construction": 196,
+   "movable_object.pushable_pullable": 82,
+   "movable_object.debris": 13,
+   "human.pedestrian.child": 46,
+   "static_object.bicycle_rack": 54,
+   "vehicle.trailer": 60,
+   "human.pedestrian.police_officer": 11,
+   "vehicle.bus.bendy": 57,
+   "human.pedestrian.personal_mobility": 25
+  },
+  "visibility_tokens": {
+   "4": 9475,
+   "1": 5480,
+   "3": 1947,
+   "2": 1636
+  },
+  "scored_in_range": {
+   "Car": 4048,
+   "Pedestrian": 2268,
+   "Cyclist": 285
+  },
+  "scored_out_of_range": {
+   "Car": 3571,
+   "Pedestrian": 2747,
+   "Cyclist": 429
+  },
+  "ignore_pool_entries": 1340,
+  "scored_in_range_union": {
+   "Car": 4590,
+   "Pedestrian": 2268,
+   "Cyclist": 285
+  },
+  "scored_out_of_range_union": {
+   "Car": 4344,
+   "Pedestrian": 2747,
+   "Cyclist": 429
+  },
+  "ignore_pool_entries_union": 25,
+  "union_flip_entries": 1315,
+  "points_total": 14026208
+ },
+ "checkpoint": {
+  "path": "C:\\content\\lidar_nuscenes_mini\\lidar_detector_fullscale_checkpoint.pt",
+  "file_sha256": "c37fa8eb54f2b3ada49d3e1880ffad39c0e36906d195a3b363a5c6f4ea8e32f9",
+  "member_digest": "862e2ab8dd4463725a6c4051ac0fe0b47c556c4e9548dd1aae1da9d6c400d24d",
+  "params": 122187
+ },
+ "device": "cuda",
+ "torch_version": "2.7.1+cu126",
+ "rulers": {
+  "original": {
+   "Car": [
+    "vehicle.car"
+   ],
+   "Pedestrian": [
+    "human.pedestrian.adult",
+    "human.pedestrian.child",
+    "human.pedestrian.construction_worker",
+    "human.pedestrian.police_officer"
+   ],
+   "Cyclist": [
+    "vehicle.bicycle",
+    "vehicle.motorcycle"
+   ],
+   "ignore_pool": [
+    "human.pedestrian.personal_mobility",
+    "human.pedestrian.stroller",
+    "human.pedestrian.wheelchair",
+    "vehicle.bus.bendy",
+    "vehicle.bus.rigid",
+    "vehicle.construction",
+    "vehicle.emergency.ambulance",
+    "vehicle.emergency.police",
+    "vehicle.trailer",
+    "vehicle.truck"
+   ],
+   "not_entered": "movable_object.*, static_object.*, animal"
+  },
+  "union": {
+   "Car": [
+    "vehicle.car",
+    "vehicle.bus.bendy",
+    "vehicle.bus.rigid",
+    "vehicle.construction",
+    "vehicle.trailer",
+    "vehicle.truck"
+   ],
+   "Pedestrian": [
+    "human.pedestrian.adult",
+    "human.pedestrian.child",
+    "human.pedestrian.construction_worker",
+    "human.pedestrian.police_officer"
+   ],
+   "Cyclist": [
+    "vehicle.bicycle",
+    "vehicle.motorcycle"
+   ],
+   "ignore_pool": [
+    "human.pedestrian.personal_mobility",
+    "human.pedestrian.stroller",
+    "human.pedestrian.wheelchair",
+    "vehicle.emergency.ambulance",
+    "vehicle.emergency.police"
+   ],
+   "not_entered": "movable_object.*, static_object.*, animal"
+  }
+ },
+ "ref_thresh": 0.3,
+ "stack_picks": {
+  "Car": 0.4,
+  "Pedestrian": 0.35,
+  "Cyclist": 0.4
+ },
+ "grade_ref": {
+  "iou0.5": {
+   "Car": {
+    "tp": 132,
+    "fp": 18468,
+    "fn": 3916,
+    "ignored": 4,
+    "precision": 0.0070967741935483875,
+    "recall": 0.03260869565217391
+   },
+   "Pedestrian": {
+    "tp": 2,
+    "fp": 5716,
+    "fn": 2266,
+    "ignored": 0,
+    "precision": 0.0003497726477789437,
+    "recall": 0.0008818342151675485
+   },
+   "Cyclist": {
+    "tp": 1,
+    "fp": 4111,
+    "fn": 284,
+    "ignored": 0,
+    "precision": 0.00024319066147859923,
+    "recall": 0.0035087719298245615
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 19,
+    "fp": 18584,
+    "fn": 4029,
+    "ignored": 1,
+    "precision": 0.0010213406439821533,
+    "recall": 0.004693675889328063
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 5718,
+    "fn": 2268,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 4112,
+    "fn": 285,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "grade_picks": {
+  "iou0.5": {
+   "Car": {
+    "tp": 122,
+    "fp": 15591,
+    "fn": 3926,
+    "ignored": 4,
+    "precision": 0.007764271622223637,
+    "recall": 0.030138339920948616
+   },
+   "Pedestrian": {
+    "tp": 2,
+    "fp": 4956,
+    "fn": 2266,
+    "ignored": 0,
+    "precision": 0.0004033884630899556,
+    "recall": 0.0008818342151675485
+   },
+   "Cyclist": {
+    "tp": 1,
+    "fp": 2876,
+    "fn": 284,
+    "ignored": 0,
+    "precision": 0.0003475842891901286,
+    "recall": 0.0035087719298245615
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 19,
+    "fp": 15697,
+    "fn": 4029,
+    "ignored": 1,
+    "precision": 0.0012089590226520743,
+    "recall": 0.004693675889328063
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 4958,
+    "fn": 2268,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 2877,
+    "fn": 285,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "grade_ref_union": {
+  "iou0.5": {
+   "Car": {
+    "tp": 135,
+    "fp": 18468,
+    "fn": 4455,
+    "ignored": 1,
+    "precision": 0.00725689404934688,
+    "recall": 0.029411764705882353
+   },
+   "Pedestrian": {
+    "tp": 2,
+    "fp": 5716,
+    "fn": 2266,
+    "ignored": 0,
+    "precision": 0.0003497726477789437,
+    "recall": 0.0008818342151675485
+   },
+   "Cyclist": {
+    "tp": 1,
+    "fp": 4111,
+    "fn": 284,
+    "ignored": 0,
+    "precision": 0.00024319066147859923,
+    "recall": 0.0035087719298245615
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 20,
+    "fp": 18584,
+    "fn": 4570,
+    "ignored": 0,
+    "precision": 0.0010750376263169211,
+    "recall": 0.004357298474945534
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 5718,
+    "fn": 2268,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 4112,
+    "fn": 285,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "grade_picks_union": {
+  "iou0.5": {
+   "Car": {
+    "tp": 125,
+    "fp": 15591,
+    "fn": 4465,
+    "ignored": 1,
+    "precision": 0.007953677780605753,
+    "recall": 0.027233115468409588
+   },
+   "Pedestrian": {
+    "tp": 2,
+    "fp": 4956,
+    "fn": 2266,
+    "ignored": 0,
+    "precision": 0.0004033884630899556,
+    "recall": 0.0008818342151675485
+   },
+   "Cyclist": {
+    "tp": 1,
+    "fp": 2876,
+    "fn": 284,
+    "ignored": 0,
+    "precision": 0.0003475842891901286,
+    "recall": 0.0035087719298245615
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 20,
+    "fp": 15697,
+    "fn": 4570,
+    "ignored": 0,
+    "precision": 0.0012725074759814214,
+    "recall": 0.004357298474945534
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 4958,
+    "fn": 2268,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 2877,
+    "fn": 285,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "ref_decoded_total": 28434,
+ "decoded_per_label": 4.307529162248144,
+ "decoded_per_label_union": 3.980680386392272,
+ "sweep_iou0.5": {
+  "Car": [
+   {
+    "thresh": 0.05,
+    "precision": 0.006130343561500131,
+    "recall": 0.04619565217391304,
+    "tp": 187,
+    "fp": 30317,
+    "fn": 3861
+   },
+   {
+    "thresh": 0.1,
+    "precision": 0.006455266138165346,
+    "recall": 0.04224308300395257,
+    "tp": 171,
+    "fp": 26319,
+    "fn": 3877
+   },
+   {
+    "thresh": 0.15,
+    "precision": 0.006503041745332494,
+    "recall": 0.038290513833992096,
+    "tp": 155,
+    "fp": 23680,
+    "fn": 3893
+   },
+   {
+    "thresh": 0.2,
+    "precision": 0.006563848342972551,
+    "recall": 0.035326086956521736,
+    "tp": 143,
+    "fp": 21643,
+    "fn": 3905
+   },
+   {
+    "thresh": 0.25,
+    "precision": 0.006839740389415876,
+    "recall": 0.03384387351778656,
+    "tp": 137,
+    "fp": 19893,
+    "fn": 3911
+   },
+   {
+    "thresh": 0.3,
+    "precision": 0.0070967741935483875,
+    "recall": 0.03260869565217391,
+    "tp": 132,
+    "fp": 18468,
+    "fn": 3916
+   },
+   {
+    "thresh": 0.35,
+    "precision": 0.007405679631465391,
+    "recall": 0.031373517786561264,
+    "tp": 127,
+    "fp": 17022,
+    "fn": 3921
+   },
+   {
+    "thresh": 0.4,
+    "precision": 0.007764271622223637,
+    "recall": 0.030138339920948616,
+    "tp": 122,
+    "fp": 15591,
+    "fn": 3926
+   },
+   {
+    "thresh": 0.45,
+    "precision": 0.008763388510223954,
+    "recall": 0.028903162055335968,
+    "tp": 117,
+    "fp": 13234,
+    "fn": 3931
+   },
+   {
+    "thresh": 0.5,
+    "precision": 0.009562242301956313,
+    "recall": 0.026926877470355732,
+    "tp": 109,
+    "fp": 11290,
+    "fn": 3939
+   },
+   {
+    "thresh": 0.55,
+    "precision": 0.010605436573311368,
+    "recall": 0.025444664031620552,
+    "tp": 103,
+    "fp": 9609,
+    "fn": 3945
+   },
+   {
+    "thresh": 0.6,
+    "precision": 0.012028967718178471,
+    "recall": 0.024209486166007904,
+    "tp": 98,
+    "fp": 8049,
+    "fn": 3950
+   },
+   {
+    "thresh": 0.65,
+    "precision": 0.012622512622512622,
+    "recall": 0.02099802371541502,
+    "tp": 85,
+    "fp": 6649,
+    "fn": 3963
+   },
+   {
+    "thresh": 0.7,
+    "precision": 0.013860273459449336,
+    "recall": 0.018280632411067192,
+    "tp": 74,
+    "fp": 5265,
+    "fn": 3974
+   },
+   {
+    "thresh": 0.75,
+    "precision": 0.014980353634577602,
+    "recall": 0.015069169960474308,
+    "tp": 61,
+    "fp": 4011,
+    "fn": 3987
+   },
+   {
+    "thresh": 0.8,
+    "precision": 0.01645952300974135,
+    "recall": 0.012104743083003952,
+    "tp": 49,
+    "fp": 2928,
+    "fn": 3999
+   },
+   {
+    "thresh": 0.85,
+    "precision": 0.020317145688800792,
+    "recall": 0.010128458498023716,
+    "tp": 41,
+    "fp": 1977,
+    "fn": 4007
+   },
+   {
+    "thresh": 0.9,
+    "precision": 0.022222222222222223,
+    "recall": 0.006175889328063241,
+    "tp": 25,
+    "fp": 1100,
+    "fn": 4023
+   },
+   {
+    "thresh": 0.95,
+    "precision": 0.028350515463917526,
+    "recall": 0.002717391304347826,
+    "tp": 11,
+    "fp": 377,
+    "fn": 4037
+   }
+  ],
+  "Pedestrian": [
+   {
+    "thresh": 0.05,
+    "precision": 0.00033575073865162506,
+    "recall": 0.002204585537918871,
+    "tp": 5,
+    "fp": 14887,
+    "fn": 2263
+   },
+   {
+    "thresh": 0.1,
+    "precision": 0.0003599712023038157,
+    "recall": 0.001763668430335097,
+    "tp": 4,
+    "fp": 11108,
+    "fn": 2264
+   },
+   {
+    "thresh": 0.15,
+    "precision": 0.0003329633740288568,
+    "recall": 0.0013227513227513227,
+    "tp": 3,
+    "fp": 9007,
+    "fn": 2265
+   },
+   {
+    "thresh": 0.2,
+    "precision": 0.0003925160277377993,
+    "recall": 0.0013227513227513227,
+    "tp": 3,
+    "fp": 7640,
+    "fn": 2265
+   },
+   {
+    "thresh": 0.25,
+    "precision": 0.00030543677458766036,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 6546,
+    "fn": 2266
+   },
+   {
+    "thresh": 0.3,
+    "precision": 0.0003497726477789437,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 5716,
+    "fn": 2266
+   },
+   {
+    "thresh": 0.35,
+    "precision": 0.0004033884630899556,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 4956,
+    "fn": 2266
+   },
+   {
+    "thresh": 0.4,
+    "precision": 0.00045840018336007336,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 4361,
+    "fn": 2266
+   },
+   {
+    "thresh": 0.45,
+    "precision": 0.0005289605924358636,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 3779,
+    "fn": 2266
+   },
+   {
+    "thresh": 0.5,
+    "precision": 0.0006167129201356768,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 3241,
+    "fn": 2266
+   },
+   {
+    "thresh": 0.55,
+    "precision": 0.0007328691828508611,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 2727,
+    "fn": 2266
+   },
+   {
+    "thresh": 0.6,
+    "precision": 0.000437636761487965,
+    "recall": 0.0004409171075837742,
+    "tp": 1,
+    "fp": 2284,
+    "fn": 2267
+   },
+   {
+    "thresh": 0.65,
+    "precision": 0.0005359056806002144,
+    "recall": 0.0004409171075837742,
+    "tp": 1,
+    "fp": 1865,
+    "fn": 2267
+   },
+   {
+    "thresh": 0.7,
+    "precision": 0.0006849315068493151,
+    "recall": 0.0004409171075837742,
+    "tp": 1,
+    "fp": 1459,
+    "fn": 2267
+   },
+   {
+    "thresh": 0.75,
+    "precision": 0.0009099181073703367,
+    "recall": 0.0004409171075837742,
+    "tp": 1,
+    "fp": 1098,
+    "fn": 2267
+   },
+   {
+    "thresh": 0.8,
+    "precision": 0.0013089005235602095,
+    "recall": 0.0004409171075837742,
+    "tp": 1,
+    "fp": 763,
+    "fn": 2267
+   },
+   {
+    "thresh": 0.85,
+    "precision": 0.0022123893805309734,
+    "recall": 0.0004409171075837742,
+    "tp": 1,
+    "fp": 451,
+    "fn": 2267
+   },
+   {
+    "thresh": 0.9,
+    "precision": 0.004975124378109453,
+    "recall": 0.0004409171075837742,
+    "tp": 1,
+    "fp": 200,
+    "fn": 2267
+   },
+   {
+    "thresh": 0.95,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 48,
+    "fn": 2268
+   }
+  ],
+  "Cyclist": [
+   {
+    "thresh": 0.05,
+    "precision": 0.00014484356894553882,
+    "recall": 0.007017543859649123,
+    "tp": 2,
+    "fp": 13806,
+    "fn": 283
+   },
+   {
+    "thresh": 0.1,
+    "precision": 0.00020887728459530026,
+    "recall": 0.007017543859649123,
+    "tp": 2,
+    "fp": 9573,
+    "fn": 283
+   },
+   {
+    "thresh": 0.15,
+    "precision": 0.00013466199838405601,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 7425,
+    "fn": 284
+   },
+   {
+    "thresh": 0.2,
+    "precision": 0.00016700066800267202,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 5987,
+    "fn": 284
+   },
+   {
+    "thresh": 0.25,
+    "precision": 0.0002025111381125962,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 4937,
+    "fn": 284
+   },
+   {
+    "thresh": 0.3,
+    "precision": 0.00024319066147859923,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 4111,
+    "fn": 284
+   },
+   {
+    "thresh": 0.35,
+    "precision": 0.0002911208151382824,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 3434,
+    "fn": 284
+   },
+   {
+    "thresh": 0.4,
+    "precision": 0.0003475842891901286,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 2876,
+    "fn": 284
+   },
+   {
+    "thresh": 0.45,
+    "precision": 0.0004178854993731718,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 2392,
+    "fn": 284
+   },
+   {
+    "thresh": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 1982,
+    "fn": 285
+   },
+   {
+    "thresh": 0.55,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 1631,
+    "fn": 285
+   },
+   {
+    "thresh": 0.6,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 1291,
+    "fn": 285
+   },
+   {
+    "thresh": 0.65,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 1043,
+    "fn": 285
+   },
+   {
+    "thresh": 0.7,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 780,
+    "fn": 285
+   },
+   {
+    "thresh": 0.75,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 580,
+    "fn": 285
+   },
+   {
+    "thresh": 0.8,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 402,
+    "fn": 285
+   },
+   {
+    "thresh": 0.85,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 233,
+    "fn": 285
+   },
+   {
+    "thresh": 0.9,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 84,
+    "fn": 285
+   },
+   {
+    "thresh": 0.95,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 16,
+    "fn": 285
+   }
+  ]
+ },
+ "original_vs_union_ref_iou0.5": {
+  "Car": {
+   "original": {
+    "precision": 0.0070967741935483875,
+    "recall": 0.03260869565217391,
+    "tp": 132,
+    "fp": 18468,
+    "fn": 3916
+   },
+   "union": {
+    "precision": 0.00725689404934688,
+    "recall": 0.029411764705882353,
+    "tp": 135,
+    "fp": 18468,
+    "fn": 4455
+   },
+   "tp_delta": 3
+  },
+  "Pedestrian": {
+   "original": {
+    "precision": 0.0003497726477789437,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 5716,
+    "fn": 2266
+   },
+   "union": {
+    "precision": 0.0003497726477789437,
+    "recall": 0.0008818342151675485,
+    "tp": 2,
+    "fp": 5716,
+    "fn": 2266
+   },
+   "tp_delta": 0
+  },
+  "Cyclist": {
+   "original": {
+    "precision": 0.00024319066147859923,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 4111,
+    "fn": 284
+   },
+   "union": {
+    "precision": 0.00024319066147859923,
+    "recall": 0.0035087719298245615,
+    "tp": 1,
+    "fp": 4111,
+    "fn": 284
+   },
+   "tp_delta": 0
+  }
+ },
+ "reproduction_gate": {
+  "expected_source": "lidar-nuscenes-mini-summary-his-run-nov29.json (rung 8 run of record, IoU 0.5 at the 0.30 reference)",
+  "expected": {
+   "Car": {
+    "tp": 132,
+    "fp": 18468,
+    "fn": 3916,
+    "precision": 0.0070967741935483875,
+    "recall": 0.03260869565217391
+   },
+   "Pedestrian": {
+    "tp": 2,
+    "fp": 5716,
+    "fn": 2266
+   },
+   "Cyclist": {
+    "tp": 1,
+    "fp": 4111,
+    "fn": 284
+   }
+  },
+  "expected_ref_decoded_total": 28434,
+  "car_counts_exact": true,
+  "car_precision_exact": true,
+  "car_recall_exact": true,
+  "pedestrian_counts_exact": true,
+  "cyclist_counts_exact": true,
+  "ref_decoded_total_exact": true,
+  "ped_cyc_identical_across_rulers": true,
+  "all_passed": true
+ },
+ "predictions": {
+  "U1_union_recall_band": false,
+  "U2_union_tp_growth": false,
+  "U3_union_precision_below_0.02": true
+ },
+ "prediction_values": {
+  "car_recall_original": 0.03260869565217391,
+  "car_recall_union": 0.029411764705882353,
+  "car_tp_original": 132,
+  "car_tp_union": 135,
+  "car_tp_growth_min_required": 165,
+  "car_precision_union": 0.00725689404934688
+ },
+ "claim_fence": "Nothing in this build is tuned on nuScenes. The union ruler is a different measurement of the same detections, reported beside the original ruler's numbers, never replacing them; rung 8's filed numbers stand.",
+ "timing_s": {
+  "acquire_s": 0.404,
+  "adapt_s": 0.873,
+  "infer_s": 330.394,
+  "grade_s": 817.72
+ }
+}

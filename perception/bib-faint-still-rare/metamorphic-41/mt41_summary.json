@@ -1,0 +1,42 @@
+{
+ "verdicts": {
+  "MT41-P1": true,
+  "MT41-P2": true,
+  "MT41-P3_unit_true_exact": true,
+  "MT41-P3_fixed_swing": 0.264,
+  "MT41-P3": true,
+  "MT41-P4_spearman": 1.0,
+  "MT41-P4": true,
+  "MT41-P5_tp_mono": true,
+  "MT41-P5_recall_gap": 0.0125,
+  "MT41-P5": true
+ },
+ "coverage": {
+  "functions_exercised": [
+   "detect",
+   "grade_counts"
+  ],
+  "relations_run": [
+   "identity",
+   "label_shuffle",
+   "intensity_unit_true",
+   "intensity_fixed_threshold",
+   "ranking",
+   "frame_drop"
+  ],
+  "real_grader": {
+   "path": "/home/hatch/workspace/goals/motion-planning-learning-portfolio/files/edge-case-gap/edge-case-gap.py",
+   "py_compile": "OK",
+   "grader_functions_present": [
+    "bev_iou",
+    "greedy_match_det",
+    "blind_clusters",
+    "ground_heights",
+    "voxelize",
+    "decode",
+    "nms"
+   ],
+   "note": "presence + compile verified; relations above run on the included reference grader, NOT on the real grader matching code - that seam is stated, not hidden"
+  }
+ }
+}

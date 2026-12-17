@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# C++ build outputs
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+a.out
+build/
+
+# ROS 2 / colcon
+install/
+log/
+.colcon/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

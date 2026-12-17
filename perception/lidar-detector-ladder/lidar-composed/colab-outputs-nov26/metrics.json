@@ -1,0 +1,322 @@
+{
+ "session": "LiDAR composed perception run - the pillars stack's three chosen improvements (swept per-class thresholds, ego-motion-compensated matcher, persistence filter K=3) assembled on the cap-fix record, KITTI odometry sequence 00",
+ "detector": "PointPillars, OpenPCDet-trained KITTI checkpoint exported to ONNX by NVIDIA's CUDA-PointPillars project; repaired graph as in the sibling lidar-3d build; nothing trained in this notebook",
+ "model_sha256": "b48eada794191301b1255a327542b772152fd9a9364b2c7c184e11e58bcbf517",
+ "model_repair": {
+  "keepdims_fixed": 1,
+  "nodes_added": 21,
+  "initializers_checked": 60
+ },
+ "archive": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_velodyne.zip",
+ "sequence": "00",
+ "frame_range": [
+  0,
+  199
+ ],
+ "cross_check": {
+  "points": 17238,
+  "voxels": 3947,
+  "occupied_pillars": 3947,
+  "pillars_dropped": 0,
+  "inference_s": 2.692,
+  "candidates": 262,
+  "after_nms": 24,
+  "kept_total": 11,
+  "kept_car": 10,
+  "kept_pedestrian": 1,
+  "kept_cyclist": 0
+ },
+ "record": {
+  "source": "regenerated through the cap-fix pipeline in this run; asserted against the cap-fix record of record (lidar-cap-fix desk + Colab runs, identical on all 200 frames)",
+  "frames": 200,
+  "frames_sampled_at_cap": 22,
+  "totals_at_0.30": {
+   "car": 1941,
+   "pedestrian": 124,
+   "cyclist": 99
+  },
+  "frames_differing_from_record": 0,
+  "stored_as": "detections.json"
+ },
+ "composition": {
+  "thresholds": {
+   "Car": 0.4,
+   "Pedestrian": 0.35,
+   "Cyclist": 0.4
+  },
+  "matcher_gate_m": 2.0,
+  "max_misses": 3,
+  "persistence_K_headline": 3,
+  "stream_totals_at_picks": {
+   "car": 1725,
+   "pedestrian": 70,
+   "cyclist": 47
+  },
+  "threshold_removed_share": {
+   "car": 0.1113,
+   "pedestrian": 0.4355,
+   "cyclist": 0.5253
+  }
+ },
+ "arm_a_thresholds_plain_matcher": {
+  "car": {
+   "detections": 1725,
+   "unique_tracks": 181,
+   "length_median": 1,
+   "length_p90": 38,
+   "length_max": 74,
+   "share_detections_in_tracks_ge5": 0.899,
+   "deaths": {
+    "lost": 168,
+    "gap": 0,
+    "end_of_run": 13
+   }
+  },
+  "pedestrian": {
+   "detections": 70,
+   "unique_tracks": 47,
+   "length_median": 1,
+   "length_p90": 3,
+   "length_max": 5,
+   "share_detections_in_tracks_ge5": 0.143,
+   "deaths": {
+    "lost": 46,
+    "gap": 0,
+    "end_of_run": 1
+   }
+  },
+  "cyclist": {
+   "detections": 47,
+   "unique_tracks": 34,
+   "length_median": 1.0,
+   "length_p90": 2,
+   "length_max": 5,
+   "share_detections_in_tracks_ge5": 0.106,
+   "deaths": {
+    "lost": 34,
+    "gap": 0,
+    "end_of_run": 0
+   }
+  }
+ },
+ "arm_b_thresholds_egocomp_matcher": {
+  "car": {
+   "detections": 1725,
+   "unique_tracks": 99,
+   "length_median": 5,
+   "length_p90": 53,
+   "length_max": 75,
+   "share_detections_in_tracks_ge5": 0.966,
+   "deaths": {
+    "lost": 87,
+    "gap": 0,
+    "end_of_run": 12
+   }
+  },
+  "pedestrian": {
+   "detections": 70,
+   "unique_tracks": 46,
+   "length_median": 1.0,
+   "length_p90": 3,
+   "length_max": 7,
+   "share_detections_in_tracks_ge5": 0.171,
+   "deaths": {
+    "lost": 45,
+    "gap": 0,
+    "end_of_run": 1
+   }
+  },
+  "cyclist": {
+   "detections": 47,
+   "unique_tracks": 36,
+   "length_median": 1.0,
+   "length_p90": 2,
+   "length_max": 3,
+   "share_detections_in_tracks_ge5": 0.0,
+   "deaths": {
+    "lost": 36,
+    "gap": 0,
+    "end_of_run": 0
+   }
+  }
+ },
+ "arm_b_persistence_surgery": {
+  "Car/K1": {
+   "detections_total": 1725,
+   "reported": 1725,
+   "removed": 0,
+   "bite": 0.0,
+   "removed_by_track_length": {},
+   "persistent_share_of_reported": 0.9658
+  },
+  "Car/K2": {
+   "detections_total": 1725,
+   "reported": 1685,
+   "removed": 40,
+   "bite": 0.0232,
+   "removed_by_track_length": {
+    "1": 40
+   },
+   "persistent_share_of_reported": 0.9887
+  },
+  "Car/K3": {
+   "detections_total": 1725,
+   "reported": 1675,
+   "removed": 50,
+   "bite": 0.029,
+   "removed_by_track_length": {
+    "1": 40,
+    "2": 10
+   },
+   "persistent_share_of_reported": 0.9946
+  },
+  "Pedestrian/K1": {
+   "detections_total": 70,
+   "reported": 70,
+   "removed": 0,
+   "bite": 0.0,
+   "removed_by_track_length": {},
+   "persistent_share_of_reported": 0.1714
+  },
+  "Pedestrian/K2": {
+   "detections_total": 70,
+   "reported": 35,
+   "removed": 35,
+   "bite": 0.5,
+   "removed_by_track_length": {
+    "1": 35
+   },
+   "persistent_share_of_reported": 0.3429
+  },
+  "Pedestrian/K3": {
+   "detections_total": 70,
+   "reported": 27,
+   "removed": 43,
+   "bite": 0.6143,
+   "removed_by_track_length": {
+    "1": 35,
+    "2": 8
+   },
+   "persistent_share_of_reported": 0.4444
+  },
+  "Cyclist/K1": {
+   "detections_total": 47,
+   "reported": 47,
+   "removed": 0,
+   "bite": 0.0,
+   "removed_by_track_length": {},
+   "persistent_share_of_reported": 0.0
+  },
+  "Cyclist/K2": {
+   "detections_total": 47,
+   "reported": 19,
+   "removed": 28,
+   "bite": 0.5957,
+   "removed_by_track_length": {
+    "1": 28
+   },
+   "persistent_share_of_reported": 0.0
+  },
+  "Cyclist/K3": {
+   "detections_total": 47,
+   "reported": 9,
+   "removed": 38,
+   "bite": 0.8085,
+   "removed_by_track_length": {
+    "1": 28,
+    "2": 10
+   },
+   "persistent_share_of_reported": 0.0
+  }
+ },
+ "arm_b_delay_bill": {
+  "K1": 0.0,
+  "K2": 0.0316,
+  "K3": 0.0632
+ },
+ "timing": {
+  "machine": "Linux-6.6.159+-x86_64-with-glibc2.39 | 2 vCPU | provider ['CPUExecutionProvider'] | python 3.13.18 | numpy 2.4.6 | onnxruntime 1.32.0",
+  "acquisition_load_s": 408.2,
+  "stages_ms_per_frame": {
+   "detect": 1786.23,
+   "threshold": 0.02,
+   "match_a": 0.54,
+   "match_b": 0.41,
+   "score": 0.01,
+   "persist": 0.07
+  },
+  "detect_inference_median_s": 1.211
+ },
+ "reference_expectations": {
+  "note": "isolated effects, measured on other records - reference, not reproduction targets",
+  "thresholds_object_slice": {
+   "stream_cut": {
+    "car": -0.119,
+    "pedestrian": -0.241,
+    "cyclist": -0.45
+   },
+   "PR_at_picks": {
+    "car": [
+     0.701,
+     0.962
+    ],
+    "pedestrian": [
+     0.274,
+     0.708
+    ],
+    "cyclist": [
+     0.5,
+     0.917
+    ]
+   }
+  },
+  "egocomp_capskip_record": {
+   "car_lost": [
+    152,
+    102
+   ],
+   "total_tracks": [
+    320,
+    266
+   ],
+   "car_share_ge5": [
+    0.887,
+    0.932
+   ]
+  },
+  "persistence_capskip_0.30_plain": {
+   "bite_K3": {
+    "car": 0.082,
+    "pedestrian": 0.646,
+    "cyclist": 0.791
+   },
+   "reported_persistent_share_K3": {
+    "car": 0.967,
+    "pedestrian": 0.45,
+    "cyclist": 0.474
+   },
+   "delay_bill_K3": 0.083
+  }
+ },
+ "prediction_grades": {
+  "C1 gate: cross-check exact and the record reproduces cap-fix on all 200 frames": true,
+  "C2 threshold bite in bands (Car 8-16%, Ped 18-32%, Cyc 35-52%)": false,
+  "C3 arm A below the cap-skip reference (tracks 230-300, Car lost 95-145, median 2)": false,
+  "C4 ego-comp pays in composition (Car lost -20..-40%, total tracks -8..-18%)": false,
+  "C5 arm B Car share in tracks >=5 exceeds arm A by +0.02..+0.06": false,
+  "C6 interaction: K=3 bite smaller than isolated for every class, in bands": false,
+  "C7 reported stream is the persistent core (shares >= 0.93/0.45/0.45, delay <= 12%)": false,
+  "C8 arm B median Car length in 2..4, not reaching 5": false
+ },
+ "run_wall_s_detect_loop": 357.2,
+ "provider": [
+  "CPUExecutionProvider"
+ ],
+ "versions": {
+  "python": "3.13.18",
+  "onnxruntime": "1.32.0",
+  "onnx": "1.23.2",
+  "numpy": "2.4.6"
+ },
+ "honest_scope": "Structural grading only: sequence 00 ships without labels, so no precision or recall is computed or claimed for the composed stream; the thresholds' labelled effect stands in the sweep build's table on its own population. The matcher arms use ground-truth poses (an oracle). The dense stretch (frames 88-109) is read through the cap fix's seeded sampling, so its detections are unbiased estimates, not full-pillar readings. Track counts are counts of the stated mechanisms, not ground-truth object counts; ID switches are possible and uncounted."
+}

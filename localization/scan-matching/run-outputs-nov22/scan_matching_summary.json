@@ -1,0 +1,81 @@
+{
+  "session": "Scan matching - ICP and NDT (localization rep)",
+  "data": {
+    "kind": "generated 2D scene (no download)",
+    "scene": "room outline: 8 segments + 1 circular pillar, sampled every ~0.07 m",
+    "scan_a_points": 555,
+    "scan_b_points": 555,
+    "noise_sigma_m": 0.02,
+    "seed": 7
+  },
+  "ground_truth_A_to_B": {
+    "rotation_deg": 12.0,
+    "translation_m": [
+      0.6,
+      -0.4
+    ]
+  },
+  "convention": "Scan B = R_gt @ Scan A + t_gt (+ noise). Matchers recover B->A; the notebook inverts that before scoring against ground truth.",
+  "icp": {
+    "label": "ICP nominal",
+    "recovered_angle_deg": 11.962258204827876,
+    "rotation_error_deg": 0.03774179517212417,
+    "recovered_t": [
+      0.6016425832241594,
+      -0.4034603458739975
+    ],
+    "translation_error_m": 0.003830414235560077,
+    "iterations": 20,
+    "mean_pair_distance_first_m": 0.5009993092896478,
+    "mean_pair_distance_final_m": 0.023015118424925936,
+    "history_m": [
+      0.5009993092896478,
+      0.3880991980077639,
+      0.2990863370079589,
+      0.2244803720964543,
+      0.1671645282987906,
+      0.12445289404264334,
+      0.093048424029767,
+      0.06875349993701046,
+      0.05319314907713538,
+      0.04230926809665585,
+      0.0354402078208723,
+      0.03200187569375132,
+      0.028265455958057174,
+      0.025294921996375275,
+      0.02358587875463919,
+      0.023099875548644785,
+      0.023023102365588306,
+      0.023016471042298963,
+      0.023015118424925946,
+      0.023015118424925936
+    ]
+  },
+  "ndt": {
+    "label": "NDT nominal",
+    "recovered_angle_deg": 11.93796364405592,
+    "rotation_error_deg": 0.06203635594408041,
+    "recovered_t": [
+      0.599688261755659,
+      -0.40353589795634326
+    ],
+    "translation_error_m": 0.0035496133719965972,
+    "cell_size_m": 0.8,
+    "occupied_cells": 49,
+    "optimiser_iterations": 129
+  },
+  "failure_case": {
+    "label": "ICP failure case (90 deg)",
+    "true_angle_deg": 90.0,
+    "recovered_angle_deg": -87.87853578813812,
+    "rotation_error_deg": 177.87853578813812,
+    "recovered_t": [
+      0.47661010553233285,
+      -0.1176246644647696
+    ],
+    "translation_error_m": 0.30815725883934,
+    "iterations": 94,
+    "final_mean_pair_distance_m": 0.3895043871531828
+  },
+  "labels": "Generated-scene learning-rep numbers. Methods and failure mode are real; the world is simplified (clean geometry, Gaussian noise, full overlap in the nominal case). NOT a real-LiDAR benchmark."
+}

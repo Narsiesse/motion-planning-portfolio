@@ -1,0 +1,397 @@
+=== DRIVE 2018_03_06/0006 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2018_03_06_0006 Mon Nov 30 05:20:08 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2018_03_06/0006] 100 frames
+[2018_03_06/0006] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP     81 FP   8779 FN    152 ign    19  P 0.0091  R 0.3476
+  iou0.5 Pedestrian  TP      0 FP   1667 FN      0 ign     1  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1681 FN      0 ign     4  P 0.0000  R 0.0000
+  iou0.7 Car         TP     22 FP   8855 FN    211 ign     2  P 0.0025  R 0.0944
+  iou0.7 Pedestrian  TP      0 FP   1668 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1685 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP     81 FP   6432 FN    152 ign    19  P 0.0124  R 0.3476
+  iou0.5 Pedestrian  TP      0 FP   1480 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1245 FN      0 ign     2  P 0.0000  R 0.0000
+  iou0.7 Car         TP     22 FP   6508 FN    211 ign     2  P 0.0034  R 0.0944
+  iou0.7 Pedestrian  TP      0 FP   1480 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1247 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': True, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.3476, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== DRIVE 2018_03_06/0006 exit 0 Mon Nov 30 05:26:55 EST 2026 ===
+=== DRIVE 2018_03_06/0010 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2018_03_06_0010 Mon Nov 30 05:26:55 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2018_03_06/0010] 100 frames
+[2018_03_06/0010] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    216 FP   6829 FN    554 ign     4  P 0.0307  R 0.2805
+  iou0.5 Pedestrian  TP      0 FP   1673 FN     80 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1565 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     54 FP   6995 FN    716 ign     0  P 0.0077  R 0.0701
+  iou0.7 Pedestrian  TP      0 FP   1673 FN     80 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1565 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    214 FP   5178 FN    556 ign     4  P 0.0397  R 0.2779
+  iou0.5 Pedestrian  TP      0 FP   1433 FN     80 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1153 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     54 FP   5342 FN    716 ign     0  P 0.0100  R 0.0701
+  iou0.7 Pedestrian  TP      0 FP   1433 FN     80 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1153 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.2805, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== DRIVE 2018_03_06/0010 exit 0 Mon Nov 30 05:38:19 EST 2026 ===
+=== DRIVE 2018_03_07/0004 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2018_03_07_0004 Mon Nov 30 05:38:19 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2018_03_07/0004] 100 frames
+[2018_03_07/0004] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP     46 FP   8487 FN   2093 ign     1  P 0.0054  R 0.0215
+  iou0.5 Pedestrian  TP     16 FP   1550 FN    456 ign     0  P 0.0102  R 0.0339
+  iou0.5 Cyclist     TP      0 FP   1601 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP      2 FP   8532 FN   2137 ign     0  P 0.0002  R 0.0009
+  iou0.7 Pedestrian  TP      0 FP   1566 FN    472 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1601 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP     44 FP   6672 FN   2095 ign     1  P 0.0066  R 0.0206
+  iou0.5 Pedestrian  TP     16 FP   1331 FN    456 ign     0  P 0.0119  R 0.0339
+  iou0.5 Cyclist     TP      0 FP   1214 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP      2 FP   6715 FN   2137 ign     0  P 0.0003  R 0.0009
+  iou0.7 Pedestrian  TP      0 FP   1347 FN    472 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1214 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.0215, 'ped_recall_ref_iou05': 0.0339, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== DRIVE 2018_03_07/0004 exit 0 Mon Nov 30 05:54:57 EST 2026 ===
+=== DRIVE 2019_02_27/0008 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2019_02_27_0008 Mon Nov 30 05:54:57 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0008] 96 frames
+[2019_02_27/0008] done (96 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 96 frames:
+  iou0.5 Car         TP    228 FP   8440 FN    166 ign     1  P 0.0263  R 0.5787
+  iou0.5 Pedestrian  TP      0 FP   1157 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1098 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     55 FP   8614 FN    339 ign     0  P 0.0063  R 0.1396
+  iou0.7 Pedestrian  TP      0 FP   1157 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1098 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 96 frames:
+  iou0.5 Car         TP    228 FP   5949 FN    166 ign     1  P 0.0369  R 0.5787
+  iou0.5 Pedestrian  TP      0 FP    958 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP    776 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     55 FP   6123 FN    339 ign     0  P 0.0089  R 0.1396
+  iou0.7 Pedestrian  TP      0 FP    958 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP    776 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.5787, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== DRIVE 2019_02_27/0008 exit 0 Mon Nov 30 06:01:39 EST 2026 ===
+=== DRIVE 2019_02_27/0009 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2019_02_27_0009 Mon Nov 30 06:01:39 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0009] 100 frames
+[2019_02_27/0009] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    115 FP   8413 FN    133 ign     1  P 0.0135  R 0.4637
+  iou0.5 Pedestrian  TP      0 FP   1412 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1463 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     32 FP   8497 FN    216 ign     0  P 0.0038  R 0.1290
+  iou0.7 Pedestrian  TP      0 FP   1412 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1463 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    113 FP   5870 FN    135 ign     1  P 0.0189  R 0.4556
+  iou0.5 Pedestrian  TP      0 FP   1227 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1108 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     31 FP   5953 FN    217 ign     0  P 0.0052  R 0.1250
+  iou0.7 Pedestrian  TP      0 FP   1227 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1108 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': True, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.4637, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== DRIVE 2019_02_27/0009 exit 0 Mon Nov 30 06:06:12 EST 2026 ===
+=== DRIVE 2019_02_27/0020 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2019_02_27_0020 Mon Nov 30 06:06:12 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0020] 98 frames
+[2019_02_27/0020] done (98 frames cumulative)
+=== DRIVE 2019_02_27/0031 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2019_02_27_0031 Mon Nov 30 10:19:48 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0031] 100 frames
+[2019_02_27/0031] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    408 FP   9614 FN    785 ign     6  P 0.0407  R 0.3420
+  iou0.5 Pedestrian  TP      0 FP   1133 FN     78 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1124 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     90 FP   9938 FN   1103 ign     0  P 0.0090  R 0.0754
+  iou0.7 Pedestrian  TP      0 FP   1133 FN     78 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1124 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    405 FP   6727 FN    788 ign     6  P 0.0568  R 0.3395
+  iou0.5 Pedestrian  TP      0 FP    952 FN     78 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP    806 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     90 FP   7048 FN   1103 ign     0  P 0.0126  R 0.0754
+  iou0.7 Pedestrian  TP      0 FP    952 FN     78 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP    806 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': True, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.342, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== DRIVE 2019_02_27/0051 -> files/showpiece-staging/map-builds/lidar-cadc-trip/desk-run-parts/2019_02_27_0051 Mon Nov 30 10:31:42 EST 2026 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0051] 100 frames
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0058] 100 frames
+[2019_02_27/0058] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    264 FP   7783 FN    276 ign    32  P 0.0328  R 0.4889
+  iou0.5 Pedestrian  TP     10 FP   2223 FN    167 ign     0  P 0.0045  R 0.0565
+  iou0.5 Cyclist     TP      0 FP   1908 FN      0 ign     2  P 0.0000  R 0.0000
+  iou0.7 Car         TP     81 FP   7998 FN    459 ign     0  P 0.0100  R 0.1500
+  iou0.7 Pedestrian  TP      0 FP   2233 FN    177 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1910 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    261 FP   6102 FN    279 ign    32  P 0.0410  R 0.4833
+  iou0.5 Pedestrian  TP     10 FP   1987 FN    167 ign     0  P 0.0050  R 0.0565
+  iou0.5 Cyclist     TP      0 FP   1469 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     79 FP   6316 FN    461 ign     0  P 0.0124  R 0.1463
+  iou0.7 Pedestrian  TP      0 FP   1997 FN    177 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1469 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.4889, 'ped_recall_ref_iou05': 0.0565, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0059] 100 frames
+[2019_02_27/0059] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    174 FP   7875 FN    542 ign     2  P 0.0216  R 0.2430
+  iou0.5 Pedestrian  TP      8 FP   1866 FN    728 ign     0  P 0.0043  R 0.0109
+  iou0.5 Cyclist     TP      0 FP   1687 FN      0 ign     1  P 0.0000  R 0.0000
+  iou0.7 Car         TP     46 FP   8005 FN    670 ign     0  P 0.0057  R 0.0642
+  iou0.7 Pedestrian  TP      0 FP   1874 FN    736 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1688 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    174 FP   5842 FN    542 ign     2  P 0.0289  R 0.2430
+  iou0.5 Pedestrian  TP      8 FP   1640 FN    728 ign     0  P 0.0049  R 0.0109
+  iou0.5 Cyclist     TP      0 FP   1272 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     46 FP   5972 FN    670 ign     0  P 0.0076  R 0.0642
+  iou0.7 Pedestrian  TP      0 FP   1648 FN    736 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1272 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.243, 'ped_recall_ref_iou05': 0.0109, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0066] 75 frames
+[2019_02_27/0066] done (75 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 75 frames:
+  iou0.5 Car         TP    221 FP   7688 FN    430 ign     8  P 0.0279  R 0.3395
+  iou0.5 Pedestrian  TP      2 FP    839 FN     92 ign     0  P 0.0024  R 0.0213
+  iou0.5 Cyclist     TP      0 FP    835 FN      0 ign     1  P 0.0000  R 0.0000
+  iou0.7 Car         TP     54 FP   7863 FN    597 ign     0  P 0.0068  R 0.0829
+  iou0.7 Pedestrian  TP      1 FP    840 FN     93 ign     0  P 0.0012  R 0.0106
+  iou0.7 Cyclist     TP      0 FP    836 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 75 frames:
+  iou0.5 Car         TP    220 FP   5502 FN    431 ign     8  P 0.0384  R 0.3379
+  iou0.5 Pedestrian  TP      2 FP    702 FN     92 ign     0  P 0.0028  R 0.0213
+  iou0.5 Cyclist     TP      0 FP    596 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     54 FP   5676 FN    597 ign     0  P 0.0094  R 0.0829
+  iou0.7 Pedestrian  TP      1 FP    703 FN     93 ign     0  P 0.0014  R 0.0106
+  iou0.7 Cyclist     TP      0 FP    596 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': True, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.3395, 'ped_recall_ref_iou05': 0.0213, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0073] 100 frames
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0073] 100 frames
+[2019_02_27/0073] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    149 FP   8749 FN    480 ign    13  P 0.0167  R 0.2369
+  iou0.5 Pedestrian  TP      6 FP   1436 FN    277 ign     0  P 0.0042  R 0.0212
+  iou0.5 Cyclist     TP      0 FP   1275 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     32 FP   8879 FN    597 ign     0  P 0.0036  R 0.0509
+  iou0.7 Pedestrian  TP      0 FP   1442 FN    283 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1275 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    148 FP   6390 FN    481 ign    13  P 0.0226  R 0.2353
+  iou0.5 Pedestrian  TP      6 FP   1234 FN    277 ign     0  P 0.0048  R 0.0212
+  iou0.5 Cyclist     TP      0 FP    906 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     32 FP   6519 FN    597 ign     0  P 0.0049  R 0.0509
+  iou0.7 Pedestrian  TP      0 FP   1240 FN    283 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP    906 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.2369, 'ped_recall_ref_iou05': 0.0212, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0076] 100 frames
+[2019_02_27/0076] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    101 FP   9383 FN    257 ign     5  P 0.0106  R 0.2821
+  iou0.5 Pedestrian  TP      0 FP   1322 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1341 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     29 FP   9460 FN    329 ign     0  P 0.0031  R 0.0810
+  iou0.7 Pedestrian  TP      0 FP   1322 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1341 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    101 FP   7243 FN    257 ign     5  P 0.0138  R 0.2821
+  iou0.5 Pedestrian  TP      0 FP   1133 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP    974 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     29 FP   7320 FN    329 ign     0  P 0.0039  R 0.0810
+  iou0.7 Pedestrian  TP      0 FP   1133 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP    974 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.2821, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0079] 84 frames
+[2019_02_27/0079] done (84 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 84 frames:
+  iou0.5 Car         TP    141 FP   6820 FN    186 ign     5  P 0.0203  R 0.4312
+  iou0.5 Pedestrian  TP      0 FP   1271 FN    163 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1091 FN      0 ign     1  P 0.0000  R 0.0000
+  iou0.7 Car         TP     35 FP   6929 FN    292 ign     2  P 0.0050  R 0.1070
+  iou0.7 Pedestrian  TP      0 FP   1271 FN    163 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1092 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 84 frames:
+  iou0.5 Car         TP    141 FP   5259 FN    186 ign     4  P 0.0261  R 0.4312
+  iou0.5 Pedestrian  TP      0 FP   1124 FN    163 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP    830 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     35 FP   5368 FN    292 ign     1  P 0.0065  R 0.1070
+  iou0.7 Pedestrian  TP      0 FP   1124 FN    163 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP    830 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': True, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': False}
+prediction values: {'car_recall_ref_iou05': 0.4312, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 19, 'animal_hits_ref_2m': 6, 'animal_hits_picks_2m': 6}
+=== drive 2019_02_27/0020 start 2026-11-30T17:48:32+00:00 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0020] 98 frames
+[2019_02_27/0020] done (98 frames cumulative)
+=== drive 2019_02_27/0020 RETRY start 2026-11-30T17:59:20+00:00 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0020] 98 frames
+[2019_02_27/0020] done (98 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 98 frames:
+  iou0.5 Car         TP    225 FP   8891 FN   1618 ign    36  P 0.0247  R 0.1221
+  iou0.5 Pedestrian  TP     27 FP   2338 FN   1392 ign     1  P 0.0114  R 0.0190
+  iou0.5 Cyclist     TP      0 FP   2028 FN      0 ign     2  P 0.0000  R 0.0000
+  iou0.7 Car         TP     33 FP   9119 FN   1810 ign     0  P 0.0036  R 0.0179
+  iou0.7 Pedestrian  TP      2 FP   2364 FN   1417 ign     0  P 0.0008  R 0.0014
+  iou0.7 Cyclist     TP      0 FP   2030 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 98 frames:
+  iou0.5 Car         TP    220 FP   6273 FN   1623 ign    36  P 0.0339  R 0.1194
+  iou0.5 Pedestrian  TP     27 FP   2063 FN   1392 ign     1  P 0.0129  R 0.0190
+  iou0.5 Cyclist     TP      0 FP   1520 FN      0 ign     1  P 0.0000  R 0.0000
+  iou0.7 Car         TP     33 FP   6496 FN   1810 ign     0  P 0.0051  R 0.0179
+  iou0.7 Pedestrian  TP      2 FP   2089 FN   1417 ign     0  P 0.0010  R 0.0014
+  iou0.7 Cyclist     TP      0 FP   1521 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.1221, 'ped_recall_ref_iou05': 0.019, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== drive 2019_02_27/0020 exit 0 2026-11-30T19:00:22+00:00 ===
+=== drive 2019_02_27/0051 start 2026-11-30T19:00:53+00:00 ===
+FREEZE OK manifest ebcf5ccbbbff
+test drives in scope: 1
+PIN OK checkpoint file c37fa8eb54f2
+PIN OK checkpoint member digest 862e2ab8dd44
+checkpoint loaded: 122,187 params on cpu
+[2019_02_27/0051] 100 frames
+[2019_02_27/0051] done (100 frames cumulative)
+SUMMARY WRITTEN
+REFERENCE (0.30) — 100 frames:
+  iou0.5 Car         TP    122 FP   9936 FN    787 ign     1  P 0.0121  R 0.1342
+  iou0.5 Pedestrian  TP      0 FP   2938 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   2332 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     18 FP  10041 FN    891 ign     0  P 0.0018  R 0.0198
+  iou0.7 Pedestrian  TP      0 FP   2938 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   2332 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 100 frames:
+  iou0.5 Car         TP    119 FP   7226 FN    790 ign     0  P 0.0162  R 0.1309
+  iou0.5 Pedestrian  TP      0 FP   2618 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.5 Cyclist     TP      0 FP   1814 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Car         TP     18 FP   7327 FN    891 ign     0  P 0.0025  R 0.0198
+  iou0.7 Pedestrian  TP      0 FP   2618 FN      0 ign     0  P 0.0000  R 0.0000
+  iou0.7 Cyclist     TP      0 FP   1814 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.1342, 'ped_recall_ref_iou05': 0.0, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}
+=== drive 2019_02_27/0051 exit 0 2026-11-30T19:16:40+00:00 ===
+SUMMARY WRITTEN
+REFERENCE (0.30) — 98 frames:
+  iou0.5 Car         TP    225 FP   8891 FN   1618 ign    36  P 0.0247  R 0.1221
+  iou0.5 Pedestrian  TP     27 FP   2338 FN   1392 ign     1  P 0.0114  R 0.0190
+  iou0.5 Cyclist     TP      0 FP   2028 FN      0 ign     2  P 0.0000  R 0.0000
+  iou0.7 Car         TP     33 FP   9119 FN   1810 ign     0  P 0.0036  R 0.0179
+  iou0.7 Pedestrian  TP      2 FP   2364 FN   1417 ign     0  P 0.0008  R 0.0014
+  iou0.7 Cyclist     TP      0 FP   2030 FN      0 ign     0  P 0.0000  R 0.0000
+STACK PICKS — 98 frames:
+  iou0.5 Car         TP    220 FP   6273 FN   1623 ign    36  P 0.0339  R 0.1194
+  iou0.5 Pedestrian  TP     27 FP   2063 FN   1392 ign     1  P 0.0129  R 0.0190
+  iou0.5 Cyclist     TP      0 FP   1520 FN      0 ign     1  P 0.0000  R 0.0000
+  iou0.7 Car         TP     33 FP   6496 FN   1810 ign     0  P 0.0051  R 0.0179
+  iou0.7 Pedestrian  TP      2 FP   2089 FN   1417 ign     0  P 0.0010  R 0.0014
+  iou0.7 Cyclist     TP      0 FP   1521 FN      0 ign     0  P 0.0000  R 0.0000
+predictions: {'T1_car_recall_between': False, 'T2_ped_recall_le_0.15': True, 'T3_animal_picks_zero_ref_le_3': True}
+prediction values: {'car_recall_ref_iou05': 0.1221, 'ped_recall_ref_iou05': 0.019, 'animal_graded_frames': 0, 'animal_hits_ref_2m': 0, 'animal_hits_picks_2m': 0}

@@ -1,0 +1,7 @@
+{
+ "package": "wiser-run5",
+ "stages": {
+  "wiser-run5": "skipped (already done)"
+ },
+ "end_state": "all stages done or gate-stopped"
+}

@@ -1,0 +1,618 @@
+[
+ {
+  "dataset": "ENA24 (public)",
+  "n_images_total": 8789,
+  "n_images_with_datetime": 0,
+  "n_images_annotated": 8789,
+  "categories": [
+   "American Black Bear",
+   "American Crow",
+   "Bird",
+   "Bobcat",
+   "Chicken",
+   "Coyote",
+   "Dog",
+   "Domestic Cat",
+   "Eastern Chipmunk",
+   "Eastern Cottontail",
+   "Eastern Fox Squirrel",
+   "Eastern Gray Squirrel",
+   "Grey Fox",
+   "Horse",
+   "Northern Raccoon",
+   "Red Fox",
+   "Striped Skunk",
+   "Vehicle",
+   "Virginia Opossum",
+   "White_Tailed_Deer",
+   "Wild Turkey",
+   "Woodchuck"
+  ],
+  "per_class_images_[total,nightA,nightB]": {
+   "American Black Bear": [
+    893,
+    0,
+    0
+   ],
+   "American Crow": [
+    947,
+    0,
+    0
+   ],
+   "Bird": [
+    200,
+    0,
+    0
+   ],
+   "Bobcat": [
+    328,
+    0,
+    0
+   ],
+   "Chicken": [
+    531,
+    0,
+    0
+   ],
+   "Coyote": [
+    334,
+    0,
+    0
+   ],
+   "Dog": [
+    703,
+    0,
+    0
+   ],
+   "Domestic Cat": [
+    482,
+    0,
+    0
+   ],
+   "Eastern Chipmunk": [
+    311,
+    0,
+    0
+   ],
+   "Eastern Cottontail": [
+    331,
+    0,
+    0
+   ],
+   "Eastern Fox Squirrel": [
+    340,
+    0,
+    0
+   ],
+   "Eastern Gray Squirrel": [
+    305,
+    0,
+    0
+   ],
+   "Grey Fox": [
+    422,
+    0,
+    0
+   ],
+   "Horse": [
+    60,
+    0,
+    0
+   ],
+   "Northern Raccoon": [
+    291,
+    0,
+    0
+   ],
+   "Red Fox": [
+    413,
+    0,
+    0
+   ],
+   "Striped Skunk": [
+    297,
+    0,
+    0
+   ],
+   "Vehicle": [
+    137,
+    0,
+    0
+   ],
+   "Virginia Opossum": [
+    725,
+    0,
+    0
+   ],
+   "White_Tailed_Deer": [
+    350,
+    0,
+    0
+   ],
+   "Wild Turkey": [
+    289,
+    0,
+    0
+   ],
+   "Woodchuck": [
+    206,
+    0,
+    0
+   ]
+  },
+  "per_bucket_images_[total,nightA,nightB]": {
+   "core_small_dark_quad": [
+    1795,
+    0,
+    0
+   ],
+   "deer": [
+    350,
+    0,
+    0
+   ],
+   "dog_unseparated": [
+    703,
+    0,
+    0
+   ],
+   "mid_quad_sibling": [
+    1835,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "dataset": "Caltech Camera Traps v2.1",
+  "n_images_total": 244497,
+  "n_images_with_datetime": 244496,
+  "n_images_annotated": 244497,
+  "categories": [
+   "badger",
+   "bat",
+   "bird",
+   "bobcat",
+   "car",
+   "cat",
+   "cow",
+   "coyote",
+   "deer",
+   "dog",
+   "empty",
+   "fox",
+   "insect",
+   "lizard",
+   "mountain_lion",
+   "opossum",
+   "pig",
+   "rabbit",
+   "raccoon",
+   "rodent",
+   "skunk",
+   "squirrel",
+   "unlabeled_animal"
+  ],
+  "per_class_images_[total,nightA,nightB]": {
+   "badger": [
+    34,
+    31,
+    28
+   ],
+   "bat": [
+    1,
+    1,
+    1
+   ],
+   "bird": [
+    3489,
+    195,
+    67
+   ],
+   "bobcat": [
+    5906,
+    3124,
+    2006
+   ],
+   "car": [
+    2615,
+    312,
+    181
+   ],
+   "cat": [
+    4759,
+    2129,
+    1362
+   ],
+   "coyote": [
+    7207,
+    3897,
+    2907
+   ],
+   "deer": [
+    6102,
+    3417,
+    2371
+   ],
+   "dog": [
+    3035,
+    212,
+    58
+   ],
+   "empty": [
+    131457,
+    30726,
+    21744
+   ],
+   "fox": [
+    1093,
+    859,
+    572
+   ],
+   "insect": [
+    18,
+    12,
+    9
+   ],
+   "lizard": [
+    176,
+    0,
+    0
+   ],
+   "mountain_lion": [
+    33,
+    15,
+    1
+   ],
+   "opossum": [
+    14105,
+    12124,
+    9837
+   ],
+   "rabbit": [
+    6874,
+    2498,
+    1411
+   ],
+   "raccoon": [
+    8623,
+    7419,
+    5962
+   ],
+   "rodent": [
+    2206,
+    1848,
+    1530
+   ],
+   "skunk": [
+    1361,
+    1110,
+    860
+   ],
+   "squirrel": [
+    3396,
+    15,
+    9
+   ],
+   "unlabeled_animal": [
+    42087,
+    20179,
+    14961
+   ]
+  },
+  "per_bucket_images_[total,nightA,nightB]": {
+   "core_small_dark_quad": [
+    28848,
+    22782,
+    18021
+   ],
+   "deer": [
+    6102,
+    3417,
+    2371
+   ],
+   "dog_unseparated": [
+    3035,
+    212,
+    58
+   ],
+   "mid_quad_sibling": [
+    14234,
+    7905,
+    5507
+   ]
+  }
+ },
+ {
+  "dataset": "Wellington Camera Traps",
+  "n_images_total": 270450,
+  "n_images_with_datetime": 270450,
+  "n_images_annotated": 270450,
+  "categories": [
+   "bird",
+   "cat",
+   "deer",
+   "dog",
+   "empty",
+   "goat",
+   "hare",
+   "hedgehog",
+   "mouse",
+   "mustelid",
+   "norway rat",
+   "pig",
+   "possum",
+   "rabbit",
+   "rat",
+   "ship rat",
+   "unclassifiable"
+  ],
+  "per_class_images_[total,nightA,nightB]": {
+   "bird": [
+    154525,
+    7928,
+    612
+   ],
+   "cat": [
+    30285,
+    13256,
+    8522
+   ],
+   "deer": [
+    312,
+    141,
+    102
+   ],
+   "dog": [
+    998,
+    78,
+    27
+   ],
+   "empty": [
+    45721,
+    9874,
+    6441
+   ],
+   "goat": [
+    645,
+    51,
+    15
+   ],
+   "hare": [
+    207,
+    42,
+    18
+   ],
+   "hedgehog": [
+    10706,
+    10209,
+    7436
+   ],
+   "mouse": [
+    6481,
+    5680,
+    4642
+   ],
+   "mustelid": [
+    27,
+    3,
+    0
+   ],
+   "norway rat": [
+    861,
+    813,
+    687
+   ],
+   "pig": [
+    193,
+    99,
+    84
+   ],
+   "possum": [
+    4351,
+    3990,
+    2976
+   ],
+   "rabbit": [
+    5714,
+    1573,
+    1064
+   ],
+   "rat": [
+    2757,
+    2639,
+    2192
+   ],
+   "ship rat": [
+    3183,
+    3054,
+    2421
+   ],
+   "unclassifiable": [
+    3484,
+    1743,
+    1255
+   ]
+  },
+  "per_bucket_images_[total,nightA,nightB]": {
+   "core_small_dark_quad": [
+    34636,
+    17246,
+    11498
+   ],
+   "deer": [
+    312,
+    141,
+    102
+   ],
+   "dog_unseparated": [
+    998,
+    78,
+    27
+   ],
+   "small_mammal_extra": [
+    23988,
+    22395,
+    17378
+   ]
+  }
+ },
+ {
+  "dataset": "Missouri Camera Traps",
+  "n_images_total": 24673,
+  "n_images_with_datetime": 0,
+  "n_images_annotated": 24673,
+  "categories": [
+   "agouti",
+   "bird_spec",
+   "coiban_agouti",
+   "collared_peccary",
+   "common_opossum",
+   "empty",
+   "european_hare",
+   "great_tinamou",
+   "mouflon",
+   "ocelot",
+   "paca",
+   "red_brocket_deer",
+   "red_deer",
+   "red_fox",
+   "red_squirrel",
+   "roe_deer",
+   "spiny_rat",
+   "white-nosed_coati",
+   "white_tailed_deer",
+   "wild_boar",
+   "wood_mouse"
+  ],
+  "per_class_images_[total,nightA,nightB]": {
+   "agouti": [
+    927,
+    0,
+    0
+   ],
+   "bird_spec": [
+    768,
+    0,
+    0
+   ],
+   "coiban_agouti": [
+    1353,
+    0,
+    0
+   ],
+   "collared_peccary": [
+    930,
+    0,
+    0
+   ],
+   "common_opossum": [
+    911,
+    0,
+    0
+   ],
+   "empty": [
+    326,
+    0,
+    0
+   ],
+   "european_hare": [
+    693,
+    0,
+    0
+   ],
+   "great_tinamou": [
+    1177,
+    0,
+    0
+   ],
+   "mouflon": [
+    2365,
+    0,
+    0
+   ],
+   "ocelot": [
+    536,
+    0,
+    0
+   ],
+   "paca": [
+    1184,
+    0,
+    0
+   ],
+   "red_brocket_deer": [
+    982,
+    0,
+    0
+   ],
+   "red_deer": [
+    2798,
+    0,
+    0
+   ],
+   "red_fox": [
+    496,
+    0,
+    0
+   ],
+   "red_squirrel": [
+    618,
+    0,
+    0
+   ],
+   "roe_deer": [
+    1252,
+    0,
+    0
+   ],
+   "spiny_rat": [
+    696,
+    0,
+    0
+   ],
+   "white-nosed_coati": [
+    1283,
+    0,
+    0
+   ],
+   "white_tailed_deer": [
+    2185,
+    0,
+    0
+   ],
+   "wild_boar": [
+    1864,
+    0,
+    0
+   ],
+   "wood_mouse": [
+    1329,
+    0,
+    0
+   ]
+  },
+  "per_bucket_images_[total,nightA,nightB]": {
+   "core_small_dark_quad": [
+    911,
+    0,
+    0
+   ],
+   "deer": [
+    7217,
+    0,
+    0
+   ],
+   "mid_quad_sibling": [
+    496,
+    0,
+    0
+   ],
+   "small_mammal_extra": [
+    2025,
+    0,
+    0
+   ]
+  }
+ }
+]

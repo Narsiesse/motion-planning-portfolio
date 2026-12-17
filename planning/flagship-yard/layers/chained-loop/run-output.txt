@@ -1,0 +1,81 @@
+================================================================
+THE CHAINED LOOP — Yard A -> road -> Yard B -> road -> Yard A
+machine: Linux-7.0.0-44-generic-x86_64-with-glibc2.39
+python: 3.12.3
+cpus: 4
+layers root located
+Tuned map layer: gate moved back - 9 gate-reach fence cells moved to the open position along the fence.
+----------------------------------------------------------------
+YARD A ENTRY (tuned preset, true-geometry judge)
+  steps 91  length 89.73 m  cost 897
+  route checker True  turn True  fold True
+  articulation peak 29.2 deg (50 deg working line)
+  grass 0  hard 0  curb 0  fence-raster contacts 0 (counted, not violations)
+  min clearance to the fence line: 2.88 m
+  NO ISSUES: True
+  final heading at the stop point: 92.8 deg
+----------------------------------------------------------------
+YARD A BACK-UP (one straight reverse, stop point -> Bay 7)
+  continuous: 44 steps, 44.18 m, cost 442
+  line-up portion: footprint PASS (grass 0, curb 0); combo PASS — peak 0.0 deg, trailer grass 0, curb 0
+  grid: 44 steps, cost 456; route checker: PASS — OK
+  STOP CONDITION: entry arrives heading 92.8 deg; the back-up's facing line is 84.8 deg; agreement 8.0 deg (bar 10) — MET
+----------------------------------------------------------------
+YARD A EXIT (tuned loop, settled configuration)
+  smoothed: 149 steps, 145.23 m, cost 1452
+  checker True  turn True  fold True
+  combo peak 48.2 deg (50 deg working line)
+  corner scan: grass 0  hard 0  outside 0  curb 0  patch cells 0; fence line never crossed (tractor 1.70 m, trailer 0.89 m clear)
+  artefact contacts at the docked start (named, as in the source): 21
+  settled clean bar: True
+  follower: reached the gate True, biggest error 2.56 m, final 0.24 m; pavement True
+----------------------------------------------------------------
+THE ROAD LEG (source model, corrected per CR1)
+  road distance 4.60 km — segment sum, an estimate as the source left it
+  distance checker on the segment sum: PASS; on the straight line: FAIL (expect PASS / FAIL)
+  decision-point census per direction: {'signal': 3, 'roundabout': 1, 'pedestrian_crosswalk': 1, 'gate': 1}
+  moving time at 50 km/h: 331 s
+  OUTBOUND  A 351 s | B 446 s   RETURN  A 346 s | B 441 s
+  ROUND TRIP A 697 s | B 887 s
+  time checker, outbound B as reported: PASS; with the crosswalk wait left out: FAIL (expect PASS / FAIL)
+----------------------------------------------------------------
+YARD B (source build run as-is; chained table vs its own printed numbers)
+  ENTRY preset: 137 steps, cost 1458 (146.1 m); A* cheapest: 84 steps, cost 1140
+  BACK-IN preset (reverse): 103 steps, cost 1150 (115.4 m) — docked at the empty bay
+  PULL-OUT preset: 127 steps, cost 1334 (133.6 m)
+  EXIT preset: 104 steps, cost 1363 (113.1 m, grade steps included)
+  combo sweeps: entry peak 31.1 deg (clearance 4.78 m); pull-out + exit peak 35.7 deg (0.18 m); back-in peak 14.0 deg (0.48 m)
+  REPRODUCTION GATE (chained table == source prints): PASS
+----------------------------------------------------------------
+THE LOOP CHECKER (one checker over the whole chain)
+  handoff Yard A entry     -> Yard A back-up   OK (same cell)
+  handoff Yard A back-up   -> Yard A dwell     OK (same cell)
+  handoff Yard A dwell     -> Yard A exit      OK (same cell)
+  handoff Yard A exit      -> Road leg out     OK (named gate)
+  handoff Road leg out     -> Yard B entry     OK (named gate)
+  handoff Yard B entry     -> Yard B back-in   OK (same cell)
+  handoff Yard B back-in   -> Yard B dwell     OK (same cell)
+  handoff Yard B dwell     -> Yard B pull-out  OK (same cell)
+  handoff Yard B pull-out  -> Yard B exit      OK (adjacent cells (the source's joint))
+  handoff Yard B exit      -> Road leg back    OK (named gate)
+  closure at the Yard A gate: True
+  LOOP CHECKER: PASS
+  negative controls (each must FAIL): crosswalk wait dropped -> FAIL; crosswalk counted as a red -> FAIL; stage start shifted -> FAIL
+  loop totals: distance 9987.4 m; time A 1504 s (25.1 min); time B 1694 s (28.2 min); B - A = 190 s
+  loop peak articulation: 48.2 deg
+----------------------------------------------------------------
+PREDICTIONS GRADED (written before the run; misses stand)
+  P1: HELD
+  P10: HELD
+  P2: HELD
+  P3: HELD
+  P4: HELD
+  P5: HELD
+  P6: HELD
+  P7: HELD
+  P8: MISSED
+  P9: HELD
+----------------------------------------------------------------
+TIMING (this machine, named above): {'load Yard A sources': 0.268, 'Yard A entry': 0.024, 'Yard A back-up': 0.01, 'Yard A exit': 0.08, 'road leg': 0.006, 'Yard B': 1.874, 'loop assembly + checker': 0.011, 'pictures': 1.195, 'grading': 0.007, 'total wall': 3.621}
+FILES: chained_loop_summary.json, yard-a-loop.png, yard-b-loop.png, loop-schematic.png, chained_loop_outputs.zip
+LOOP RESULT: checker PASS; predictions held 9 of 10

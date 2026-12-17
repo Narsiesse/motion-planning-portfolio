@@ -1,0 +1,992 @@
+[
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000040",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406415959531073,
+    "max_jerk_mps3": 16.100895947466753,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000041",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406262308598643,
+    "max_jerk_mps3": 16.100020363986545,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000042",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406379612406614,
+    "max_jerk_mps3": 16.099102732361104,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000043",
+    "feasible": false,
+    "max_curvature_1pm": 0.01040621712988847,
+    "max_jerk_mps3": 16.09834978297009,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000044",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406593283165117,
+    "max_jerk_mps3": 16.099480986385117,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000045",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406635197177877,
+    "max_jerk_mps3": 16.10012239567542,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000046",
+    "feasible": false,
+    "max_curvature_1pm": 0.01040656825767065,
+    "max_jerk_mps3": 16.099237526063703,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000047",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406570975014911,
+    "max_jerk_mps3": 16.099494288540228,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000048",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406353062343965,
+    "max_jerk_mps3": 15.819375860809615,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-93b7a937-b81a-c07e-0479-c84e8acbfd89-f000049",
+    "feasible": false,
+    "max_curvature_1pm": 0.010406408742253532,
+    "max_jerk_mps3": 15.816416037882775,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000040",
+    "feasible": false,
+    "max_curvature_1pm": 0.022974018226162463,
+    "max_jerk_mps3": 25.796805722661453,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000041",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973925630614962,
+    "max_jerk_mps3": 23.065460205966293,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000042",
+    "feasible": false,
+    "max_curvature_1pm": 0.02297399972063883,
+    "max_jerk_mps3": 23.063937161896675,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000043",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973952153533022,
+    "max_jerk_mps3": 23.063519496533758,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000044",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973884793780038,
+    "max_jerk_mps3": 23.064667200184985,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000045",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973929012721026,
+    "max_jerk_mps3": 23.065920299371978,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000046",
+    "feasible": false,
+    "max_curvature_1pm": 0.02297381149022736,
+    "max_jerk_mps3": 23.06502925129026,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000047",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973828266604813,
+    "max_jerk_mps3": 23.065546463256403,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000048",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973842876649733,
+    "max_jerk_mps3": 23.067203520800383,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000049",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973879846088403,
+    "max_jerk_mps3": 23.06535563347083,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000050",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973845217254093,
+    "max_jerk_mps3": 23.06500382175134,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000051",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973829351888457,
+    "max_jerk_mps3": 23.06557160952467,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000052",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973884193515464,
+    "max_jerk_mps3": 23.06589915631463,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000053",
+    "feasible": false,
+    "max_curvature_1pm": 0.022973872378932857,
+    "max_jerk_mps3": 23.065085891679615,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000054",
+    "feasible": false,
+    "max_curvature_1pm": 0.021708473178602243,
+    "max_jerk_mps3": 23.06475045226639,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000055",
+    "feasible": false,
+    "max_curvature_1pm": 0.021708493861164895,
+    "max_jerk_mps3": 23.065435707122806,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000056",
+    "feasible": false,
+    "max_curvature_1pm": 0.021708491288246746,
+    "max_jerk_mps3": 23.065047529635407,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000057",
+    "feasible": false,
+    "max_curvature_1pm": 0.021708516329746404,
+    "max_jerk_mps3": 23.065378058163777,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000058",
+    "feasible": false,
+    "max_curvature_1pm": 0.01573520332972339,
+    "max_jerk_mps3": 22.11566516652299,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000059",
+    "feasible": false,
+    "max_curvature_1pm": 0.015735183494851146,
+    "max_jerk_mps3": 22.113861972423443,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000060",
+    "feasible": false,
+    "max_curvature_1pm": 0.01357645133528032,
+    "max_jerk_mps3": 22.119041251509675,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000061",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576413334500647,
+    "max_jerk_mps3": 22.113740890136402,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000062",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576442764358133,
+    "max_jerk_mps3": 22.115199977007105,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000063",
+    "feasible": false,
+    "max_curvature_1pm": 0.01357648284057659,
+    "max_jerk_mps3": 22.11731101879746,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000064",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576464774922222,
+    "max_jerk_mps3": 22.11678554719594,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000065",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576376466181332,
+    "max_jerk_mps3": 22.118558989550685,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000066",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576472031816854,
+    "max_jerk_mps3": 22.11985559843237,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000067",
+    "feasible": false,
+    "max_curvature_1pm": 0.01357645759901576,
+    "max_jerk_mps3": 22.120617443288193,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000068",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576396812184385,
+    "max_jerk_mps3": 22.11599804200075,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000069",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576435346158058,
+    "max_jerk_mps3": 22.11955124488094,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000070",
+    "feasible": false,
+    "max_curvature_1pm": 0.01357650316650969,
+    "max_jerk_mps3": 22.118742656696444,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000071",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576462088938812,
+    "max_jerk_mps3": 22.11977617266676,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000072",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576355488885075,
+    "max_jerk_mps3": 22.117156519421854,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000073",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576346764765249,
+    "max_jerk_mps3": 22.116167925398322,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000074",
+    "feasible": false,
+    "max_curvature_1pm": 0.01357634336761418,
+    "max_jerk_mps3": 22.11864481870993,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000075",
+    "feasible": false,
+    "max_curvature_1pm": 0.01357635175784231,
+    "max_jerk_mps3": 22.11828302177974,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000076",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576413088980893,
+    "max_jerk_mps3": 22.120247684950822,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000077",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576436262225017,
+    "max_jerk_mps3": 22.117449310739623,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000078",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576411226077334,
+    "max_jerk_mps3": 22.11851749109881,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000079",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576375745502139,
+    "max_jerk_mps3": 22.119414346388933,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000080",
+    "feasible": false,
+    "max_curvature_1pm": 0.013576427060654938,
+    "max_jerk_mps3": 22.1184794913472,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000081",
+    "feasible": false,
+    "max_curvature_1pm": 0.015833185960641774,
+    "max_jerk_mps3": 22.1176028464674,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000082",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581138881451445,
+    "max_jerk_mps3": 22.118626062460933,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000083",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580909159122313,
+    "max_jerk_mps3": 25.786107600205632,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000084",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758096119916249,
+    "max_jerk_mps3": 25.788504532440104,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000085",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581241038877557,
+    "max_jerk_mps3": 25.789007849106582,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000086",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758093063866338,
+    "max_jerk_mps3": 25.78194127161355,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000087",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758087517247259,
+    "max_jerk_mps3": 25.791940313813733,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000088",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758102648194236,
+    "max_jerk_mps3": 31.85531423844221,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000089",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758106390454262,
+    "max_jerk_mps3": 31.8533119139226,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000090",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581166586621027,
+    "max_jerk_mps3": 31.8495948917759,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000091",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581204210532846,
+    "max_jerk_mps3": 31.856304762351595,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000092",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581061255146838,
+    "max_jerk_mps3": 31.84969923959553,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000093",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580973150293824,
+    "max_jerk_mps3": 31.84870174956762,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000094",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580941770848775,
+    "max_jerk_mps3": 31.856027730690695,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000095",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758081351770857,
+    "max_jerk_mps3": 31.853789723641324,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000096",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758091551719791,
+    "max_jerk_mps3": 31.85808736628788,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000097",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581162019535612,
+    "max_jerk_mps3": 31.855851825578263,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000098",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758094169890615,
+    "max_jerk_mps3": 31.85468108772307,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000099",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581033992789432,
+    "max_jerk_mps3": 31.856121036730833,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000100",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581021557255014,
+    "max_jerk_mps3": 31.85576448802765,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000101",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580888372064488,
+    "max_jerk_mps3": 31.851537593052104,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000102",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580738581958333,
+    "max_jerk_mps3": 31.855162391577085,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000103",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581016988725043,
+    "max_jerk_mps3": 31.850598476518055,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000104",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581094940938786,
+    "max_jerk_mps3": 31.85350199948349,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000105",
+    "feasible": false,
+    "max_curvature_1pm": 0.027581025195497613,
+    "max_jerk_mps3": 31.855476882903044,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000106",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580921408649702,
+    "max_jerk_mps3": 31.85422876542061,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000107",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758107740286099,
+    "max_jerk_mps3": 31.8565840206535,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000108",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758086128213541,
+    "max_jerk_mps3": 31.849135543886398,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000109",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758100866493911,
+    "max_jerk_mps3": 31.85026152139452,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000110",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580789038791548,
+    "max_jerk_mps3": 31.854588637749703,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000111",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580889584263753,
+    "max_jerk_mps3": 31.854043615467642,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000112",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580899693923668,
+    "max_jerk_mps3": 31.852035650163923,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000113",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580896639249994,
+    "max_jerk_mps3": 31.850549859860422,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000114",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580945903728393,
+    "max_jerk_mps3": 31.854448233192834,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000115",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580865268455414,
+    "max_jerk_mps3": 31.853022255402585,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000116",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580905411866495,
+    "max_jerk_mps3": 31.85377777966636,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000117",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580877494349443,
+    "max_jerk_mps3": 31.854400568930252,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000118",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758092959746989,
+    "max_jerk_mps3": 31.853407069304396,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000119",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580942764513953,
+    "max_jerk_mps3": 31.850412360931468,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000120",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580913899505444,
+    "max_jerk_mps3": 31.853275632888955,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000121",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580872265385595,
+    "max_jerk_mps3": 31.852743509355008,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000122",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580880956629812,
+    "max_jerk_mps3": 31.85381056553389,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000123",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758084208757301,
+    "max_jerk_mps3": 31.853024440864708,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000124",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580904846740327,
+    "max_jerk_mps3": 31.852838050113608,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000125",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580924537208833,
+    "max_jerk_mps3": 31.85324646440142,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000126",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580917426164357,
+    "max_jerk_mps3": 31.85160706254546,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000127",
+    "feasible": false,
+    "max_curvature_1pm": 0.02758090537402279,
+    "max_jerk_mps3": 31.852822790770574,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000128",
+    "feasible": false,
+    "max_curvature_1pm": 0.0275808657489691,
+    "max_jerk_mps3": 31.85320568806711,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000129",
+    "feasible": false,
+    "max_curvature_1pm": 0.027580869837903463,
+    "max_jerk_mps3": 31.853097611600933,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000130",
+    "feasible": false,
+    "max_curvature_1pm": 0.024574248442394864,
+    "max_jerk_mps3": 31.852952840398352,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000131",
+    "feasible": false,
+    "max_curvature_1pm": 0.024574218586973517,
+    "max_jerk_mps3": 31.853216466008316,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000132",
+    "feasible": false,
+    "max_curvature_1pm": 0.024574217353681965,
+    "max_jerk_mps3": 31.852506196685315,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000133",
+    "feasible": false,
+    "max_curvature_1pm": 0.024574179382448106,
+    "max_jerk_mps3": 31.852903781215858,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000134",
+    "feasible": false,
+    "max_curvature_1pm": 0.024574210840969633,
+    "max_jerk_mps3": 31.852640897745577,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000135",
+    "feasible": false,
+    "max_curvature_1pm": 0.02457419434398102,
+    "max_jerk_mps3": 20.425258929831624,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000136",
+    "feasible": false,
+    "max_curvature_1pm": 0.016203942887551337,
+    "max_jerk_mps3": 18.76617363704902,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000137",
+    "feasible": false,
+    "max_curvature_1pm": 0.01620390692590011,
+    "max_jerk_mps3": 18.76651512965264,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000138",
+    "feasible": false,
+    "max_curvature_1pm": 0.0162038517052784,
+    "max_jerk_mps3": 18.76710020382486,
+    "failed_checks": [
+      "jerk"
+    ]
+  },
+  {
+    "sample_uid": "kitscenes-v1-c73fd01c-40ef-afb3-094a-c6c73e6847bb-f000139",
+    "feasible": false,
+    "max_curvature_1pm": 0.016203863060493925,
+    "max_jerk_mps3": 18.767318665483224,
+    "failed_checks": [
+      "jerk"
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+scene_id,ade_3s_m,fde_3s_m,feasibility_verdict,max_curvature_1pm,max_jerk_mps3,scenario_bucket,driver_verdict,driver_notes
+,,,,,,,,"TEMPLATE — one row per reviewed scene. Measured columns (ade/fde/feasibility) are filled from the eval output only. driver_verdict is one of: WOULD DRIVE / WOULD NOT DRIVE / WOULD DRIVE WITH CAUTION. The driver columns are the operator's read and are NEVER averaged, merged, or blended into the measured columns."

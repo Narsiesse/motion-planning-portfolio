@@ -1,0 +1,93 @@
+{
+ "manifest_sha256": "ebcf5ccbbbfff3ffb1a98276c84a4f4a9fd2289cbb6783e55387b6f46e36c9a1",
+ "grid": [
+  {
+   "gate": 3.0,
+   "k": 2,
+   "min_pts": 3,
+   "car_recall": 0.6199,
+   "ped_recall": 0.7864,
+   "recall_sum": 1.4063,
+   "precision": 0.0777,
+   "fp_per_frame": 80.824,
+   "emissions": 116030
+  },
+  {
+   "gate": 3.0,
+   "k": 2,
+   "min_pts": 6,
+   "car_recall": 0.5379,
+   "ped_recall": 0.6747,
+   "recall_sum": 1.2126,
+   "precision": 0.102,
+   "fp_per_frame": 50.792,
+   "emissions": 74886
+  },
+  {
+   "gate": 3.0,
+   "k": 3,
+   "min_pts": 3,
+   "car_recall": 0.5177,
+   "ped_recall": 0.7125,
+   "recall_sum": 1.2302,
+   "precision": 0.0825,
+   "fp_per_frame": 65.091,
+   "emissions": 93929
+  },
+  {
+   "gate": 3.0,
+   "k": 3,
+   "min_pts": 6,
+   "car_recall": 0.4563,
+   "ped_recall": 0.6056,
+   "recall_sum": 1.0619,
+   "precision": 0.1099,
+   "fp_per_frame": 40.384,
+   "emissions": 60070
+  },
+  {
+   "gate": 5.0,
+   "k": 2,
+   "min_pts": 3,
+   "car_recall": 0.7011,
+   "ped_recall": 0.8136,
+   "recall_sum": 1.5147,
+   "precision": 0.0766,
+   "fp_per_frame": 89.616,
+   "emissions": 128497
+  },
+  {
+   "gate": 5.0,
+   "k": 2,
+   "min_pts": 6,
+   "car_recall": 0.6275,
+   "ped_recall": 0.7006,
+   "recall_sum": 1.3281,
+   "precision": 0.1018,
+   "fp_per_frame": 56.823,
+   "emissions": 83757
+  },
+  {
+   "gate": 5.0,
+   "k": 3,
+   "min_pts": 3,
+   "car_recall": 0.632,
+   "ped_recall": 0.7658,
+   "recall_sum": 1.3978,
+   "precision": 0.0793,
+   "fp_per_frame": 78.904,
+   "emissions": 113467
+  },
+  {
+   "gate": 5.0,
+   "k": 3,
+   "min_pts": 6,
+   "car_recall": 0.5626,
+   "ped_recall": 0.6519,
+   "recall_sum": 1.2145,
+   "precision": 0.1056,
+   "fp_per_frame": 49.517,
+   "emissions": 73298
+  }
+ ]
+}

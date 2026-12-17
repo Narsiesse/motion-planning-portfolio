@@ -1,0 +1,93 @@
+{
+  "notebook": "lidar-detector-train (Layer 7, notebook 2: model + smoke train)",
+  "artifact_member_digest": "736e4ce90d3a3273223c39895d2af25f40c2122dae6579be0bdc3468bb66677d",
+  "device": "cpu",
+  "torch_version": "2.7.1+cpu",
+  "params": 122187,
+  "epochs": 6,
+  "lr": 0.003,
+  "seed": 7,
+  "cap_points_kept": 12973514,
+  "points_total": 14894942,
+  "epoch_means": [
+    {
+      "epoch": 1,
+      "total": 0.5562930142817398,
+      "heat": 0.1956003605077664,
+      "reg": 0.3606926541154583
+    },
+    {
+      "epoch": 2,
+      "total": 0.44599039672563473,
+      "heat": 0.1250882568458716,
+      "reg": 0.32090213826547065
+    },
+    {
+      "epoch": 3,
+      "total": 0.42547367154620586,
+      "heat": 0.1142395859428992,
+      "reg": 0.3112340847030282
+    },
+    {
+      "epoch": 4,
+      "total": 0.41839461500446,
+      "heat": 0.112331156929334,
+      "reg": 0.3060634588201841
+    },
+    {
+      "epoch": 5,
+      "total": 0.3961927765669922,
+      "heat": 0.09766959482027839,
+      "reg": 0.2985231827944517
+    },
+    {
+      "epoch": 6,
+      "total": 0.37783949519507587,
+      "heat": 0.09050819851302852,
+      "reg": 0.2873312968139847
+    }
+  ],
+  "grade": {
+    "Car": {
+      "labels": 189,
+      "decoded": 3000,
+      "matched": 132,
+      "median_centre_m": 0.6268435288143626,
+      "match_frac_of_labels": 0.6984126984126984
+    },
+    "Pedestrian": {
+      "labels": 28,
+      "decoded": 2998,
+      "matched": 3,
+      "median_centre_m": 0.18152310572528016,
+      "match_frac_of_labels": 0.10714285714285714
+    },
+    "Cyclist": {
+      "labels": 16,
+      "decoded": 2968,
+      "matched": 6,
+      "median_centre_m": 0.2501291459251661,
+      "match_frac_of_labels": 0.375
+    },
+    "frames_with_any": 60,
+    "decoded_total": 8966
+  },
+  "prediction_grades": {
+    "T1_loss_halves": false,
+    "T2_reg_improves": true,
+    "T3_decodes": false,
+    "T4_car_20pct": true,
+    "T5_ordering": true,
+    "T6_small_classes": true
+  },
+  "timings_s": {
+    "load_s": 6.859401702880859,
+    "feature_build_s": 98.22542667388916,
+    "train_s": 1776.4562437534332,
+    "grade_s": 18.41797137260437
+  },
+  "checkpoint_file": "lidar_detector_train_checkpoint.pt",
+  "checkpoint_sha256": "b34986051223efbfbab2356fec635067aa546114b6a980b723695c94652c49b4",
+  "checkpoint_member_digest": "037b56cf0364e7e93dec76f6bcfe12dbea4c0f8f0ed97d066af1a30a634888f3",
+  "claim_fence": "Smoke train: proves the training pipeline learns. Not a competitive detector; no accuracy claim."
+}

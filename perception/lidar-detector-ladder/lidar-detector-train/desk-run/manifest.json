@@ -1,0 +1,4863 @@
+{
+ "build": "lidar-detector-prep (Layer 7, notebook 1)",
+ "slice": {
+  "dataset": "KITTI object training",
+  "start_frame": 0,
+  "n_frames": 300
+ },
+ "grid": {
+  "point_cloud_range": [
+   0.0,
+   -39.68,
+   -3.0,
+   69.12,
+   39.68,
+   1.0
+  ],
+  "voxel_size": [
+   0.16,
+   0.16,
+   4.0
+  ],
+  "grid_y_rows": 496,
+  "grid_x_cols": 432,
+  "max_voxels": 10000,
+  "max_points_per_voxel": 32,
+  "sample_seed": 7,
+  "sibling_feature_cap_points_per_voxel": 32,
+  "point_cap_applied_at_prep": false
+ },
+ "classes": [
+  "Car",
+  "Pedestrian",
+  "Cyclist"
+ ],
+ "split": {
+  "seed": 7,
+  "val_fraction": 0.2,
+  "train_frames": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   15,
+   16,
+   17,
+   18,
+   19,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31,
+   32,
+   36,
+   37,
+   38,
+   39,
+   40,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   59,
+   60,
+   62,
+   63,
+   64,
+   65,
+   67,
+   68,
+   69,
+   70,
+   72,
+   73,
+   75,
+   76,
+   77,
+   78,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   94,
+   95,
+   96,
+   97,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   116,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   145,
+   146,
+   147,
+   148,
+   149,
+   153,
+   154,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   165,
+   168,
+   170,
+   171,
+   172,
+   174,
+   176,
+   178,
+   180,
+   181,
+   182,
+   183,
+   184,
+   188,
+   189,
+   190,
+   191,
+   192,
+   195,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   221,
+   222,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   243,
+   244,
+   245,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   256,
+   257,
+   258,
+   259,
+   260,
+   261,
+   262,
+   264,
+   266,
+   267,
+   269,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275,
+   277,
+   278,
+   279,
+   280,
+   282,
+   284,
+   285,
+   287,
+   289,
+   290,
+   292,
+   294,
+   295,
+   296,
+   297,
+   298,
+   299
+  ],
+  "val_frames": [
+   5,
+   7,
+   14,
+   20,
+   21,
+   28,
+   33,
+   34,
+   35,
+   41,
+   49,
+   58,
+   61,
+   66,
+   71,
+   74,
+   79,
+   93,
+   98,
+   99,
+   100,
+   101,
+   115,
+   117,
+   132,
+   144,
+   150,
+   151,
+   152,
+   155,
+   164,
+   166,
+   167,
+   169,
+   173,
+   175,
+   177,
+   179,
+   185,
+   186,
+   187,
+   193,
+   194,
+   196,
+   197,
+   220,
+   223,
+   242,
+   246,
+   255,
+   263,
+   265,
+   268,
+   276,
+   281,
+   283,
+   286,
+   288,
+   291,
+   293
+  ]
+ },
+ "label_totals_all_rows": {
+  "Pedestrian": 141,
+  "Truck": 42,
+  "Car": 1094,
+  "Cyclist": 71,
+  "Misc": 38,
+  "Van": 100,
+  "Tram": 32,
+  "Person_sitting": 14
+ },
+ "dontcare_rows": 610,
+ "encoded_totals": {
+  "Pedestrian": 141,
+  "Car": 1077,
+  "Cyclist": 71
+ },
+ "frames_over_pillar_cap_sampled": 185,
+ "artifact_bytes": 143648827,
+ "per_frame": [
+  {
+   "frame": 0,
+   "split": "train",
+   "points_in_range": 62853,
+   "occupied_pillars": 8234,
+   "kept_pillars": 8234,
+   "pillars_dropped": 0,
+   "points_stored": 62853,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 1,
+   "split": "train",
+   "points_in_range": 61544,
+   "occupied_pillars": 14845,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4845,
+   "points_stored": 41918,
+   "points_dropped_pillar_sampling": 19626,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 2,
+   "split": "train",
+   "points_in_range": 63730,
+   "occupied_pillars": 5039,
+   "kept_pillars": 5039,
+   "pillars_dropped": 0,
+   "points_stored": 63730,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 3,
+   "split": "train",
+   "points_in_range": 54072,
+   "occupied_pillars": 5215,
+   "kept_pillars": 5215,
+   "pillars_dropped": 0,
+   "points_stored": 54072,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 4,
+   "split": "train",
+   "points_in_range": 58589,
+   "occupied_pillars": 14048,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4048,
+   "points_stored": 41725,
+   "points_dropped_pillar_sampling": 16864,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 5,
+   "split": "val",
+   "points_in_range": 63164,
+   "occupied_pillars": 16667,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6667,
+   "points_stored": 37692,
+   "points_dropped_pillar_sampling": 25472,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 6,
+   "split": "train",
+   "points_in_range": 53215,
+   "occupied_pillars": 11947,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1947,
+   "points_stored": 44015,
+   "points_dropped_pillar_sampling": 9200,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 7,
+   "split": "val",
+   "points_in_range": 61123,
+   "occupied_pillars": 16731,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6731,
+   "points_stored": 37242,
+   "points_dropped_pillar_sampling": 23881,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 8,
+   "split": "train",
+   "points_in_range": 60054,
+   "occupied_pillars": 7262,
+   "kept_pillars": 7262,
+   "pillars_dropped": 0,
+   "points_stored": 60054,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 9,
+   "split": "train",
+   "points_in_range": 61808,
+   "occupied_pillars": 13661,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3661,
+   "points_stored": 44889,
+   "points_dropped_pillar_sampling": 16919,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 10,
+   "split": "train",
+   "points_in_range": 52628,
+   "occupied_pillars": 11719,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1719,
+   "points_stored": 45117,
+   "points_dropped_pillar_sampling": 7511,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 11,
+   "split": "train",
+   "points_in_range": 56969,
+   "occupied_pillars": 8675,
+   "kept_pillars": 8675,
+   "pillars_dropped": 0,
+   "points_stored": 56969,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 4,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 12,
+   "split": "train",
+   "points_in_range": 55968,
+   "occupied_pillars": 16350,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6350,
+   "points_stored": 34053,
+   "points_dropped_pillar_sampling": 21915,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 13,
+   "split": "train",
+   "points_in_range": 62546,
+   "occupied_pillars": 15994,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5994,
+   "points_stored": 39134,
+   "points_dropped_pillar_sampling": 23412,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 14,
+   "split": "val",
+   "points_in_range": 62537,
+   "occupied_pillars": 17304,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7304,
+   "points_stored": 36068,
+   "points_dropped_pillar_sampling": 26469,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 15,
+   "split": "train",
+   "points_in_range": 60633,
+   "occupied_pillars": 6435,
+   "kept_pillars": 6435,
+   "pillars_dropped": 0,
+   "points_stored": 60633,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 4,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 16,
+   "split": "train",
+   "points_in_range": 55270,
+   "occupied_pillars": 13819,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3819,
+   "points_stored": 40197,
+   "points_dropped_pillar_sampling": 15073,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 17,
+   "split": "train",
+   "points_in_range": 56034,
+   "occupied_pillars": 15890,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5890,
+   "points_stored": 34670,
+   "points_dropped_pillar_sampling": 21364,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 18,
+   "split": "train",
+   "points_in_range": 53912,
+   "occupied_pillars": 17218,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7218,
+   "points_stored": 31377,
+   "points_dropped_pillar_sampling": 22535,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 19,
+   "split": "train",
+   "points_in_range": 60533,
+   "occupied_pillars": 9026,
+   "kept_pillars": 9026,
+   "pillars_dropped": 0,
+   "points_stored": 60533,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 20,
+   "split": "val",
+   "points_in_range": 64056,
+   "occupied_pillars": 8528,
+   "kept_pillars": 8528,
+   "pillars_dropped": 0,
+   "points_stored": 64056,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 21,
+   "split": "val",
+   "points_in_range": 63094,
+   "occupied_pillars": 9286,
+   "kept_pillars": 9286,
+   "pillars_dropped": 0,
+   "points_stored": 63094,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 22,
+   "split": "train",
+   "points_in_range": 59014,
+   "occupied_pillars": 11231,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1231,
+   "points_stored": 52467,
+   "points_dropped_pillar_sampling": 6547,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 23,
+   "split": "train",
+   "points_in_range": 61519,
+   "occupied_pillars": 14905,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4905,
+   "points_stored": 41170,
+   "points_dropped_pillar_sampling": 20349,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 24,
+   "split": "train",
+   "points_in_range": 63534,
+   "occupied_pillars": 12951,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2951,
+   "points_stored": 49101,
+   "points_dropped_pillar_sampling": 14433,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 25,
+   "split": "train",
+   "points_in_range": 55388,
+   "occupied_pillars": 6914,
+   "kept_pillars": 6914,
+   "pillars_dropped": 0,
+   "points_stored": 55388,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 26,
+   "split": "train",
+   "points_in_range": 64026,
+   "occupied_pillars": 8234,
+   "kept_pillars": 8234,
+   "pillars_dropped": 0,
+   "points_stored": 64026,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 27,
+   "split": "train",
+   "points_in_range": 49197,
+   "occupied_pillars": 12664,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2664,
+   "points_stored": 39048,
+   "points_dropped_pillar_sampling": 10149,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 28,
+   "split": "val",
+   "points_in_range": 62814,
+   "occupied_pillars": 8819,
+   "kept_pillars": 8819,
+   "pillars_dropped": 0,
+   "points_stored": 62814,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 29,
+   "split": "train",
+   "points_in_range": 64528,
+   "occupied_pillars": 4493,
+   "kept_pillars": 4493,
+   "pillars_dropped": 0,
+   "points_stored": 64528,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 30,
+   "split": "train",
+   "points_in_range": 64375,
+   "occupied_pillars": 3506,
+   "kept_pillars": 3506,
+   "pillars_dropped": 0,
+   "points_stored": 64375,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 31,
+   "split": "train",
+   "points_in_range": 60006,
+   "occupied_pillars": 7609,
+   "kept_pillars": 7609,
+   "pillars_dropped": 0,
+   "points_stored": 60006,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 32,
+   "split": "train",
+   "points_in_range": 60568,
+   "occupied_pillars": 9275,
+   "kept_pillars": 9275,
+   "pillars_dropped": 0,
+   "points_stored": 60568,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 33,
+   "split": "val",
+   "points_in_range": 48409,
+   "occupied_pillars": 15220,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5220,
+   "points_stored": 32287,
+   "points_dropped_pillar_sampling": 16122,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 34,
+   "split": "val",
+   "points_in_range": 60884,
+   "occupied_pillars": 12985,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2985,
+   "points_stored": 46454,
+   "points_dropped_pillar_sampling": 14430,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 35,
+   "split": "val",
+   "points_in_range": 58128,
+   "occupied_pillars": 11935,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1935,
+   "points_stored": 48742,
+   "points_dropped_pillar_sampling": 9386,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 36,
+   "split": "train",
+   "points_in_range": 52243,
+   "occupied_pillars": 15130,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5130,
+   "points_stored": 34256,
+   "points_dropped_pillar_sampling": 17987,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 37,
+   "split": "train",
+   "points_in_range": 53074,
+   "occupied_pillars": 7486,
+   "kept_pillars": 7486,
+   "pillars_dropped": 0,
+   "points_stored": 53074,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 38,
+   "split": "train",
+   "points_in_range": 54710,
+   "occupied_pillars": 11021,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1021,
+   "points_stored": 49388,
+   "points_dropped_pillar_sampling": 5322,
+   "objects": {
+    "Car": 11,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 39,
+   "split": "train",
+   "points_in_range": 61368,
+   "occupied_pillars": 5703,
+   "kept_pillars": 5703,
+   "pillars_dropped": 0,
+   "points_stored": 61368,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 40,
+   "split": "train",
+   "points_in_range": 63115,
+   "occupied_pillars": 12388,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2388,
+   "points_stored": 51222,
+   "points_dropped_pillar_sampling": 11893,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 41,
+   "split": "val",
+   "points_in_range": 58839,
+   "occupied_pillars": 15842,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5842,
+   "points_stored": 36928,
+   "points_dropped_pillar_sampling": 21911,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 42,
+   "split": "train",
+   "points_in_range": 61467,
+   "occupied_pillars": 12844,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2844,
+   "points_stored": 48195,
+   "points_dropped_pillar_sampling": 13272,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 43,
+   "split": "train",
+   "points_in_range": 62437,
+   "occupied_pillars": 7209,
+   "kept_pillars": 7209,
+   "pillars_dropped": 0,
+   "points_stored": 62437,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 4,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 44,
+   "split": "train",
+   "points_in_range": 61097,
+   "occupied_pillars": 15483,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5483,
+   "points_stored": 38737,
+   "points_dropped_pillar_sampling": 22360,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 45,
+   "split": "train",
+   "points_in_range": 60699,
+   "occupied_pillars": 12878,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2878,
+   "points_stored": 46688,
+   "points_dropped_pillar_sampling": 14011,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 46,
+   "split": "train",
+   "points_in_range": 61948,
+   "occupied_pillars": 9846,
+   "kept_pillars": 9846,
+   "pillars_dropped": 0,
+   "points_stored": 61948,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 47,
+   "split": "train",
+   "points_in_range": 59791,
+   "occupied_pillars": 10508,
+   "kept_pillars": 10000,
+   "pillars_dropped": 508,
+   "points_stored": 57274,
+   "points_dropped_pillar_sampling": 2517,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 48,
+   "split": "train",
+   "points_in_range": 62413,
+   "occupied_pillars": 7330,
+   "kept_pillars": 7330,
+   "pillars_dropped": 0,
+   "points_stored": 62413,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 3,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 49,
+   "split": "val",
+   "points_in_range": 55109,
+   "occupied_pillars": 7231,
+   "kept_pillars": 7231,
+   "pillars_dropped": 0,
+   "points_stored": 55109,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 14,
+    "Pedestrian": 2,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 50,
+   "split": "train",
+   "points_in_range": 48512,
+   "occupied_pillars": 5052,
+   "kept_pillars": 5052,
+   "pillars_dropped": 0,
+   "points_stored": 48512,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 51,
+   "split": "train",
+   "points_in_range": 59991,
+   "occupied_pillars": 16530,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6530,
+   "points_stored": 36516,
+   "points_dropped_pillar_sampling": 23475,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 52,
+   "split": "train",
+   "points_in_range": 58340,
+   "occupied_pillars": 13917,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3917,
+   "points_stored": 41649,
+   "points_dropped_pillar_sampling": 16691,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 53,
+   "split": "train",
+   "points_in_range": 62222,
+   "occupied_pillars": 5488,
+   "kept_pillars": 5488,
+   "pillars_dropped": 0,
+   "points_stored": 62222,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 54,
+   "split": "train",
+   "points_in_range": 62829,
+   "occupied_pillars": 8708,
+   "kept_pillars": 8708,
+   "pillars_dropped": 0,
+   "points_stored": 62829,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 55,
+   "split": "train",
+   "points_in_range": 58287,
+   "occupied_pillars": 14902,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4902,
+   "points_stored": 38641,
+   "points_dropped_pillar_sampling": 19646,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 56,
+   "split": "train",
+   "points_in_range": 61335,
+   "occupied_pillars": 18598,
+   "kept_pillars": 10000,
+   "pillars_dropped": 8598,
+   "points_stored": 33432,
+   "points_dropped_pillar_sampling": 27903,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 57,
+   "split": "train",
+   "points_in_range": 60336,
+   "occupied_pillars": 6875,
+   "kept_pillars": 6875,
+   "pillars_dropped": 0,
+   "points_stored": 60336,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 58,
+   "split": "val",
+   "points_in_range": 62732,
+   "occupied_pillars": 8181,
+   "kept_pillars": 8181,
+   "pillars_dropped": 0,
+   "points_stored": 62732,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 59,
+   "split": "train",
+   "points_in_range": 57237,
+   "occupied_pillars": 16731,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6731,
+   "points_stored": 34165,
+   "points_dropped_pillar_sampling": 23072,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 60,
+   "split": "train",
+   "points_in_range": 61126,
+   "occupied_pillars": 14697,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4697,
+   "points_stored": 41696,
+   "points_dropped_pillar_sampling": 19430,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 61,
+   "split": "val",
+   "points_in_range": 62892,
+   "occupied_pillars": 10180,
+   "kept_pillars": 10000,
+   "pillars_dropped": 180,
+   "points_stored": 61665,
+   "points_dropped_pillar_sampling": 1227,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 62,
+   "split": "train",
+   "points_in_range": 62775,
+   "occupied_pillars": 11367,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1367,
+   "points_stored": 55578,
+   "points_dropped_pillar_sampling": 7197,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 63,
+   "split": "train",
+   "points_in_range": 59499,
+   "occupied_pillars": 6837,
+   "kept_pillars": 6837,
+   "pillars_dropped": 0,
+   "points_stored": 59499,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 64,
+   "split": "train",
+   "points_in_range": 55893,
+   "occupied_pillars": 13757,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3757,
+   "points_stored": 39824,
+   "points_dropped_pillar_sampling": 16069,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 65,
+   "split": "train",
+   "points_in_range": 63214,
+   "occupied_pillars": 5058,
+   "kept_pillars": 5058,
+   "pillars_dropped": 0,
+   "points_stored": 63214,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 66,
+   "split": "val",
+   "points_in_range": 60959,
+   "occupied_pillars": 7454,
+   "kept_pillars": 7454,
+   "pillars_dropped": 0,
+   "points_stored": 60959,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 67,
+   "split": "train",
+   "points_in_range": 56664,
+   "occupied_pillars": 15153,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5153,
+   "points_stored": 36953,
+   "points_dropped_pillar_sampling": 19711,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 68,
+   "split": "train",
+   "points_in_range": 58684,
+   "occupied_pillars": 8098,
+   "kept_pillars": 8098,
+   "pillars_dropped": 0,
+   "points_stored": 58684,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 69,
+   "split": "train",
+   "points_in_range": 60647,
+   "occupied_pillars": 16282,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6282,
+   "points_stored": 37078,
+   "points_dropped_pillar_sampling": 23569,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 70,
+   "split": "train",
+   "points_in_range": 62796,
+   "occupied_pillars": 8716,
+   "kept_pillars": 8716,
+   "pillars_dropped": 0,
+   "points_stored": 62796,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 71,
+   "split": "val",
+   "points_in_range": 62068,
+   "occupied_pillars": 15781,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5781,
+   "points_stored": 39320,
+   "points_dropped_pillar_sampling": 22748,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 72,
+   "split": "train",
+   "points_in_range": 53044,
+   "occupied_pillars": 15003,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5003,
+   "points_stored": 35381,
+   "points_dropped_pillar_sampling": 17663,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 73,
+   "split": "train",
+   "points_in_range": 61759,
+   "occupied_pillars": 7323,
+   "kept_pillars": 7323,
+   "pillars_dropped": 0,
+   "points_stored": 61759,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 5,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 74,
+   "split": "val",
+   "points_in_range": 62047,
+   "occupied_pillars": 7976,
+   "kept_pillars": 7976,
+   "pillars_dropped": 0,
+   "points_stored": 62047,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 3,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 75,
+   "split": "train",
+   "points_in_range": 51873,
+   "occupied_pillars": 7485,
+   "kept_pillars": 7485,
+   "pillars_dropped": 0,
+   "points_stored": 51873,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 76,
+   "split": "train",
+   "points_in_range": 62388,
+   "occupied_pillars": 5838,
+   "kept_pillars": 5838,
+   "pillars_dropped": 0,
+   "points_stored": 62388,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 8,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 77,
+   "split": "train",
+   "points_in_range": 63786,
+   "occupied_pillars": 8838,
+   "kept_pillars": 8838,
+   "pillars_dropped": 0,
+   "points_stored": 63786,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 78,
+   "split": "train",
+   "points_in_range": 58544,
+   "occupied_pillars": 6060,
+   "kept_pillars": 6060,
+   "pillars_dropped": 0,
+   "points_stored": 58544,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 79,
+   "split": "val",
+   "points_in_range": 56260,
+   "occupied_pillars": 14951,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4951,
+   "points_stored": 37418,
+   "points_dropped_pillar_sampling": 18842,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 80,
+   "split": "train",
+   "points_in_range": 57858,
+   "occupied_pillars": 17495,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7495,
+   "points_stored": 32658,
+   "points_dropped_pillar_sampling": 25200,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 81,
+   "split": "train",
+   "points_in_range": 58976,
+   "occupied_pillars": 13259,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3259,
+   "points_stored": 44079,
+   "points_dropped_pillar_sampling": 14897,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 82,
+   "split": "train",
+   "points_in_range": 58506,
+   "occupied_pillars": 16169,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6169,
+   "points_stored": 36200,
+   "points_dropped_pillar_sampling": 22306,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 83,
+   "split": "train",
+   "points_in_range": 54496,
+   "occupied_pillars": 15830,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5830,
+   "points_stored": 34135,
+   "points_dropped_pillar_sampling": 20361,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 84,
+   "split": "train",
+   "points_in_range": 63407,
+   "occupied_pillars": 6508,
+   "kept_pillars": 6508,
+   "pillars_dropped": 0,
+   "points_stored": 63407,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 85,
+   "split": "train",
+   "points_in_range": 62039,
+   "occupied_pillars": 8128,
+   "kept_pillars": 8128,
+   "pillars_dropped": 0,
+   "points_stored": 62039,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 86,
+   "split": "train",
+   "points_in_range": 57632,
+   "occupied_pillars": 9138,
+   "kept_pillars": 9138,
+   "pillars_dropped": 0,
+   "points_stored": 57632,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 87,
+   "split": "train",
+   "points_in_range": 59894,
+   "occupied_pillars": 15392,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5392,
+   "points_stored": 38752,
+   "points_dropped_pillar_sampling": 21142,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 88,
+   "split": "train",
+   "points_in_range": 61414,
+   "occupied_pillars": 14558,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4558,
+   "points_stored": 42641,
+   "points_dropped_pillar_sampling": 18773,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 89,
+   "split": "train",
+   "points_in_range": 63239,
+   "occupied_pillars": 6442,
+   "kept_pillars": 6442,
+   "pillars_dropped": 0,
+   "points_stored": 63239,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 90,
+   "split": "train",
+   "points_in_range": 61210,
+   "occupied_pillars": 14911,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4911,
+   "points_stored": 40424,
+   "points_dropped_pillar_sampling": 20786,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 91,
+   "split": "train",
+   "points_in_range": 59959,
+   "occupied_pillars": 16546,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6546,
+   "points_stored": 36411,
+   "points_dropped_pillar_sampling": 23548,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 92,
+   "split": "train",
+   "points_in_range": 62827,
+   "occupied_pillars": 11912,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1912,
+   "points_stored": 52712,
+   "points_dropped_pillar_sampling": 10115,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 93,
+   "split": "val",
+   "points_in_range": 56155,
+   "occupied_pillars": 12511,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2511,
+   "points_stored": 43978,
+   "points_dropped_pillar_sampling": 12177,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 94,
+   "split": "train",
+   "points_in_range": 64465,
+   "occupied_pillars": 5206,
+   "kept_pillars": 5206,
+   "pillars_dropped": 0,
+   "points_stored": 64465,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 95,
+   "split": "train",
+   "points_in_range": 58776,
+   "occupied_pillars": 11841,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1841,
+   "points_stored": 49683,
+   "points_dropped_pillar_sampling": 9093,
+   "objects": {
+    "Car": 14,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 96,
+   "split": "train",
+   "points_in_range": 60276,
+   "occupied_pillars": 7532,
+   "kept_pillars": 7532,
+   "pillars_dropped": 0,
+   "points_stored": 60276,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 97,
+   "split": "train",
+   "points_in_range": 58575,
+   "occupied_pillars": 16676,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6676,
+   "points_stored": 35040,
+   "points_dropped_pillar_sampling": 23535,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 98,
+   "split": "val",
+   "points_in_range": 59635,
+   "occupied_pillars": 7876,
+   "kept_pillars": 7876,
+   "pillars_dropped": 0,
+   "points_stored": 59635,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 99,
+   "split": "val",
+   "points_in_range": 47853,
+   "occupied_pillars": 10188,
+   "kept_pillars": 10000,
+   "pillars_dropped": 188,
+   "points_stored": 47022,
+   "points_dropped_pillar_sampling": 831,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 100,
+   "split": "val",
+   "points_in_range": 61896,
+   "occupied_pillars": 8953,
+   "kept_pillars": 8953,
+   "pillars_dropped": 0,
+   "points_stored": 61896,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 101,
+   "split": "val",
+   "points_in_range": 52431,
+   "occupied_pillars": 15242,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5242,
+   "points_stored": 34408,
+   "points_dropped_pillar_sampling": 18023,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 102,
+   "split": "train",
+   "points_in_range": 63670,
+   "occupied_pillars": 10305,
+   "kept_pillars": 10000,
+   "pillars_dropped": 305,
+   "points_stored": 61929,
+   "points_dropped_pillar_sampling": 1741,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 103,
+   "split": "train",
+   "points_in_range": 62747,
+   "occupied_pillars": 8729,
+   "kept_pillars": 8729,
+   "pillars_dropped": 0,
+   "points_stored": 62747,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 104,
+   "split": "train",
+   "points_in_range": 61125,
+   "occupied_pillars": 11275,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1275,
+   "points_stored": 53780,
+   "points_dropped_pillar_sampling": 7345,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 105,
+   "split": "train",
+   "points_in_range": 57879,
+   "occupied_pillars": 15362,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5362,
+   "points_stored": 37760,
+   "points_dropped_pillar_sampling": 20119,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 106,
+   "split": "train",
+   "points_in_range": 59077,
+   "occupied_pillars": 13612,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3612,
+   "points_stored": 43154,
+   "points_dropped_pillar_sampling": 15923,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 107,
+   "split": "train",
+   "points_in_range": 56734,
+   "occupied_pillars": 7171,
+   "kept_pillars": 7171,
+   "pillars_dropped": 0,
+   "points_stored": 56734,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 108,
+   "split": "train",
+   "points_in_range": 54327,
+   "occupied_pillars": 8718,
+   "kept_pillars": 8718,
+   "pillars_dropped": 0,
+   "points_stored": 54327,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 109,
+   "split": "train",
+   "points_in_range": 62674,
+   "occupied_pillars": 8710,
+   "kept_pillars": 8710,
+   "pillars_dropped": 0,
+   "points_stored": 62674,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 110,
+   "split": "train",
+   "points_in_range": 59186,
+   "occupied_pillars": 11031,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1031,
+   "points_stored": 53985,
+   "points_dropped_pillar_sampling": 5201,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 111,
+   "split": "train",
+   "points_in_range": 55762,
+   "occupied_pillars": 13659,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3659,
+   "points_stored": 40085,
+   "points_dropped_pillar_sampling": 15677,
+   "objects": {
+    "Car": 11,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 112,
+   "split": "train",
+   "points_in_range": 59085,
+   "occupied_pillars": 12034,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2034,
+   "points_stored": 49563,
+   "points_dropped_pillar_sampling": 9522,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 113,
+   "split": "train",
+   "points_in_range": 54500,
+   "occupied_pillars": 10867,
+   "kept_pillars": 10000,
+   "pillars_dropped": 867,
+   "points_stored": 50166,
+   "points_dropped_pillar_sampling": 4334,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 114,
+   "split": "train",
+   "points_in_range": 58605,
+   "occupied_pillars": 15162,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5162,
+   "points_stored": 38200,
+   "points_dropped_pillar_sampling": 20405,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 115,
+   "split": "val",
+   "points_in_range": 59200,
+   "occupied_pillars": 15545,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5545,
+   "points_stored": 38038,
+   "points_dropped_pillar_sampling": 21162,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 116,
+   "split": "train",
+   "points_in_range": 56466,
+   "occupied_pillars": 7629,
+   "kept_pillars": 7629,
+   "pillars_dropped": 0,
+   "points_stored": 56466,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 117,
+   "split": "val",
+   "points_in_range": 55847,
+   "occupied_pillars": 13866,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3866,
+   "points_stored": 39895,
+   "points_dropped_pillar_sampling": 15952,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 118,
+   "split": "train",
+   "points_in_range": 63131,
+   "occupied_pillars": 5361,
+   "kept_pillars": 5361,
+   "pillars_dropped": 0,
+   "points_stored": 63131,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 119,
+   "split": "train",
+   "points_in_range": 61011,
+   "occupied_pillars": 10053,
+   "kept_pillars": 10000,
+   "pillars_dropped": 53,
+   "points_stored": 60755,
+   "points_dropped_pillar_sampling": 256,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 120,
+   "split": "train",
+   "points_in_range": 54917,
+   "occupied_pillars": 10584,
+   "kept_pillars": 10000,
+   "pillars_dropped": 584,
+   "points_stored": 51764,
+   "points_dropped_pillar_sampling": 3153,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 121,
+   "split": "train",
+   "points_in_range": 59125,
+   "occupied_pillars": 14943,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4943,
+   "points_stored": 39181,
+   "points_dropped_pillar_sampling": 19944,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 122,
+   "split": "train",
+   "points_in_range": 55120,
+   "occupied_pillars": 12672,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2672,
+   "points_stored": 43143,
+   "points_dropped_pillar_sampling": 11977,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 123,
+   "split": "train",
+   "points_in_range": 62757,
+   "occupied_pillars": 16408,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6408,
+   "points_stored": 38352,
+   "points_dropped_pillar_sampling": 24405,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 124,
+   "split": "train",
+   "points_in_range": 61556,
+   "occupied_pillars": 13009,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3009,
+   "points_stored": 47964,
+   "points_dropped_pillar_sampling": 13592,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 2,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 125,
+   "split": "train",
+   "points_in_range": 54466,
+   "occupied_pillars": 16182,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6182,
+   "points_stored": 33734,
+   "points_dropped_pillar_sampling": 20732,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 126,
+   "split": "train",
+   "points_in_range": 63855,
+   "occupied_pillars": 8786,
+   "kept_pillars": 8786,
+   "pillars_dropped": 0,
+   "points_stored": 63855,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 127,
+   "split": "train",
+   "points_in_range": 58580,
+   "occupied_pillars": 15734,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5734,
+   "points_stored": 37401,
+   "points_dropped_pillar_sampling": 21179,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 128,
+   "split": "train",
+   "points_in_range": 57929,
+   "occupied_pillars": 13384,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3384,
+   "points_stored": 43037,
+   "points_dropped_pillar_sampling": 14892,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 129,
+   "split": "train",
+   "points_in_range": 61615,
+   "occupied_pillars": 12767,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2767,
+   "points_stored": 47836,
+   "points_dropped_pillar_sampling": 13779,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 130,
+   "split": "train",
+   "points_in_range": 62812,
+   "occupied_pillars": 8253,
+   "kept_pillars": 8253,
+   "pillars_dropped": 0,
+   "points_stored": 62812,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 131,
+   "split": "train",
+   "points_in_range": 56471,
+   "occupied_pillars": 15230,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5230,
+   "points_stored": 37070,
+   "points_dropped_pillar_sampling": 19401,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 132,
+   "split": "val",
+   "points_in_range": 64072,
+   "occupied_pillars": 10561,
+   "kept_pillars": 10000,
+   "pillars_dropped": 561,
+   "points_stored": 60351,
+   "points_dropped_pillar_sampling": 3721,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 133,
+   "split": "train",
+   "points_in_range": 59057,
+   "occupied_pillars": 15877,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5877,
+   "points_stored": 37246,
+   "points_dropped_pillar_sampling": 21811,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 134,
+   "split": "train",
+   "points_in_range": 59518,
+   "occupied_pillars": 14659,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4659,
+   "points_stored": 40292,
+   "points_dropped_pillar_sampling": 19226,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 7,
+    "Cyclist": 5
+   }
+  },
+  {
+   "frame": 135,
+   "split": "train",
+   "points_in_range": 58842,
+   "occupied_pillars": 12750,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2750,
+   "points_stored": 46757,
+   "points_dropped_pillar_sampling": 12085,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 136,
+   "split": "train",
+   "points_in_range": 60490,
+   "occupied_pillars": 7592,
+   "kept_pillars": 7592,
+   "pillars_dropped": 0,
+   "points_stored": 60490,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 137,
+   "split": "train",
+   "points_in_range": 56561,
+   "occupied_pillars": 12961,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2961,
+   "points_stored": 43458,
+   "points_dropped_pillar_sampling": 13103,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 138,
+   "split": "train",
+   "points_in_range": 53294,
+   "occupied_pillars": 15850,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5850,
+   "points_stored": 33309,
+   "points_dropped_pillar_sampling": 19985,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 139,
+   "split": "train",
+   "points_in_range": 60457,
+   "occupied_pillars": 17038,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7038,
+   "points_stored": 34623,
+   "points_dropped_pillar_sampling": 25834,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 140,
+   "split": "train",
+   "points_in_range": 56533,
+   "occupied_pillars": 8047,
+   "kept_pillars": 8047,
+   "pillars_dropped": 0,
+   "points_stored": 56533,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 141,
+   "split": "train",
+   "points_in_range": 62284,
+   "occupied_pillars": 17066,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7066,
+   "points_stored": 36327,
+   "points_dropped_pillar_sampling": 25957,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 142,
+   "split": "train",
+   "points_in_range": 56130,
+   "occupied_pillars": 6009,
+   "kept_pillars": 6009,
+   "pillars_dropped": 0,
+   "points_stored": 56130,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 9,
+    "Pedestrian": 4,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 143,
+   "split": "train",
+   "points_in_range": 58192,
+   "occupied_pillars": 16193,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6193,
+   "points_stored": 35732,
+   "points_dropped_pillar_sampling": 22460,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 144,
+   "split": "val",
+   "points_in_range": 55108,
+   "occupied_pillars": 7174,
+   "kept_pillars": 7174,
+   "pillars_dropped": 0,
+   "points_stored": 55108,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 4,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 145,
+   "split": "train",
+   "points_in_range": 59588,
+   "occupied_pillars": 15024,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5024,
+   "points_stored": 39558,
+   "points_dropped_pillar_sampling": 20030,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 9,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 146,
+   "split": "train",
+   "points_in_range": 54137,
+   "occupied_pillars": 6202,
+   "kept_pillars": 6202,
+   "pillars_dropped": 0,
+   "points_stored": 54137,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 15,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 147,
+   "split": "train",
+   "points_in_range": 62880,
+   "occupied_pillars": 6447,
+   "kept_pillars": 6447,
+   "pillars_dropped": 0,
+   "points_stored": 62880,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 148,
+   "split": "train",
+   "points_in_range": 56333,
+   "occupied_pillars": 16086,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6086,
+   "points_stored": 34912,
+   "points_dropped_pillar_sampling": 21421,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 149,
+   "split": "train",
+   "points_in_range": 61557,
+   "occupied_pillars": 8958,
+   "kept_pillars": 8958,
+   "pillars_dropped": 0,
+   "points_stored": 61557,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 150,
+   "split": "val",
+   "points_in_range": 61141,
+   "occupied_pillars": 16885,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6885,
+   "points_stored": 36628,
+   "points_dropped_pillar_sampling": 24513,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 151,
+   "split": "val",
+   "points_in_range": 57925,
+   "occupied_pillars": 13472,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3472,
+   "points_stored": 42815,
+   "points_dropped_pillar_sampling": 15110,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 152,
+   "split": "val",
+   "points_in_range": 60517,
+   "occupied_pillars": 6053,
+   "kept_pillars": 6053,
+   "pillars_dropped": 0,
+   "points_stored": 60517,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 153,
+   "split": "train",
+   "points_in_range": 63006,
+   "occupied_pillars": 6241,
+   "kept_pillars": 6241,
+   "pillars_dropped": 0,
+   "points_stored": 63006,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 3,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 154,
+   "split": "train",
+   "points_in_range": 55474,
+   "occupied_pillars": 15463,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5463,
+   "points_stored": 36017,
+   "points_dropped_pillar_sampling": 19457,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 155,
+   "split": "val",
+   "points_in_range": 57070,
+   "occupied_pillars": 13273,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3273,
+   "points_stored": 42192,
+   "points_dropped_pillar_sampling": 14878,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 156,
+   "split": "train",
+   "points_in_range": 62936,
+   "occupied_pillars": 7838,
+   "kept_pillars": 7838,
+   "pillars_dropped": 0,
+   "points_stored": 62936,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 157,
+   "split": "train",
+   "points_in_range": 61144,
+   "occupied_pillars": 11516,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1516,
+   "points_stored": 53418,
+   "points_dropped_pillar_sampling": 7726,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 158,
+   "split": "train",
+   "points_in_range": 55932,
+   "occupied_pillars": 15445,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5445,
+   "points_stored": 36617,
+   "points_dropped_pillar_sampling": 19315,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 159,
+   "split": "train",
+   "points_in_range": 57203,
+   "occupied_pillars": 11383,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1383,
+   "points_stored": 50682,
+   "points_dropped_pillar_sampling": 6521,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 160,
+   "split": "train",
+   "points_in_range": 52429,
+   "occupied_pillars": 16075,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6075,
+   "points_stored": 33213,
+   "points_dropped_pillar_sampling": 19216,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 161,
+   "split": "train",
+   "points_in_range": 57701,
+   "occupied_pillars": 12408,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2408,
+   "points_stored": 46042,
+   "points_dropped_pillar_sampling": 11659,
+   "objects": {
+    "Car": 13,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 162,
+   "split": "train",
+   "points_in_range": 60997,
+   "occupied_pillars": 15788,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5788,
+   "points_stored": 38492,
+   "points_dropped_pillar_sampling": 22505,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 163,
+   "split": "train",
+   "points_in_range": 62724,
+   "occupied_pillars": 12509,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2509,
+   "points_stored": 50182,
+   "points_dropped_pillar_sampling": 12542,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 164,
+   "split": "val",
+   "points_in_range": 61318,
+   "occupied_pillars": 15944,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5944,
+   "points_stored": 38178,
+   "points_dropped_pillar_sampling": 23140,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 165,
+   "split": "train",
+   "points_in_range": 57668,
+   "occupied_pillars": 10423,
+   "kept_pillars": 10000,
+   "pillars_dropped": 423,
+   "points_stored": 55170,
+   "points_dropped_pillar_sampling": 2498,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 166,
+   "split": "val",
+   "points_in_range": 61329,
+   "occupied_pillars": 15772,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5772,
+   "points_stored": 39065,
+   "points_dropped_pillar_sampling": 22264,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 167,
+   "split": "val",
+   "points_in_range": 55104,
+   "occupied_pillars": 13279,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3279,
+   "points_stored": 41339,
+   "points_dropped_pillar_sampling": 13765,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 168,
+   "split": "train",
+   "points_in_range": 59489,
+   "occupied_pillars": 16522,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6522,
+   "points_stored": 35619,
+   "points_dropped_pillar_sampling": 23870,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 169,
+   "split": "val",
+   "points_in_range": 58739,
+   "occupied_pillars": 9781,
+   "kept_pillars": 9781,
+   "pillars_dropped": 0,
+   "points_stored": 58739,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 15,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 170,
+   "split": "train",
+   "points_in_range": 61047,
+   "occupied_pillars": 11986,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1986,
+   "points_stored": 50721,
+   "points_dropped_pillar_sampling": 10326,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 171,
+   "split": "train",
+   "points_in_range": 50874,
+   "occupied_pillars": 14216,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4216,
+   "points_stored": 35597,
+   "points_dropped_pillar_sampling": 15277,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 172,
+   "split": "train",
+   "points_in_range": 59979,
+   "occupied_pillars": 10018,
+   "kept_pillars": 10000,
+   "pillars_dropped": 18,
+   "points_stored": 59894,
+   "points_dropped_pillar_sampling": 85,
+   "objects": {
+    "Car": 9,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 173,
+   "split": "val",
+   "points_in_range": 59216,
+   "occupied_pillars": 7075,
+   "kept_pillars": 7075,
+   "pillars_dropped": 0,
+   "points_stored": 59216,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 174,
+   "split": "train",
+   "points_in_range": 63816,
+   "occupied_pillars": 10319,
+   "kept_pillars": 10000,
+   "pillars_dropped": 319,
+   "points_stored": 62146,
+   "points_dropped_pillar_sampling": 1670,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 175,
+   "split": "val",
+   "points_in_range": 60158,
+   "occupied_pillars": 7261,
+   "kept_pillars": 7261,
+   "pillars_dropped": 0,
+   "points_stored": 60158,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 176,
+   "split": "train",
+   "points_in_range": 59849,
+   "occupied_pillars": 6856,
+   "kept_pillars": 6856,
+   "pillars_dropped": 0,
+   "points_stored": 59849,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 177,
+   "split": "val",
+   "points_in_range": 61749,
+   "occupied_pillars": 11429,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1429,
+   "points_stored": 53821,
+   "points_dropped_pillar_sampling": 7928,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 2,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 178,
+   "split": "train",
+   "points_in_range": 57224,
+   "occupied_pillars": 9117,
+   "kept_pillars": 9117,
+   "pillars_dropped": 0,
+   "points_stored": 57224,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 179,
+   "split": "val",
+   "points_in_range": 62444,
+   "occupied_pillars": 14879,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4879,
+   "points_stored": 41560,
+   "points_dropped_pillar_sampling": 20884,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 180,
+   "split": "train",
+   "points_in_range": 60431,
+   "occupied_pillars": 14497,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4497,
+   "points_stored": 41090,
+   "points_dropped_pillar_sampling": 19341,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 181,
+   "split": "train",
+   "points_in_range": 57767,
+   "occupied_pillars": 10315,
+   "kept_pillars": 10000,
+   "pillars_dropped": 315,
+   "points_stored": 56378,
+   "points_dropped_pillar_sampling": 1389,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 182,
+   "split": "train",
+   "points_in_range": 62106,
+   "occupied_pillars": 8089,
+   "kept_pillars": 8089,
+   "pillars_dropped": 0,
+   "points_stored": 62106,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 183,
+   "split": "train",
+   "points_in_range": 56387,
+   "occupied_pillars": 6299,
+   "kept_pillars": 6299,
+   "pillars_dropped": 0,
+   "points_stored": 56387,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 184,
+   "split": "train",
+   "points_in_range": 60483,
+   "occupied_pillars": 11783,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1783,
+   "points_stored": 51604,
+   "points_dropped_pillar_sampling": 8879,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 185,
+   "split": "val",
+   "points_in_range": 60957,
+   "occupied_pillars": 6987,
+   "kept_pillars": 6987,
+   "pillars_dropped": 0,
+   "points_stored": 60957,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 186,
+   "split": "val",
+   "points_in_range": 58577,
+   "occupied_pillars": 8555,
+   "kept_pillars": 8555,
+   "pillars_dropped": 0,
+   "points_stored": 58577,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 187,
+   "split": "val",
+   "points_in_range": 63042,
+   "occupied_pillars": 16231,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6231,
+   "points_stored": 39020,
+   "points_dropped_pillar_sampling": 24022,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 188,
+   "split": "train",
+   "points_in_range": 62822,
+   "occupied_pillars": 7647,
+   "kept_pillars": 7647,
+   "pillars_dropped": 0,
+   "points_stored": 62822,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 189,
+   "split": "train",
+   "points_in_range": 62199,
+   "occupied_pillars": 7600,
+   "kept_pillars": 7600,
+   "pillars_dropped": 0,
+   "points_stored": 62199,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 4,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 190,
+   "split": "train",
+   "points_in_range": 61612,
+   "occupied_pillars": 6017,
+   "kept_pillars": 6017,
+   "pillars_dropped": 0,
+   "points_stored": 61612,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 2,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 191,
+   "split": "train",
+   "points_in_range": 58897,
+   "occupied_pillars": 10797,
+   "kept_pillars": 10000,
+   "pillars_dropped": 797,
+   "points_stored": 54562,
+   "points_dropped_pillar_sampling": 4335,
+   "objects": {
+    "Car": 9,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 192,
+   "split": "train",
+   "points_in_range": 60571,
+   "occupied_pillars": 10360,
+   "kept_pillars": 10000,
+   "pillars_dropped": 360,
+   "points_stored": 58487,
+   "points_dropped_pillar_sampling": 2084,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 193,
+   "split": "val",
+   "points_in_range": 61647,
+   "occupied_pillars": 8641,
+   "kept_pillars": 8641,
+   "pillars_dropped": 0,
+   "points_stored": 61647,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 194,
+   "split": "val",
+   "points_in_range": 62938,
+   "occupied_pillars": 11749,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1749,
+   "points_stored": 53898,
+   "points_dropped_pillar_sampling": 9040,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 195,
+   "split": "train",
+   "points_in_range": 56774,
+   "occupied_pillars": 14348,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4348,
+   "points_stored": 39444,
+   "points_dropped_pillar_sampling": 17330,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 196,
+   "split": "val",
+   "points_in_range": 60584,
+   "occupied_pillars": 7780,
+   "kept_pillars": 7780,
+   "pillars_dropped": 0,
+   "points_stored": 60584,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 197,
+   "split": "val",
+   "points_in_range": 56846,
+   "occupied_pillars": 13878,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3878,
+   "points_stored": 41184,
+   "points_dropped_pillar_sampling": 15662,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 198,
+   "split": "train",
+   "points_in_range": 55757,
+   "occupied_pillars": 9774,
+   "kept_pillars": 9774,
+   "pillars_dropped": 0,
+   "points_stored": 55757,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 199,
+   "split": "train",
+   "points_in_range": 62757,
+   "occupied_pillars": 8231,
+   "kept_pillars": 8231,
+   "pillars_dropped": 0,
+   "points_stored": 62757,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 200,
+   "split": "train",
+   "points_in_range": 59357,
+   "occupied_pillars": 15342,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5342,
+   "points_stored": 38888,
+   "points_dropped_pillar_sampling": 20469,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 201,
+   "split": "train",
+   "points_in_range": 50319,
+   "occupied_pillars": 7830,
+   "kept_pillars": 7830,
+   "pillars_dropped": 0,
+   "points_stored": 50319,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 2,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 202,
+   "split": "train",
+   "points_in_range": 61615,
+   "occupied_pillars": 19095,
+   "kept_pillars": 10000,
+   "pillars_dropped": 9095,
+   "points_stored": 32673,
+   "points_dropped_pillar_sampling": 28942,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 203,
+   "split": "train",
+   "points_in_range": 46655,
+   "occupied_pillars": 10469,
+   "kept_pillars": 10000,
+   "pillars_dropped": 469,
+   "points_stored": 44424,
+   "points_dropped_pillar_sampling": 2231,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 204,
+   "split": "train",
+   "points_in_range": 60279,
+   "occupied_pillars": 17879,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7879,
+   "points_stored": 33523,
+   "points_dropped_pillar_sampling": 26756,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 205,
+   "split": "train",
+   "points_in_range": 58233,
+   "occupied_pillars": 13781,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3781,
+   "points_stored": 42198,
+   "points_dropped_pillar_sampling": 16035,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 206,
+   "split": "train",
+   "points_in_range": 60828,
+   "occupied_pillars": 15268,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5268,
+   "points_stored": 40137,
+   "points_dropped_pillar_sampling": 20691,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 2,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 207,
+   "split": "train",
+   "points_in_range": 59041,
+   "occupied_pillars": 14934,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4934,
+   "points_stored": 39676,
+   "points_dropped_pillar_sampling": 19365,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 208,
+   "split": "train",
+   "points_in_range": 59085,
+   "occupied_pillars": 10190,
+   "kept_pillars": 10000,
+   "pillars_dropped": 190,
+   "points_stored": 57993,
+   "points_dropped_pillar_sampling": 1092,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 209,
+   "split": "train",
+   "points_in_range": 61926,
+   "occupied_pillars": 8634,
+   "kept_pillars": 8634,
+   "pillars_dropped": 0,
+   "points_stored": 61926,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 210,
+   "split": "train",
+   "points_in_range": 61495,
+   "occupied_pillars": 12469,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2469,
+   "points_stored": 48996,
+   "points_dropped_pillar_sampling": 12499,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 211,
+   "split": "train",
+   "points_in_range": 58916,
+   "occupied_pillars": 6353,
+   "kept_pillars": 6353,
+   "pillars_dropped": 0,
+   "points_stored": 58916,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 3
+   }
+  },
+  {
+   "frame": 212,
+   "split": "train",
+   "points_in_range": 61277,
+   "occupied_pillars": 8392,
+   "kept_pillars": 8392,
+   "pillars_dropped": 0,
+   "points_stored": 61277,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 213,
+   "split": "train",
+   "points_in_range": 59502,
+   "occupied_pillars": 10610,
+   "kept_pillars": 10000,
+   "pillars_dropped": 610,
+   "points_stored": 56137,
+   "points_dropped_pillar_sampling": 3365,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 214,
+   "split": "train",
+   "points_in_range": 59261,
+   "occupied_pillars": 14365,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4365,
+   "points_stored": 40844,
+   "points_dropped_pillar_sampling": 18417,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 3
+   }
+  },
+  {
+   "frame": 215,
+   "split": "train",
+   "points_in_range": 63664,
+   "occupied_pillars": 5303,
+   "kept_pillars": 5303,
+   "pillars_dropped": 0,
+   "points_stored": 63664,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 216,
+   "split": "train",
+   "points_in_range": 60944,
+   "occupied_pillars": 11934,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1934,
+   "points_stored": 50876,
+   "points_dropped_pillar_sampling": 10068,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 217,
+   "split": "train",
+   "points_in_range": 59629,
+   "occupied_pillars": 10489,
+   "kept_pillars": 10000,
+   "pillars_dropped": 489,
+   "points_stored": 56168,
+   "points_dropped_pillar_sampling": 3461,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 218,
+   "split": "train",
+   "points_in_range": 53684,
+   "occupied_pillars": 7519,
+   "kept_pillars": 7519,
+   "pillars_dropped": 0,
+   "points_stored": 53684,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 219,
+   "split": "train",
+   "points_in_range": 61660,
+   "occupied_pillars": 15634,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5634,
+   "points_stored": 39795,
+   "points_dropped_pillar_sampling": 21865,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 220,
+   "split": "val",
+   "points_in_range": 58470,
+   "occupied_pillars": 16706,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6706,
+   "points_stored": 35058,
+   "points_dropped_pillar_sampling": 23412,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 221,
+   "split": "train",
+   "points_in_range": 59465,
+   "occupied_pillars": 15388,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5388,
+   "points_stored": 39206,
+   "points_dropped_pillar_sampling": 20259,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 222,
+   "split": "train",
+   "points_in_range": 54633,
+   "occupied_pillars": 16207,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6207,
+   "points_stored": 33412,
+   "points_dropped_pillar_sampling": 21221,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 223,
+   "split": "val",
+   "points_in_range": 55145,
+   "occupied_pillars": 4077,
+   "kept_pillars": 4077,
+   "pillars_dropped": 0,
+   "points_stored": 55145,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 224,
+   "split": "train",
+   "points_in_range": 61330,
+   "occupied_pillars": 11460,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1460,
+   "points_stored": 55180,
+   "points_dropped_pillar_sampling": 6150,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 225,
+   "split": "train",
+   "points_in_range": 53652,
+   "occupied_pillars": 16737,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6737,
+   "points_stored": 32066,
+   "points_dropped_pillar_sampling": 21586,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 226,
+   "split": "train",
+   "points_in_range": 59300,
+   "occupied_pillars": 12692,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2692,
+   "points_stored": 46739,
+   "points_dropped_pillar_sampling": 12561,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 227,
+   "split": "train",
+   "points_in_range": 61769,
+   "occupied_pillars": 14798,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4798,
+   "points_stored": 41520,
+   "points_dropped_pillar_sampling": 20249,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 228,
+   "split": "train",
+   "points_in_range": 56062,
+   "occupied_pillars": 15005,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5005,
+   "points_stored": 36779,
+   "points_dropped_pillar_sampling": 19283,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 229,
+   "split": "train",
+   "points_in_range": 61343,
+   "occupied_pillars": 13160,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3160,
+   "points_stored": 46565,
+   "points_dropped_pillar_sampling": 14778,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 230,
+   "split": "train",
+   "points_in_range": 57772,
+   "occupied_pillars": 18742,
+   "kept_pillars": 10000,
+   "pillars_dropped": 8742,
+   "points_stored": 30860,
+   "points_dropped_pillar_sampling": 26912,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 231,
+   "split": "train",
+   "points_in_range": 61286,
+   "occupied_pillars": 16942,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6942,
+   "points_stored": 36101,
+   "points_dropped_pillar_sampling": 25185,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 232,
+   "split": "train",
+   "points_in_range": 61027,
+   "occupied_pillars": 13728,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3728,
+   "points_stored": 44684,
+   "points_dropped_pillar_sampling": 16343,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 233,
+   "split": "train",
+   "points_in_range": 61476,
+   "occupied_pillars": 10919,
+   "kept_pillars": 10000,
+   "pillars_dropped": 919,
+   "points_stored": 55160,
+   "points_dropped_pillar_sampling": 6316,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 234,
+   "split": "train",
+   "points_in_range": 57015,
+   "occupied_pillars": 12176,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2176,
+   "points_stored": 46714,
+   "points_dropped_pillar_sampling": 10301,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 235,
+   "split": "train",
+   "points_in_range": 55923,
+   "occupied_pillars": 13438,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3438,
+   "points_stored": 41538,
+   "points_dropped_pillar_sampling": 14385,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 236,
+   "split": "train",
+   "points_in_range": 54998,
+   "occupied_pillars": 10641,
+   "kept_pillars": 10000,
+   "pillars_dropped": 641,
+   "points_stored": 51518,
+   "points_dropped_pillar_sampling": 3480,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 237,
+   "split": "train",
+   "points_in_range": 56012,
+   "occupied_pillars": 15325,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5325,
+   "points_stored": 36229,
+   "points_dropped_pillar_sampling": 19783,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 238,
+   "split": "train",
+   "points_in_range": 61616,
+   "occupied_pillars": 15661,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5661,
+   "points_stored": 39692,
+   "points_dropped_pillar_sampling": 21924,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 239,
+   "split": "train",
+   "points_in_range": 62902,
+   "occupied_pillars": 12830,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2830,
+   "points_stored": 48770,
+   "points_dropped_pillar_sampling": 14132,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 240,
+   "split": "train",
+   "points_in_range": 64109,
+   "occupied_pillars": 5036,
+   "kept_pillars": 5036,
+   "pillars_dropped": 0,
+   "points_stored": 64109,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 241,
+   "split": "train",
+   "points_in_range": 64077,
+   "occupied_pillars": 7804,
+   "kept_pillars": 7804,
+   "pillars_dropped": 0,
+   "points_stored": 64077,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 242,
+   "split": "val",
+   "points_in_range": 60001,
+   "occupied_pillars": 13110,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3110,
+   "points_stored": 45804,
+   "points_dropped_pillar_sampling": 14197,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 243,
+   "split": "train",
+   "points_in_range": 56944,
+   "occupied_pillars": 13314,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3314,
+   "points_stored": 42596,
+   "points_dropped_pillar_sampling": 14348,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 244,
+   "split": "train",
+   "points_in_range": 57767,
+   "occupied_pillars": 5648,
+   "kept_pillars": 5648,
+   "pillars_dropped": 0,
+   "points_stored": 57767,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 245,
+   "split": "train",
+   "points_in_range": 58474,
+   "occupied_pillars": 7506,
+   "kept_pillars": 7506,
+   "pillars_dropped": 0,
+   "points_stored": 58474,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 246,
+   "split": "val",
+   "points_in_range": 60257,
+   "occupied_pillars": 9191,
+   "kept_pillars": 9191,
+   "pillars_dropped": 0,
+   "points_stored": 60257,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 247,
+   "split": "train",
+   "points_in_range": 62914,
+   "occupied_pillars": 13418,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3418,
+   "points_stored": 46729,
+   "points_dropped_pillar_sampling": 16185,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 248,
+   "split": "train",
+   "points_in_range": 59863,
+   "occupied_pillars": 8536,
+   "kept_pillars": 8536,
+   "pillars_dropped": 0,
+   "points_stored": 59863,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 249,
+   "split": "train",
+   "points_in_range": 60049,
+   "occupied_pillars": 10375,
+   "kept_pillars": 10000,
+   "pillars_dropped": 375,
+   "points_stored": 57933,
+   "points_dropped_pillar_sampling": 2116,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 250,
+   "split": "train",
+   "points_in_range": 63295,
+   "occupied_pillars": 9960,
+   "kept_pillars": 9960,
+   "pillars_dropped": 0,
+   "points_stored": 63295,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 251,
+   "split": "train",
+   "points_in_range": 62297,
+   "occupied_pillars": 6894,
+   "kept_pillars": 6894,
+   "pillars_dropped": 0,
+   "points_stored": 62297,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 2,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 252,
+   "split": "train",
+   "points_in_range": 62947,
+   "occupied_pillars": 8357,
+   "kept_pillars": 8357,
+   "pillars_dropped": 0,
+   "points_stored": 62947,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 253,
+   "split": "train",
+   "points_in_range": 61526,
+   "occupied_pillars": 14787,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4787,
+   "points_stored": 41998,
+   "points_dropped_pillar_sampling": 19528,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 254,
+   "split": "train",
+   "points_in_range": 58111,
+   "occupied_pillars": 8861,
+   "kept_pillars": 8861,
+   "pillars_dropped": 0,
+   "points_stored": 58111,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 8,
+    "Pedestrian": 0,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 255,
+   "split": "val",
+   "points_in_range": 60960,
+   "occupied_pillars": 16667,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6667,
+   "points_stored": 36941,
+   "points_dropped_pillar_sampling": 24019,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 256,
+   "split": "train",
+   "points_in_range": 60253,
+   "occupied_pillars": 16216,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6216,
+   "points_stored": 37058,
+   "points_dropped_pillar_sampling": 23195,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 257,
+   "split": "train",
+   "points_in_range": 56662,
+   "occupied_pillars": 16215,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6215,
+   "points_stored": 35070,
+   "points_dropped_pillar_sampling": 21592,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 258,
+   "split": "train",
+   "points_in_range": 62419,
+   "occupied_pillars": 12162,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2162,
+   "points_stored": 51358,
+   "points_dropped_pillar_sampling": 11061,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 259,
+   "split": "train",
+   "points_in_range": 61327,
+   "occupied_pillars": 17534,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7534,
+   "points_stored": 34940,
+   "points_dropped_pillar_sampling": 26387,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 260,
+   "split": "train",
+   "points_in_range": 53208,
+   "occupied_pillars": 16471,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6471,
+   "points_stored": 32581,
+   "points_dropped_pillar_sampling": 20627,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 261,
+   "split": "train",
+   "points_in_range": 61930,
+   "occupied_pillars": 16709,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6709,
+   "points_stored": 37386,
+   "points_dropped_pillar_sampling": 24544,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 262,
+   "split": "train",
+   "points_in_range": 56851,
+   "occupied_pillars": 7170,
+   "kept_pillars": 7170,
+   "pillars_dropped": 0,
+   "points_stored": 56851,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 263,
+   "split": "val",
+   "points_in_range": 62754,
+   "occupied_pillars": 8664,
+   "kept_pillars": 8664,
+   "pillars_dropped": 0,
+   "points_stored": 62754,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 264,
+   "split": "train",
+   "points_in_range": 53913,
+   "occupied_pillars": 6354,
+   "kept_pillars": 6354,
+   "pillars_dropped": 0,
+   "points_stored": 53913,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 15,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 265,
+   "split": "val",
+   "points_in_range": 51154,
+   "occupied_pillars": 13234,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3234,
+   "points_stored": 38760,
+   "points_dropped_pillar_sampling": 12394,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 2,
+    "Cyclist": 3
+   }
+  },
+  {
+   "frame": 266,
+   "split": "train",
+   "points_in_range": 60854,
+   "occupied_pillars": 6732,
+   "kept_pillars": 6732,
+   "pillars_dropped": 0,
+   "points_stored": 60854,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 7,
+    "Pedestrian": 2,
+    "Cyclist": 2
+   }
+  },
+  {
+   "frame": 267,
+   "split": "train",
+   "points_in_range": 58178,
+   "occupied_pillars": 14973,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4973,
+   "points_stored": 39137,
+   "points_dropped_pillar_sampling": 19041,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 268,
+   "split": "val",
+   "points_in_range": 52993,
+   "occupied_pillars": 12072,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2072,
+   "points_stored": 43951,
+   "points_dropped_pillar_sampling": 9042,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 269,
+   "split": "train",
+   "points_in_range": 61757,
+   "occupied_pillars": 12788,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2788,
+   "points_stored": 48271,
+   "points_dropped_pillar_sampling": 13486,
+   "objects": {
+    "Car": 6,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 270,
+   "split": "train",
+   "points_in_range": 57274,
+   "occupied_pillars": 12542,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2542,
+   "points_stored": 45485,
+   "points_dropped_pillar_sampling": 11789,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 271,
+   "split": "train",
+   "points_in_range": 60453,
+   "occupied_pillars": 14875,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4875,
+   "points_stored": 40858,
+   "points_dropped_pillar_sampling": 19595,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 272,
+   "split": "train",
+   "points_in_range": 59076,
+   "occupied_pillars": 8384,
+   "kept_pillars": 8384,
+   "pillars_dropped": 0,
+   "points_stored": 59076,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 273,
+   "split": "train",
+   "points_in_range": 54856,
+   "occupied_pillars": 15613,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5613,
+   "points_stored": 34778,
+   "points_dropped_pillar_sampling": 20078,
+   "objects": {
+    "Car": 11,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 274,
+   "split": "train",
+   "points_in_range": 58952,
+   "occupied_pillars": 14120,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4120,
+   "points_stored": 42131,
+   "points_dropped_pillar_sampling": 16821,
+   "objects": {
+    "Car": 10,
+    "Pedestrian": 1,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 275,
+   "split": "train",
+   "points_in_range": 57228,
+   "occupied_pillars": 8826,
+   "kept_pillars": 8826,
+   "pillars_dropped": 0,
+   "points_stored": 57228,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 5,
+    "Pedestrian": 3,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 276,
+   "split": "val",
+   "points_in_range": 58575,
+   "occupied_pillars": 16198,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6198,
+   "points_stored": 35651,
+   "points_dropped_pillar_sampling": 22924,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 277,
+   "split": "train",
+   "points_in_range": 62165,
+   "occupied_pillars": 11699,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1699,
+   "points_stored": 53314,
+   "points_dropped_pillar_sampling": 8851,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 6,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 278,
+   "split": "train",
+   "points_in_range": 63113,
+   "occupied_pillars": 13542,
+   "kept_pillars": 10000,
+   "pillars_dropped": 3542,
+   "points_stored": 46683,
+   "points_dropped_pillar_sampling": 16430,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 279,
+   "split": "train",
+   "points_in_range": 63257,
+   "occupied_pillars": 7133,
+   "kept_pillars": 7133,
+   "pillars_dropped": 0,
+   "points_stored": 63257,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 280,
+   "split": "train",
+   "points_in_range": 58964,
+   "occupied_pillars": 17970,
+   "kept_pillars": 10000,
+   "pillars_dropped": 7970,
+   "points_stored": 32615,
+   "points_dropped_pillar_sampling": 26349,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 281,
+   "split": "val",
+   "points_in_range": 58214,
+   "occupied_pillars": 14321,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4321,
+   "points_stored": 40653,
+   "points_dropped_pillar_sampling": 17561,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 282,
+   "split": "train",
+   "points_in_range": 63767,
+   "occupied_pillars": 4184,
+   "kept_pillars": 4184,
+   "pillars_dropped": 0,
+   "points_stored": 63767,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 283,
+   "split": "val",
+   "points_in_range": 64172,
+   "occupied_pillars": 8300,
+   "kept_pillars": 8300,
+   "pillars_dropped": 0,
+   "points_stored": 64172,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 2,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 284,
+   "split": "train",
+   "points_in_range": 60296,
+   "occupied_pillars": 12109,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2109,
+   "points_stored": 50110,
+   "points_dropped_pillar_sampling": 10186,
+   "objects": {
+    "Car": 9,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 285,
+   "split": "train",
+   "points_in_range": 58469,
+   "occupied_pillars": 11144,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1144,
+   "points_stored": 52738,
+   "points_dropped_pillar_sampling": 5731,
+   "objects": {
+    "Car": 13,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 286,
+   "split": "val",
+   "points_in_range": 60038,
+   "occupied_pillars": 8491,
+   "kept_pillars": 8491,
+   "pillars_dropped": 0,
+   "points_stored": 60038,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 11,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 287,
+   "split": "train",
+   "points_in_range": 62097,
+   "occupied_pillars": 8153,
+   "kept_pillars": 8153,
+   "pillars_dropped": 0,
+   "points_stored": 62097,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 2,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 288,
+   "split": "val",
+   "points_in_range": 62721,
+   "occupied_pillars": 8676,
+   "kept_pillars": 8676,
+   "pillars_dropped": 0,
+   "points_stored": 62721,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 289,
+   "split": "train",
+   "points_in_range": 64081,
+   "occupied_pillars": 11381,
+   "kept_pillars": 10000,
+   "pillars_dropped": 1381,
+   "points_stored": 56247,
+   "points_dropped_pillar_sampling": 7834,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 290,
+   "split": "train",
+   "points_in_range": 62743,
+   "occupied_pillars": 8569,
+   "kept_pillars": 8569,
+   "pillars_dropped": 0,
+   "points_stored": 62743,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 291,
+   "split": "val",
+   "points_in_range": 63483,
+   "occupied_pillars": 9611,
+   "kept_pillars": 9611,
+   "pillars_dropped": 0,
+   "points_stored": 63483,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 292,
+   "split": "train",
+   "points_in_range": 61896,
+   "occupied_pillars": 15443,
+   "kept_pillars": 10000,
+   "pillars_dropped": 5443,
+   "points_stored": 40408,
+   "points_dropped_pillar_sampling": 21488,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 293,
+   "split": "val",
+   "points_in_range": 62774,
+   "occupied_pillars": 5862,
+   "kept_pillars": 5862,
+   "pillars_dropped": 0,
+   "points_stored": 62774,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 294,
+   "split": "train",
+   "points_in_range": 61863,
+   "occupied_pillars": 8447,
+   "kept_pillars": 8447,
+   "pillars_dropped": 0,
+   "points_stored": 61863,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 295,
+   "split": "train",
+   "points_in_range": 59190,
+   "occupied_pillars": 16663,
+   "kept_pillars": 10000,
+   "pillars_dropped": 6663,
+   "points_stored": 35785,
+   "points_dropped_pillar_sampling": 23405,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 1
+   }
+  },
+  {
+   "frame": 296,
+   "split": "train",
+   "points_in_range": 55687,
+   "occupied_pillars": 14273,
+   "kept_pillars": 10000,
+   "pillars_dropped": 4273,
+   "points_stored": 38755,
+   "points_dropped_pillar_sampling": 16932,
+   "objects": {
+    "Car": 4,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 297,
+   "split": "train",
+   "points_in_range": 61277,
+   "occupied_pillars": 12287,
+   "kept_pillars": 10000,
+   "pillars_dropped": 2287,
+   "points_stored": 49696,
+   "points_dropped_pillar_sampling": 11581,
+   "objects": {
+    "Car": 3,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 298,
+   "split": "train",
+   "points_in_range": 62785,
+   "occupied_pillars": 8365,
+   "kept_pillars": 8365,
+   "pillars_dropped": 0,
+   "points_stored": 62785,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 0,
+    "Pedestrian": 1,
+    "Cyclist": 0
+   }
+  },
+  {
+   "frame": 299,
+   "split": "train",
+   "points_in_range": 64506,
+   "occupied_pillars": 5831,
+   "kept_pillars": 5831,
+   "pillars_dropped": 0,
+   "points_stored": 64506,
+   "points_dropped_pillar_sampling": 0,
+   "objects": {
+    "Car": 1,
+    "Pedestrian": 0,
+    "Cyclist": 0
+   }
+  }
+ ]
+}

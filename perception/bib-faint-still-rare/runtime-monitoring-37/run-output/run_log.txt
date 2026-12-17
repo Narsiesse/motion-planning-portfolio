@@ -1,0 +1,43 @@
+============================================================
+run_all: bib-runtime-monitoring-37
+running: /usr/bin/python3 /home/hatch/workspace/goals/motion-planning-learning-portfolio/files/showpiece-staging/map-builds/bib-runtime-monitoring-37/code/train_features.py --smoke
+SMOKE MODE - labelled synthetic fixture; no real data
+ASSEMBLED + VALIDATED /tmp/tmpda7bltxh/train_features.csv 10 rows / 2 drives
+fixture assemble ok: 10 rows / 2 drives
+guard ok: STOP: PARTITION_FENCE (row 2020_01_02/0009 is not a train drive)
+guard ok: real Arm 1 test table refused as train -> STOP: PARTITION_FENCE (row 2018_03_06/0006 is not a train drive)
+strict fixture: {"2020_01_02": "WARN", "2020_01_03": "ALARM"} mmd2: {'2020_01_02': 0.1466, '2020_01_03': 0.7781}
+guard ok: STOP: TRAIN_PER_FRAME_SOURCE_NOT_FOUND (/tmp/tmpda7bltxh/nope)
+SMOKE PASS
+--- exit code 0
+run_all smoke complete
+============================================================
+run_all: bib-runtime-monitoring-37
+GATE: STOP: TRAIN_FEATURES_NOT_FOUND - no train table at this seat; strict mode stays gated by name and the notebook runs in labelled proxy mode (its registered desk mode). Producer spec: code/train_features.py.
+MODE proxy (leave-one-date-out, labelled)
+running: /usr/bin/python3 -m jupyter nbconvert --to notebook --execute --output /home/hatch/workspace/goals/motion-planning-learning-portfolio/files/showpiece-staging/map-builds/bib-runtime-monitoring-37/run-output/bib-runtime-monitoring.executed.ipynb /home/hatch/workspace/goals/motion-planning-learning-portfolio/files/showpiece-staging/map-builds/bib-runtime-monitoring-37/bib-runtime-monitoring.ipynb
+usage: jupyter.py [-h] [--version] [--config-dir] [--data-dir] [--runtime-dir]
+                  [--paths] [--json] [--debug]
+                  [subcommand]
+
+Jupyter: Interactive Computing
+
+positional arguments:
+  subcommand     the subcommand to launch
+
+options:
+  -h, --help     show this help message and exit
+  --version      show the versions of core jupyter packages and exit
+  --config-dir   show Jupyter config dir
+  --data-dir     show Jupyter data dir
+  --runtime-dir  show Jupyter runtime dir
+  --paths        show all Jupyter paths. Add --json for machine-readable
+                 format.
+  --json         output paths as machine-readable json
+  --debug        output debug information about paths
+
+Available subcommands:
+
+Jupyter command `jupyter-nbconvert` not found.
+--- exit code 1
+STOP: NOTEBOOK_EXECUTION_FAILED - see output above (on this desk VM jupyter/nbconvert is absent; the notebook route is the prep-env seat route)

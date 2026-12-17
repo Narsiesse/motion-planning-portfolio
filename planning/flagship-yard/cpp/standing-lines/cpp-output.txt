@@ -1,0 +1,29 @@
+Tuned map layer: gate moved back - 9 gate-reach fence cells moved to the open position along the fence.
+=================================================================
+F7-6 - THE STANDARD EXIT LINE - baked data, 181 points
+  steps 180  length 174.12 m  cost 1741
+  route checker True   turn True   fold True
+  combo peak 44.9 deg at step 117 (50 deg line: PASS)
+  corner scan: jog worst tractor -0.72 m (step 138), trailer -0.65 m (step 155); patch cells 0, pen 0.00 m
+  raster counts (counted, named): grass 4 (past jog 0), hard 0, outside 0, curb 4, fence-raster 6, artefact 21; west min 3.29 m
+  raw judges: footprint grass 3 curb 3; combo grass 1 curb 1; raw fails artefact only: True
+  POST clearance: tractor +0.14 m (step 151), trailer +0.04 m (step 150)
+  west line: min offset +3.29 m, crossed 0
+  seam: corners past the 7.0 m road edge 0; worst corner offset west of the gate foot 6.959 m
+  TRUE-LINE BAR: True   strict raster clean: False
+  precision (for the match check): length 174.121426, peak 44.852262, post tractor 0.143987, post trailer 0.038239, seam worst 6.959166
+=================================================================
+THE WIDE (ENCOUNTER) EXIT LINE - baked data, 174 points
+  steps 173  length 170.75 m  cost 1707
+  route checker True   turn True   fold True
+  combo peak 24.4 deg at step 33 (50 deg line: PASS)
+  corner scan: jog worst tractor -0.76 m (step 130), trailer -0.66 m (step 148); patch cells 0, pen 0.00 m
+  raster counts (counted, named): grass 3 (past jog 0), hard 0, outside 0, curb 5, fence-raster 5, artefact 18; west min 3.29 m
+  raw judges: footprint grass 2 curb 4; combo grass 1 curb 1; raw fails artefact only: True
+  POST clearance: tractor +0.19 m (step 143), trailer +0.04 m (step 158)
+  west line: min offset +3.29 m, crossed 0
+  seam: corners past the 7.0 m road edge 0; worst corner offset west of the gate foot 6.951 m
+  TRUE-LINE BAR: True   strict raster clean: False
+  precision (for the match check): length 170.746529, peak 24.378830, post tractor 0.192502, post trailer 0.037487, seam worst 6.951368
+=================================================================
+STANDING LINES: F7-6 true-line bar True; wide true-line bar True

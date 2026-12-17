@@ -1,0 +1,689 @@
+{
+  "notebook": "lidar-detector-fulltrain (Layer 7, notebook 3: full train + Layer 3 grade)",
+  "artifact_member_digest": "736e4ce90d3a3273223c39895d2af25f40c2122dae6579be0bdc3468bb66677d",
+  "device": "cpu",
+  "torch_version": "2.7.1+cpu",
+  "params": 122187,
+  "epochs_configured": 40,
+  "epochs_trained": 8,
+  "full_run": false,
+  "predictions_graded_on": "a PARTIAL 8-epoch prefix of the run - the formal grades land on the full run",
+  "lr": 0.003,
+  "lr_min": 0.0003,
+  "seed": 7,
+  "aug_flip_p": 0.5,
+  "cap_points_kept": 12973514,
+  "points_total": 14894942,
+  "epoch_means": [
+    {
+      "epoch": 1,
+      "total": 0.5586979697768887,
+      "heat": 0.19458960969932376,
+      "reg": 0.3641083602172633,
+      "lr": 0.002995838400539723
+    },
+    {
+      "epoch": 2,
+      "total": 0.4524616309752067,
+      "heat": 0.12881925483234227,
+      "reg": 0.3236423756927252,
+      "lr": 0.002983379259803436
+    },
+    {
+      "epoch": 3,
+      "total": 0.43091379197624824,
+      "heat": 0.1151033828034997,
+      "reg": 0.3158104086605211,
+      "lr": 0.0029626993925368633
+    },
+    {
+      "epoch": 4,
+      "total": 0.41494122372629744,
+      "heat": 0.10688615892237673,
+      "reg": 0.3080550649513801,
+      "lr": 0.0029339262969984574
+    },
+    {
+      "epoch": 5,
+      "total": 0.392581897516114,
+      "heat": 0.09032602414178352,
+      "reg": 0.3022558736614883,
+      "lr": 0.002897237368890237
+    },
+    {
+      "epoch": 6,
+      "total": 0.37095882524736223,
+      "heat": 0.08429508985330661,
+      "reg": 0.2866637354095777,
+      "lr": 0.0028528588076542965
+    },
+    {
+      "epoch": 7,
+      "total": 0.37061775646482903,
+      "heat": 0.08419949281184623,
+      "reg": 0.28641826345895727,
+      "lr": 0.0028010642218780244
+    },
+    {
+      "epoch": 8,
+      "total": 0.34996088303936024,
+      "heat": 0.07711695298397293,
+      "reg": 0.2728439304356774,
+      "lr": 0.0027421729424061793
+    }
+  ],
+  "ref_thresh": 0.3,
+  "ref_decoded_total": 14439,
+  "grade_at_ref": {
+    "iou0.5_all_Car": {
+      "tp": 38,
+      "fp": 6312,
+      "fn": 151,
+      "ignored": 0,
+      "precision": 0.005984251968503937,
+      "recall": 0.20105820105820105
+    },
+    "iou0.5_all_Pedestrian": {
+      "tp": 0,
+      "fp": 4523,
+      "fn": 28,
+      "ignored": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "iou0.5_all_Cyclist": {
+      "tp": 3,
+      "fp": 3563,
+      "fn": 13,
+      "ignored": 0,
+      "precision": 0.0008412787436904094,
+      "recall": 0.1875
+    },
+    "iou0.5_moderate_Car": {
+      "tp": 24,
+      "fp": 6312,
+      "fn": 80,
+      "ignored": 14,
+      "precision": 0.003787878787878788,
+      "recall": 0.23076923076923078
+    },
+    "iou0.5_moderate_Pedestrian": {
+      "tp": 0,
+      "fp": 4519,
+      "fn": 22,
+      "ignored": 4,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "iou0.5_moderate_Cyclist": {
+      "tp": 2,
+      "fp": 3560,
+      "fn": 7,
+      "ignored": 4,
+      "precision": 0.0005614823133071309,
+      "recall": 0.2222222222222222
+    },
+    "iou0.7_all_Car": {
+      "tp": 3,
+      "fp": 6347,
+      "fn": 186,
+      "ignored": 0,
+      "precision": 0.00047244094488188977,
+      "recall": 0.015873015873015872
+    },
+    "iou0.7_all_Pedestrian": {
+      "tp": 0,
+      "fp": 4523,
+      "fn": 28,
+      "ignored": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "iou0.7_all_Cyclist": {
+      "tp": 0,
+      "fp": 3566,
+      "fn": 16,
+      "ignored": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "iou0.7_moderate_Car": {
+      "tp": 2,
+      "fp": 6347,
+      "fn": 102,
+      "ignored": 1,
+      "precision": 0.00031501023783272954,
+      "recall": 0.019230769230769232
+    },
+    "iou0.7_moderate_Pedestrian": {
+      "tp": 0,
+      "fp": 4522,
+      "fn": 22,
+      "ignored": 1,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "iou0.7_moderate_Cyclist": {
+      "tp": 0,
+      "fp": 3565,
+      "fn": 9,
+      "ignored": 1,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  },
+  "sweep": {
+    "Car": [
+      {
+        "thresh": 0.05,
+        "precision": 0.005384724387133343,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 7019,
+        "fn": 151
+      },
+      {
+        "thresh": 0.1,
+        "precision": 0.005384724387133343,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 7019,
+        "fn": 151
+      },
+      {
+        "thresh": 0.15,
+        "precision": 0.005447247706422019,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 6938,
+        "fn": 151
+      },
+      {
+        "thresh": 0.2,
+        "precision": 0.005776831863788386,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 6540,
+        "fn": 151
+      },
+      {
+        "thresh": 0.25,
+        "precision": 0.005860579888957434,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 6446,
+        "fn": 151
+      },
+      {
+        "thresh": 0.3,
+        "precision": 0.005984251968503937,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 6312,
+        "fn": 151
+      },
+      {
+        "thresh": 0.35,
+        "precision": 0.006259265359907758,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 6033,
+        "fn": 151
+      },
+      {
+        "thresh": 0.4,
+        "precision": 0.006551724137931035,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 5762,
+        "fn": 151
+      },
+      {
+        "thresh": 0.45,
+        "precision": 0.0068666425731839535,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 5496,
+        "fn": 151
+      },
+      {
+        "thresh": 0.5,
+        "precision": 0.0072894686361020524,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 5175,
+        "fn": 151
+      },
+      {
+        "thresh": 0.55,
+        "precision": 0.007888727423707702,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 4779,
+        "fn": 151
+      },
+      {
+        "thresh": 0.6,
+        "precision": 0.008731617647058824,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 4314,
+        "fn": 151
+      },
+      {
+        "thresh": 0.65,
+        "precision": 0.009960681520314547,
+        "recall": 0.20105820105820105,
+        "tp": 38,
+        "fp": 3777,
+        "fn": 151
+      },
+      {
+        "thresh": 0.7,
+        "precision": 0.011412708204811845,
+        "recall": 0.19576719576719576,
+        "tp": 37,
+        "fp": 3205,
+        "fn": 152
+      },
+      {
+        "thresh": 0.75,
+        "precision": 0.012529365700861394,
+        "recall": 0.1693121693121693,
+        "tp": 32,
+        "fp": 2522,
+        "fn": 157
+      },
+      {
+        "thresh": 0.8,
+        "precision": 0.01529051987767584,
+        "recall": 0.13227513227513227,
+        "tp": 25,
+        "fp": 1610,
+        "fn": 164
+      },
+      {
+        "thresh": 0.85,
+        "precision": 0.019345238095238096,
+        "recall": 0.06878306878306878,
+        "tp": 13,
+        "fp": 659,
+        "fn": 176
+      },
+      {
+        "thresh": 0.9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 137,
+        "fn": 189
+      },
+      {
+        "thresh": 0.95,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 4,
+        "fn": 189
+      }
+    ],
+    "Pedestrian": [
+      {
+        "thresh": 0.05,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 6437,
+        "fn": 28
+      },
+      {
+        "thresh": 0.1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 6221,
+        "fn": 28
+      },
+      {
+        "thresh": 0.15,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 5991,
+        "fn": 28
+      },
+      {
+        "thresh": 0.2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 5517,
+        "fn": 28
+      },
+      {
+        "thresh": 0.25,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 4978,
+        "fn": 28
+      },
+      {
+        "thresh": 0.3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 4523,
+        "fn": 28
+      },
+      {
+        "thresh": 0.35,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 4107,
+        "fn": 28
+      },
+      {
+        "thresh": 0.4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 3720,
+        "fn": 28
+      },
+      {
+        "thresh": 0.45,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 3328,
+        "fn": 28
+      },
+      {
+        "thresh": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 2975,
+        "fn": 28
+      },
+      {
+        "thresh": 0.55,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 2642,
+        "fn": 28
+      },
+      {
+        "thresh": 0.6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 2305,
+        "fn": 28
+      },
+      {
+        "thresh": 0.65,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 1976,
+        "fn": 28
+      },
+      {
+        "thresh": 0.7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 1635,
+        "fn": 28
+      },
+      {
+        "thresh": 0.75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 1332,
+        "fn": 28
+      },
+      {
+        "thresh": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 1016,
+        "fn": 28
+      },
+      {
+        "thresh": 0.85,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 668,
+        "fn": 28
+      },
+      {
+        "thresh": 0.9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 376,
+        "fn": 28
+      },
+      {
+        "thresh": 0.95,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 116,
+        "fn": 28
+      }
+    ],
+    "Cyclist": [
+      {
+        "thresh": 0.05,
+        "precision": 0.0004823151125401929,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 6217,
+        "fn": 13
+      },
+      {
+        "thresh": 0.1,
+        "precision": 0.000513347022587269,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 5841,
+        "fn": 13
+      },
+      {
+        "thresh": 0.15,
+        "precision": 0.0005844535359438924,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 5130,
+        "fn": 13
+      },
+      {
+        "thresh": 0.2,
+        "precision": 0.0006609385327164573,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 4536,
+        "fn": 13
+      },
+      {
+        "thresh": 0.25,
+        "precision": 0.0007479431563201197,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 4008,
+        "fn": 13
+      },
+      {
+        "thresh": 0.3,
+        "precision": 0.0008412787436904094,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 3563,
+        "fn": 13
+      },
+      {
+        "thresh": 0.35,
+        "precision": 0.0009596928982725527,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 3123,
+        "fn": 13
+      },
+      {
+        "thresh": 0.4,
+        "precision": 0.0010940919037199124,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 2739,
+        "fn": 13
+      },
+      {
+        "thresh": 0.45,
+        "precision": 0.0012804097311139564,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 2340,
+        "fn": 13
+      },
+      {
+        "thresh": 0.5,
+        "precision": 0.001525940996948118,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 1963,
+        "fn": 13
+      },
+      {
+        "thresh": 0.55,
+        "precision": 0.001893939393939394,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 1581,
+        "fn": 13
+      },
+      {
+        "thresh": 0.6,
+        "precision": 0.0023455824863174357,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 1276,
+        "fn": 13
+      },
+      {
+        "thresh": 0.65,
+        "precision": 0.0030272452068617556,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 988,
+        "fn": 13
+      },
+      {
+        "thresh": 0.7,
+        "precision": 0.0043541364296081275,
+        "recall": 0.1875,
+        "tp": 3,
+        "fp": 686,
+        "fn": 13
+      },
+      {
+        "thresh": 0.75,
+        "precision": 0.004158004158004158,
+        "recall": 0.125,
+        "tp": 2,
+        "fp": 479,
+        "fn": 14
+      },
+      {
+        "thresh": 0.8,
+        "precision": 0.0038022813688212928,
+        "recall": 0.0625,
+        "tp": 1,
+        "fp": 262,
+        "fn": 15
+      },
+      {
+        "thresh": 0.85,
+        "precision": 0.007352941176470588,
+        "recall": 0.0625,
+        "tp": 1,
+        "fp": 135,
+        "fn": 15
+      },
+      {
+        "thresh": 0.9,
+        "precision": 0.0196078431372549,
+        "recall": 0.0625,
+        "tp": 1,
+        "fp": 50,
+        "fn": 15
+      },
+      {
+        "thresh": 0.95,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0,
+        "fp": 11,
+        "fn": 16
+      }
+    ]
+  },
+  "picks": {
+    "Car": {
+      "thresh": 0.3,
+      "floor": 0.95,
+      "p05": 0.005984251968503937,
+      "r05": 0.20105820105820105,
+      "p07": 0.00047244094488188977,
+      "r07": 0.015873015873015872
+    },
+    "Pedestrian": {
+      "thresh": 0.3,
+      "floor": 0.7,
+      "p05": 0.0,
+      "r05": 0.0,
+      "p07": 0.0,
+      "r07": 0.0
+    },
+    "Cyclist": {
+      "thresh": 0.3,
+      "floor": 0.9,
+      "p05": 0.0008412787436904094,
+      "r05": 0.1875,
+      "p07": 0.0,
+      "r07": 0.0
+    }
+  },
+  "prediction_grades": {
+    "F1_loss_curve": false,
+    "F2_flood_fixed": false,
+    "F3_car_band": false,
+    "F4_car_iou07": true,
+    "F5_sweep_fallback": true,
+    "F6_pedestrian_weak": true,
+    "F7_cyclist_band": false,
+    "F8_ordering": true
+  },
+  "timings_s": {
+    "load_s": 9.629324436187744,
+    "feature_build_s": 106.74941444396973,
+    "train_s": 306.2248225212097,
+    "decode_s": 179.68706965446472,
+    "grade_s": 226.93318438529968
+  },
+  "checkpoint_file": "lidar_detector_fulltrain_checkpoint.pt",
+  "checkpoint_sha256": "d62db0d8e9510f24c73ca6bcad7ca0874615ad85c0068f89b3a65616e403053c",
+  "checkpoint_member_digest": "5d1a594e78d73de2b239d96da0decb6038febc2aae3a507b940e444e1ac0ca56",
+  "last_checkpoint_file": "lidar_detector_fulltrain_last.pt",
+  "last_checkpoint_sha256": "712b393608b0ef6103ae51aee3567e0c206bafc87573463865cfd199a578c87c",
+  "borrowed_reference_only": "PointPillars record on ITS population (115 cap-surviving frames of the same slice, IoU 0.5, all labels, sweep picks): Car P 0.701 / R 0.962 at 0.40; Pedestrian P 0.274 / R 0.708 at 0.35; Cyclist P 0.500 / R 0.917 at 0.40. Different population - reference only, never a head-to-head claim.",
+  "claim_fence": "Our detector, graded with the Layer 3 machinery on the prep split's 60 validation frames (233 labels). BEV IoU; ground truth is the artifact's encoded labels (checker-proved exact); no unscored-class ignore pool exists in this population, so FP counts run harsher than the borrowed record's."
+}
