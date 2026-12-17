@@ -1,0 +1,28 @@
+Straight line FROBI -> Wiser: 3.41 km (haversine, verified maths)
+His route, road distance: 4.60 km — ESTIMATE (segments below;
+  the Maps route on different roads measured 5.3 km)
+
+Segments:
+  FROBI gate to end of driveway                  0.15 km  
+  Right on FROBI Ave                         0.35 km  
+  Quick right, the avenue to light 1             0.90 km  light 1
+  The avenue to the roundabout                   0.80 km  roundabout (2nd exit)
+  The avenue to light 2                          0.70 km  light 2 (arena entry)
+  The avenue to light 3                          0.60 km  light 3
+  The avenue to light 4                          0.50 km  light 4
+  Past the cross street to the median end, left in  0.60 km  Wiser entrance gate (FOB)
+  distance checker on the segment sum: PASS
+  distance checker on the straight line: FAIL (straight line claimed as road distance)
+
+Moving time at 50 km/h: 331 s
+
+OUTBOUND  A (all green, roundabout clear, FOB stop): 351 s
+OUTBOUND  B (two reds, roundabout busy):             426 s
+RETURN    A (stop sign + pad gate, lights green):    346 s
+RETURN    B (two reds, roundabout busy):             421 s
+ROUND TRIP A: 697 s (11.6 min) | B: 847 s (14.1 min)
+
+Checker: outbound B as reported: PASS
+Checker: outbound B with waits left out: FAIL (expect FAIL)
+
+v2 — his route; distance an estimate until his timed drive.

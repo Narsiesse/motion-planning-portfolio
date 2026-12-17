@@ -1,0 +1,53 @@
+{
+ "mode": "proxy-leave-one-date-out",
+ "table": {
+  "2018_03_06": {
+   "n_frames": 200,
+   "mmd2_vs_rest": 0.0992,
+   "ks": {
+    "points": 0.4355,
+    "clusters": 0.056,
+    "kept_total": 0.2093,
+    "cluster_fp": 0.0913
+   },
+   "arm1_car_recall": 0.5025
+  },
+  "2018_03_07": {
+   "n_frames": 100,
+   "mmd2_vs_rest": 0.3347,
+   "ks": {
+    "points": 0.8827,
+    "clusters": 0.4142,
+    "kept_total": 0.1485,
+    "cluster_fp": 0.5801
+   },
+   "arm1_car_recall": 0.1515
+  },
+  "2019_02_27": {
+   "n_frames": 1053,
+   "mmd2_vs_rest": 0.0991,
+   "ks": {
+    "points": 0.5509,
+    "clusters": 0.1674,
+    "kept_total": 0.1307,
+    "cluster_fp": 0.1787
+   },
+   "arm1_car_recall": 0.5502
+  }
+ },
+ "backtest": {
+  "2018_03_06": "OK",
+  "2018_03_07": "ALARM",
+  "2019_02_27": "WARN"
+ },
+ "spearman_mmd2_vs_car_recall": -1.0,
+ "verdicts": {
+  "RM37-P1": true,
+  "RM37-P2": true,
+  "RM37-P3": true,
+  "RM37-P4": true,
+  "RM37-P5": true,
+  "RM37-K1_fired": false,
+  "RM37-K2_fired": false
+ }
+}

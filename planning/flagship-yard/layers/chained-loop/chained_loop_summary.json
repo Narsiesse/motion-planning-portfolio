@@ -1,0 +1,139 @@
+{
+  "build": "the chained loop (the weld, second half)",
+  "machine": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "cpus": 4,
+  "yard_a": {
+    "entry": {
+      "steps": 91,
+      "length_m": 89.72562336914038,
+      "cost": 897,
+      "peak_deg": 29.239763469094854,
+      "no_issues": true,
+      "fence_clearance_m": 2.877620438950835
+    },
+    "backup": {
+      "steps": 44,
+      "length_m": 44.18144406874903,
+      "cost": 442,
+      "grid_steps": 44,
+      "grid_cost": 456,
+      "route_checker": true,
+      "lineup_combo_peak_deg": 5.684341886080802e-14
+    },
+    "stop_condition": {
+      "entry_final_heading_deg": 92.81249999999996,
+      "backup_facing_deg": 84.8055710922652,
+      "agreement_deg": 8.00692890773476
+    },
+    "exit": {
+      "steps": 149,
+      "length_m": 145.2322009334129,
+      "cost": 1452,
+      "combo_peak_deg": 48.23894163135282,
+      "clean_bar": true,
+      "follower_reached": true,
+      "follower_biggest_err_m": 2.561576411969375,
+      "follower_final_err_m": 0.24088467027911376
+    }
+  },
+  "road_leg": {
+    "distance_km": 4.6,
+    "moving_s": 331.2,
+    "census_per_direction": {
+      "signal": 3,
+      "roundabout": 1,
+      "pedestrian_crosswalk": 1,
+      "gate": 1
+    },
+    "scenarios_s": {
+      "out_A": 351.2,
+      "out_B": 446.2,
+      "back_A": 346.2,
+      "back_B": 441.2
+    },
+    "change_record": "CR1: the mid-route crossing point is a pedestrian crosswalk with a light, not a traffic light; never counted as a red; stated 20 s wait only when activated"
+  },
+  "yard_b": {
+    "entry": {
+      "steps": 137,
+      "cost": 1458,
+      "length_m": 146.1126983722081
+    },
+    "astar_reference": {
+      "steps": 84,
+      "cost": 1140
+    },
+    "backin": {
+      "steps": 103,
+      "cost": 1150,
+      "length_m": 115.42640687119285
+    },
+    "pullout": {
+      "steps": 127,
+      "cost": 1334,
+      "length_m": 133.62741699796953
+    },
+    "exit": {
+      "steps": 104,
+      "cost": 1363,
+      "length_m": 113.11269837220809
+    },
+    "sweeps_peak_deg": {
+      "entry": 31.144480176584608,
+      "pullout_exit": 35.735613764612765,
+      "backin": 14.036243467926482
+    },
+    "reproduction_gate": true
+  },
+  "loop": {
+    "checker_pass": true,
+    "problems": [],
+    "negative_controls_fail_as_designed": {
+      "crosswalk_wait_dropped": true,
+      "crosswalk_counted_as_red": true,
+      "stage_start_shifted": true
+    },
+    "distance_m": 9987.41848898488,
+    "time_A_s": 1504.3413120691143,
+    "time_B_s": 1694.3413120691143,
+    "peak_articulation_deg": 48.23894163135282,
+    "stages": [
+      "Yard A entry",
+      "Yard A back-up",
+      "Yard A dwell",
+      "Yard A exit",
+      "Road leg out",
+      "Yard B entry",
+      "Yard B back-in",
+      "Yard B dwell",
+      "Yard B pull-out",
+      "Yard B exit",
+      "Road leg back"
+    ]
+  },
+  "predictions": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true,
+    "P7": true,
+    "P8": false,
+    "P9": true,
+    "P10": true
+  },
+  "timing_s": {
+    "load Yard A sources": 0.268,
+    "Yard A entry": 0.024,
+    "Yard A back-up": 0.01,
+    "Yard A exit": 0.08,
+    "road leg": 0.006,
+    "Yard B": 1.874,
+    "loop assembly + checker": 0.011,
+    "pictures": 1.195,
+    "grading": 0.007,
+    "total wall": 3.621
+  }
+}

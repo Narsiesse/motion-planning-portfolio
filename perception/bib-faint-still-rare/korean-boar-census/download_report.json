@@ -1,0 +1,18 @@
+{
+ "im-wali/korean_wild_dataset_test": {
+  "files": 3009,
+  "expected_bytes": 536812820,
+  "downloaded_bytes": 536812820,
+  "bad": [],
+  "n_bad": 0,
+  "seconds": 3.7
+ },
+ "milorenus/mesdwaeji-1": {
+  "files": 777,
+  "expected_bytes": 56551868,
+  "downloaded_bytes": 56551868,
+  "bad": [],
+  "n_bad": 0,
+  "seconds": 101.1
+ }
+}

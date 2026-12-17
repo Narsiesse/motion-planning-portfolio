@@ -1,0 +1,308 @@
+{
+  "notebook": "flir-census-v1",
+  "generated_at": "2026-12-01T14:26:08",
+  "zip_path": "C:\\content\\FLIR_ADAS_v2.zip",
+  "fence": "FLIR is a published-ceiling reference only. Thermal is UNGRADEABLE on CADC (CADC has no thermal channel). No FLIR number enters a frozen-test grade or a BIB arm grade. Dog is reported as counts, never a rate.",
+  "checks": {
+    "check1_md5": {
+      "expected_md5": "3150533D3A712C598AA110D5513A1671",
+      "actual_md5": "3150533D3A712C598AA110D5513A1671",
+      "size_bytes": 11865443849,
+      "elapsed_s": 16.6,
+      "verdict": "MATCH"
+    },
+    "check2_inventory": {
+      "by_top_level": {
+        "images_thermal_train": 21488,
+        "images_rgb_train": 10323,
+        "video_thermal_test": 7502,
+        "video_rgb_test": 3753,
+        "images_thermal_val": 2292,
+        "images_rgb_val": 1089
+      },
+      "by_extension": {
+        "jpg": 30788,
+        "tiff": 15635,
+        "json": 12,
+        "tsv": 6,
+        "txt": 6
+      },
+      "annotation_jsons": [
+        "images_rgb_train/coco.json",
+        "images_rgb_val/coco.json",
+        "images_thermal_train/coco.json",
+        "images_thermal_val/coco.json",
+        "video_rgb_test/coco.json",
+        "video_thermal_test/coco.json"
+      ],
+      "conservator_jsons": [],
+      "arms_present": {
+        "thermal": true,
+        "rgb": true,
+        "video": true
+      },
+      "verdict": "MATCH"
+    },
+    "check3_classes": {
+      "coco_files_parsed": [
+        "images_rgb_train/coco.json",
+        "images_rgb_val/coco.json",
+        "images_thermal_train/coco.json",
+        "images_thermal_val/coco.json",
+        "video_rgb_test/coco.json",
+        "video_thermal_test/coco.json"
+      ],
+      "skipped": [],
+      "counts": {
+        "train": {
+          "car": 144904,
+          "person": 85485,
+          "sign": 50301,
+          "light": 34838,
+          "bike": 14797,
+          "bus": 4124,
+          "motor": 2953,
+          "hydrant": 2085,
+          "truck": 2080,
+          "other vehicle": 2071,
+          "skateboard": 441,
+          "scooter": 56,
+          "stroller": 53,
+          "train": 14,
+          "deer": 8,
+          "dog": 4
+        },
+        "val": {
+          "car": 14418,
+          "person": 7693,
+          "sign": 6053,
+          "light": 4148,
+          "bike": 363,
+          "bus": 362,
+          "hydrant": 220,
+          "motor": 132,
+          "other vehicle": 103,
+          "truck": 93,
+          "stroller": 13,
+          "skateboard": 7
+        },
+        "other": {
+          "car": 61410,
+          "light": 24576,
+          "person": 23601,
+          "sign": 22873,
+          "motor": 6887,
+          "truck": 4133,
+          "other vehicle": 2343,
+          "hydrant": 679,
+          "bike": 559,
+          "dog": 42
+        }
+      },
+      "images_per_split": {
+        "train": 21060,
+        "val": 2229,
+        "other": 7498
+      },
+      "classes_found": [
+        "airplane",
+        "apple",
+        "backpack",
+        "banana",
+        "baseball bat",
+        "baseball glove",
+        "bear",
+        "bed",
+        "bench",
+        "bike",
+        "bird",
+        "boat",
+        "bottle",
+        "bowl",
+        "broccoli",
+        "bus",
+        "cake",
+        "car",
+        "carrot",
+        "cat",
+        "cell phone",
+        "chair",
+        "couch",
+        "cow",
+        "cup",
+        "deer",
+        "dining table",
+        "dog",
+        "donut",
+        "elephant",
+        "face",
+        "fork",
+        "frisbee",
+        "giraffe",
+        "handbag",
+        "hot dog",
+        "hydrant",
+        "keyboard",
+        "kite",
+        "knife",
+        "laptop",
+        "license plate",
+        "light",
+        "microwave",
+        "motor",
+        "mouse",
+        "orange",
+        "other vehicle",
+        "oven",
+        "parking meter",
+        "person",
+        "pizza",
+        "potted plant",
+        "remote",
+        "rider",
+        "sandwich",
+        "scissors",
+        "scooter",
+        "sheep",
+        "sign",
+        "sink",
+        "skateboard",
+        "skis",
+        "snowboard",
+        "spoon",
+        "sports ball",
+        "stroller",
+        "suitcase",
+        "surfboard",
+        "tennis racket",
+        "tie",
+        "toaster",
+        "toilet",
+        "train",
+        "truck",
+        "tv",
+        "umbrella",
+        "vase",
+        "wine glass",
+        "zebra"
+      ],
+      "classes_with_annotations": [
+        "bike",
+        "bus",
+        "car",
+        "deer",
+        "dog",
+        "hydrant",
+        "light",
+        "motor",
+        "other vehicle",
+        "person",
+        "scooter",
+        "sign",
+        "skateboard",
+        "stroller",
+        "train",
+        "truck"
+      ],
+      "dog": {
+        "train": 0,
+        "val": 0,
+        "predicted_train": 178,
+        "predicted_val": 12
+      },
+      "car_train": 0,
+      "car_train_expected_approx": 36642,
+      "verdict": "MISMATCH"
+    },
+    "check4_night_share": {
+      "verdict": "NOT DETERMINABLE",
+      "detail": "no per-frame day/night field in 30787 image records scanned across 6 JSON files; the archive does not say. FLIR's published composition stays a labelled external figure, not a measurement.",
+      "field_source": null,
+      "records_scanned": 30787,
+      "day": 0,
+      "night": 0,
+      "other": 0,
+      "night_share_of_labelled": null
+    },
+    "check5_channel": {
+      "tiff_members_total": 15635,
+      "thermal_tiff_members": 15635,
+      "thermal_jpgs": 15635,
+      "rgb_jpgs": 15159,
+      "samples": [
+        {
+          "member": "images_thermal_train/analyticsData/video-xEYBrQ5tarcDbiw9p-frame-007479-Dqtiro2povn7fwDPA.tiff",
+          "width": 640,
+          "height": 512,
+          "bits_per_sample": [
+            16
+          ],
+          "samples_per_pixel": 1,
+          "compression": 5
+        },
+        {
+          "member": "images_thermal_train/analyticsData/video-4KhLCjoeEmjGBaRLQ-frame-000207-tq5ADSK8Hs8BZ8piq.tiff",
+          "width": 640,
+          "height": 512,
+          "bits_per_sample": [
+            16
+          ],
+          "samples_per_pixel": 1,
+          "compression": 5
+        },
+        {
+          "member": "images_thermal_train/analyticsData/video-7yaY3LisuPdNyfZH9-frame-003070-mLoMwGnhSABBJFBJG.tiff",
+          "width": 640,
+          "height": 512,
+          "bits_per_sample": [
+            16
+          ],
+          "samples_per_pixel": 1,
+          "compression": 5
+        },
+        {
+          "member": "video_thermal_test/analyticsData/video-ZAtDSNuZZjkZFvMAo-frame-001247-jvCkwuYCjyZWJLhyx.tiff",
+          "width": 640,
+          "height": 512,
+          "bits_per_sample": [
+            8
+          ],
+          "samples_per_pixel": 1,
+          "compression": 5
+        },
+        {
+          "member": "video_thermal_test/analyticsData/video-vbrSzr4vFTm5QwuGH-frame-000545-nw4q3Y5WQCYBQqPDZ.tiff",
+          "width": 640,
+          "height": 512,
+          "bits_per_sample": [
+            16
+          ],
+          "samples_per_pixel": 1,
+          "compression": 5
+        },
+        {
+          "member": "video_thermal_test/analyticsData/video-SCiKdG3MqZfiE292B-frame-006475-fz95h3HddFLmSEv2Z.tiff",
+          "width": 640,
+          "height": 512,
+          "bits_per_sample": [
+            16
+          ],
+          "samples_per_pixel": 1,
+          "compression": 5
+        }
+      ],
+      "measured_bits_per_sample": [
+        8,
+        16
+      ],
+      "verdict": "MATCH"
+    },
+    "check6_baseline_support": {
+      "verdict": "MISMATCH",
+      "detail": "person train 0 / val 0; car train 0 / val 0; dog present as counts (train 0, val 0). Splits do NOT support the baseline as designed."
+    }
+  },
+  "zip_size_bytes": 11865443849,
+  "zip_member_count": 46447,
+  "written_at": "2026-12-01T14:26:29"
+}

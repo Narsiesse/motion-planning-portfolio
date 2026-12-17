@@ -1,0 +1,72 @@
+--- a/Model/training/reactive_stage_runner.py
++++ b/Model/training/reactive_stage_runner.py
+@@ -306,6 +306,25 @@
+     return digest.hexdigest()
+ 
+ 
++# Published legacy parent checkpoints that predate the embedded
++# metrics digest. These files were saved with config and model-state
++# digests only, so there is no recorded metrics_sha256 for the
++# inspector below to verify. The training loader already accepts
++# exactly these artifacts under identity mode
++# "pinned_checkpoint_sha256_v1" (see load_stage_a_parent): the whole
++# file is pinned by SHA-256, the epoch is pinned, and the parent
++# profile is pinned. This table mirrors that anchor for the
++# evaluation inspector -- whole-file SHA-256 -> required epoch -- so
++# a byte-exact legacy file is accepted with a warning while every
++# other mismatch still raises. The nuPlan epoch-5 entry is the file
++# pinned as NUPLAN_EPOCH5_TRAJECTORY_ROUTE_CHECKPOINT_SHA256 in
++# Platform/pipelines/distributed_training.py.
++LEGACY_PARENT_PROFILE = "nuplan_trajectory_route_v1"
++LEGACY_PINNED_PARENT_EPOCHS = {
++    "ca8b43d7a777d6fd9195bb253d1452f3cd645f7aab3bd0e36b1f74ffb31df29b": 5,
++}
++
++
+ def inspect_reactive_checkpoint_identity(
+     checkpoint_path: str | Path,
+ ) -> dict[str, str]:
+@@ -336,10 +355,40 @@
+         "model_state_sha256",
+     ):
+         recorded = payload.get(field)
+-        if recorded != actual[field]:
+-            raise ValueError(
+-                f"Reactive checkpoint {field} does not match its payload"
++        if recorded == actual[field]:
++            continue
++        if (
++            field == "metrics_sha256"
++            and "metrics_sha256" not in payload
++            and type(payload.get("epoch")) is int
++            and LEGACY_PINNED_PARENT_EPOCHS.get(
++                actual["checkpoint_sha256"]
++            )
++            == payload.get("epoch")
++        ):
++            # Legacy path, mirroring load_stage_a_parent: this
++            # checkpoint predates the embedded metrics digest, so
++            # its metrics identity is anchored to the pinned
++            # whole-file SHA-256 and epoch instead of a recorded
++            # digest. The config and model-state digests are still
++            # verified against the payload on their own iterations.
++            print(
++                "WARNING: legacy checkpoint identity accepted via "
++                "pinned_checkpoint_sha256_v1: this checkpoint has "
++                "no embedded metrics_sha256, so its metrics "
++                "identity is anchored to the pinned whole-file "
++                f"SHA-256 {actual['checkpoint_sha256']} at epoch "
++                f"{payload.get('epoch')} (parent profile "
++                f"{LEGACY_PARENT_PROFILE!r}), mirroring the "
++                "legacy path in load_stage_a_parent. Config and "
++                "model-state digests are still verified against "
++                "the payload. Computed metrics_sha256 (not "
++                f"recorded in the file): {actual['metrics_sha256']}"
+             )
++            continue
++        raise ValueError(
++            f"Reactive checkpoint {field} does not match its payload"
++        )
+     return actual
+ 
+ 

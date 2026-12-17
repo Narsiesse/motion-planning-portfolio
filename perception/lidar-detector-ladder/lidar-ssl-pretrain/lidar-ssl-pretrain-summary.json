@@ -1,0 +1,201 @@
+{
+  "build": "lidar-ssl-pretrain (Arm 8 TRANSFER, Stage 1 \u00a71.5)",
+  "mode": "full",
+  "device": "cuda",
+  "corpus": {
+    "partition": "train ONLY (freeze ebfc5ccb\u2026)",
+    "drives": 47,
+    "frames_indexed": 4323,
+    "frames_trained": 4123,
+    "heldout_train_tail": 200,
+    "labels_opened": false
+  },
+  "dials": {
+    "mask_ratio": 0.7,
+    "empty_mask_ratio": 0.2,
+    "mask_block": 4,
+    "epochs": 30,
+    "lr": 0.001,
+    "batch": 8,
+    "seed": 20261127
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8380075084377628,
+      "wall_s": 598.1513879299164
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7717410186233447,
+      "wall_s": 382.5268769264221
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7497485545716545,
+      "wall_s": 470.6330850124359
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7367430368597193,
+      "wall_s": 401.24231696128845
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.7244822890028473,
+      "wall_s": 338.70531940460205
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7152596539998239,
+      "wall_s": 356.40505719184875
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7065790087677711,
+      "wall_s": 477.2099542617798
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6991838044667429,
+      "wall_s": 399.7441852092743
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6914830386869667,
+      "wall_s": 323.0925467014313
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6841817740784135,
+      "wall_s": 313.46995663642883
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6792993093876876,
+      "wall_s": 258.8634638786316
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6741573099018068,
+      "wall_s": 248.20168733596802
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6675711048896923,
+      "wall_s": 272.4854316711426
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6629498915154804,
+      "wall_s": 253.16369342803955
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.658269112424333,
+      "wall_s": 360.2682149410248
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.6546832433389139,
+      "wall_s": 375.2054760456085
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.6484172260460928,
+      "wall_s": 357.47910046577454
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.6437491947828338,
+      "wall_s": 360.35466027259827
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.640546028639457,
+      "wall_s": 337.09657645225525
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.6374696740346362,
+      "wall_s": 362.575101852417
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.6339934963819592,
+      "wall_s": 405.73823952674866
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.6305346089855645,
+      "wall_s": 503.5455470085144
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.6268842051080031,
+      "wall_s": 501.62459444999695
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.6250592360431834,
+      "wall_s": 480.3417851924896
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.6227601043475691,
+      "wall_s": 378.5685715675354
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.6207019347091054,
+      "wall_s": 322.42988991737366
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.6192282438278198,
+      "wall_s": 364.32441568374634
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.6186317173663036,
+      "wall_s": 463.28875255584717
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.6178800306578939,
+      "wall_s": 401.771755695343
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.6169558274884557,
+      "wall_s": 267.66140127182007
+    }
+  ],
+  "gates": {
+    "M1_machinery": {
+      "held": true,
+      "first_loss": 0.8380075084377628,
+      "last_loss": 0.6169558274884557,
+      "merge": "trained",
+      "tensors_total": 420,
+      "tensors_replaced": 120,
+      "head_identical": true
+    },
+    "M2_representation": {
+      "held": true,
+      "model_loss": 0.5665278321504593,
+      "baseline_loss": 1.0060702028870583,
+      "ratio": 0.5631096423735927,
+      "bar": 0.8,
+      "scope": "held-out TRAIN frames only"
+    },
+    "M3_arm_delta": "awaiting the arm's LP/LP-FT runs on val (predictions in the build note)",
+    "M4_animal_fence": "standing \u2014 no recovery claimed (S5)"
+  },
+  "outputs": {
+    "detector_init": "lidar-ssl-pretrain-out/ssl-detector-init.safetensors",
+    "detector_init_sha256": "b72bbee7fe3d0e9f5655d91297544b54f325f73674ddb954af476a3cd7ec78d8",
+    "backbone_ckpts": 30
+  },
+  "handoff": "Fine-tune via Arm 8's train_transfer.py --init <detector_init>: LP then LP-FT at LR 0.0003 (the arm's frozen rate), val grades per class, headline on the frozen test once \u2014 the arm's step, not this notebook's."
+}

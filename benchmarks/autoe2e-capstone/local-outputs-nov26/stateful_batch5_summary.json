@@ -1,0 +1,50 @@
+{
+  "session": "AutoE2E harvest - stateful rollout + batch 5, their val protocol at 110 samples, 2 scenes",
+  "pinned_revision": "40a75cf8a26b60f6b094125e3924fe0bdb427b02",
+  "stateful_run": {
+    "label": "kitscenes stateful batch-5 BF16 run (their val protocol, 110 samples)",
+    "run_info": {
+      "run_label": "kitscenes stateful batch-5 BF16 run (their val protocol, 110 samples)",
+      "gpu": "NVIDIA GeForce RTX 3050",
+      "capability": [
+        8,
+        6
+      ],
+      "torch": "2.7.1+cu126",
+      "eval_wall_time_s": 5332.9,
+      "config": {
+        "include_counterfactuals": true,
+        "include_route_swap_counterfactual": false,
+        "reuse_precomputed_image_bev": true,
+        "include_route_gradient": false,
+        "camera_fpn_cache": "stateful (model.create_stateful_camera_fpn_cache())",
+        "inference_autocast_dtype": "bfloat16",
+        "batch_size": 5,
+        "decode_front_camera_fpn": true
+      }
+    },
+    "metrics": {
+      "sample_count": 110,
+      "ade_1s": 0.12838062102144415,
+      "ade_2s": 0.23149741400371898,
+      "ade_3s": 0.41203834197737954,
+      "ade_5s": 0.9393515857783231,
+      "fde_3s": 1.0293407613580876,
+      "coverage": 0.78125
+    }
+  },
+  "baseline_fp32_stateless_run": {
+    "label": "grading re-run Nov 18 - FP32, stateless, batch 4, counterfactuals OFF",
+    "metrics": {
+      "sample_count": 110,
+      "ade_1s": 0.12916692088950765,
+      "ade_2s": 0.23302121406251733,
+      "ade_3s": 0.4135657543485815,
+      "ade_5s": 0.9384073073213751,
+      "fde_3s": 1.0303516669706865,
+      "coverage": 0.78125
+    },
+    "role": "REFERENCE ONLY - precision and rollout mode differ; the delta is not a like-for-like comparison"
+  },
+  "ade_3s_delta_stateful_minus_stateless": -0.0015274123712019638
+}

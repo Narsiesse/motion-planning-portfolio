@@ -1,0 +1,31 @@
+# Run the repo test suite on every push and pull request.
+#
+# NOTE: this workflow activates when the repo goes live on
+# GitHub at packaging (Days 28-30). While the repo is staged
+# locally it does nothing - the same suite is run by hand with:
+#   python3 -m pytest planning/flagship-yard/tests/
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        # pytest runs the suite; matplotlib is imported by the
+        # build scripts the suite exercises.
+        run: pip install pytest matplotlib
+
+      - name: Run the test suite
+        run: python -m pytest planning/flagship-yard/tests/ -q

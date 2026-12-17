@@ -1,0 +1,1069 @@
+{
+ "build": "lidar-cadc-trip \u2014 the rung-4 detector on the frozen CADC test split, Layer-3 protocol",
+ "notebook": null,
+ "smoke_mode": true,
+ "machine": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "torch_version": "2.7.1+cpu",
+ "device": "cpu",
+ "checkpoint": {
+  "path": "/home/hatch/workspace/user/files/lidar_detector_fullscale_checkpoint.pt",
+  "file_sha256": "c37fa8eb54f2b3ada49d3e1880ffad39c0e36906d195a3b363a5c6f4ea8e32f9",
+  "member_digest": "862e2ab8dd4463725a6c4051ac0fe0b47c556c4e9548dd1aae1da9d6c400d24d",
+  "params": 122187
+ },
+ "dataset": {
+  "manifest": "/home/hatch/workspace/goals/motion-planning-learning-portfolio/hidden_files/edge-case-freeze-manifest-nov27.csv",
+  "manifest_sha256": "ebcf5ccbbbfff3ffb1a98276c84a4f4a9fd2289cbb6783e55387b6f46e36c9a1",
+  "test_drives": [
+   "2018_03_06/0006",
+   "2018_03_06/0010",
+   "2018_03_07/0004",
+   "2019_02_27/0008",
+   "2019_02_27/0009",
+   "2019_02_27/0020",
+   "2019_02_27/0031",
+   "2019_02_27/0051",
+   "2019_02_27/0058",
+   "2019_02_27/0059",
+   "2019_02_27/0066",
+   "2019_02_27/0073",
+   "2019_02_27/0076",
+   "2019_02_27/0079"
+  ],
+  "frames_graded": 84,
+  "scored_in_range": {
+   "Car": {
+    "in": 327,
+    "out": 718
+   },
+   "Pedestrian": {
+    "in": 163,
+    "out": 147
+   },
+   "Cyclist": {
+    "in": 0,
+    "out": 0
+   }
+  },
+  "ignore_pool_entries": 2929
+ },
+ "ref_thresh": 0.3,
+ "stack_picks": {
+  "Car": 0.4,
+  "Pedestrian": 0.35,
+  "Cyclist": 0.4
+ },
+ "grade_ref": {
+  "iou0.5": {
+   "Car": {
+    "tp": 141,
+    "fp": 6820,
+    "fn": 186,
+    "ignored": 5,
+    "precision": 0.0203,
+    "recall": 0.4312
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1271,
+    "fn": 163,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1091,
+    "fn": 0,
+    "ignored": 1,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 35,
+    "fp": 6929,
+    "fn": 292,
+    "ignored": 2,
+    "precision": 0.005,
+    "recall": 0.107
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1271,
+    "fn": 163,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1092,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "grade_picks": {
+  "iou0.5": {
+   "Car": {
+    "tp": 141,
+    "fp": 5259,
+    "fn": 186,
+    "ignored": 4,
+    "precision": 0.0261,
+    "recall": 0.4312
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1124,
+    "fn": 163,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 830,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 35,
+    "fp": 5368,
+    "fn": 292,
+    "ignored": 1,
+    "precision": 0.0065,
+    "recall": 0.107
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1124,
+    "fn": 163,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 830,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "per_date_ref_iou05": {
+  "2019_02_27": {
+   "Car": {
+    "tp": 141,
+    "fp": 6820,
+    "fn": 186,
+    "ignored": 5,
+    "precision": 0.0203,
+    "recall": 0.4312
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1271,
+    "fn": 163,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1091,
+    "fn": 0,
+    "ignored": 1,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "decoded": {
+  "floor_total": 19523,
+  "ref_total": 9329,
+  "picks_total": 7358,
+  "ref_by_class": {
+   "Car": 6966,
+   "Pedestrian": 1271,
+   "Cyclist": 1092
+  }
+ },
+ "animal_case_study_0079": {
+  "frames_total": 84,
+  "frames_graded": 19,
+  "hits_ref_2m": 6,
+  "hits_picks_2m": 6,
+  "per_frame": [
+   {
+    "frame": 0,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 1,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 2,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 3,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 4,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 5,
+    "points_count": 1,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 3.675,
+    "nearest_picks_m": 3.675
+   },
+   {
+    "frame": 6,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 7,
+    "points_count": 1,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": true,
+    "hit_picks_2m": true,
+    "nearest_ref_m": 1.277,
+    "nearest_picks_m": 1.277
+   },
+   {
+    "frame": 8,
+    "points_count": 2,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": true,
+    "hit_picks_2m": true,
+    "nearest_ref_m": 1.217,
+    "nearest_picks_m": 1.217
+   },
+   {
+    "frame": 9,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 10,
+    "points_count": 1,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": true,
+    "hit_picks_2m": true,
+    "nearest_ref_m": 0.804,
+    "nearest_picks_m": 0.922
+   },
+   {
+    "frame": 11,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 12,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 13,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 14,
+    "points_count": 1,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.158,
+    "nearest_picks_m": 2.158
+   },
+   {
+    "frame": 15,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 16,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 17,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 18,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 19,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 20,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 21,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 22,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 23,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 24,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 25,
+    "points_count": 0,
+    "in_range": true,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 26,
+    "points_count": 1,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": true,
+    "hit_picks_2m": true,
+    "nearest_ref_m": 1.843,
+    "nearest_picks_m": 1.843
+   },
+   {
+    "frame": 27,
+    "points_count": 6,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": true,
+    "hit_picks_2m": true,
+    "nearest_ref_m": 1.95,
+    "nearest_picks_m": 1.95
+   },
+   {
+    "frame": 28,
+    "points_count": 7,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.345,
+    "nearest_picks_m": 2.345
+   },
+   {
+    "frame": 29,
+    "points_count": 4,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.803,
+    "nearest_picks_m": 2.803
+   },
+   {
+    "frame": 30,
+    "points_count": 6,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 3.73,
+    "nearest_picks_m": 3.73
+   },
+   {
+    "frame": 31,
+    "points_count": 3,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.483,
+    "nearest_picks_m": 2.483
+   },
+   {
+    "frame": 32,
+    "points_count": 7,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.213,
+    "nearest_picks_m": 2.213
+   },
+   {
+    "frame": 33,
+    "points_count": 2,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": true,
+    "hit_picks_2m": true,
+    "nearest_ref_m": 1.975,
+    "nearest_picks_m": 1.975
+   },
+   {
+    "frame": 34,
+    "points_count": 8,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.912,
+    "nearest_picks_m": 2.912
+   },
+   {
+    "frame": 35,
+    "points_count": 10,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.727,
+    "nearest_picks_m": 2.727
+   },
+   {
+    "frame": 36,
+    "points_count": 8,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 2.582,
+    "nearest_picks_m": 2.582
+   },
+   {
+    "frame": 37,
+    "points_count": 7,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 3.047,
+    "nearest_picks_m": 3.047
+   },
+   {
+    "frame": 38,
+    "points_count": 6,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 5.831,
+    "nearest_picks_m": 5.831
+   },
+   {
+    "frame": 39,
+    "points_count": 12,
+    "in_range": true,
+    "graded": true,
+    "hit_ref_2m": false,
+    "hit_picks_2m": false,
+    "nearest_ref_m": 7.645,
+    "nearest_picks_m": 7.645
+   },
+   {
+    "frame": 40,
+    "points_count": 14,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 41,
+    "points_count": 12,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 42,
+    "points_count": 8,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 43,
+    "points_count": 10,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 44,
+    "points_count": 1,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 45,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 46,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 47,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 48,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 49,
+    "points_count": 1,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 50,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 51,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 52,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 53,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 54,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 55,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 56,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 57,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 58,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 59,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 60,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 61,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 62,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 63,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 64,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 65,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 66,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 67,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 68,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 69,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 70,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 71,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 72,
+    "points_count": 1,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 73,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 74,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 75,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 76,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 77,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 78,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 79,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 80,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 81,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 82,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   },
+   {
+    "frame": 83,
+    "points_count": 0,
+    "in_range": false,
+    "graded": false,
+    "hit_ref_2m": null,
+    "hit_picks_2m": null,
+    "nearest_ref_m": null,
+    "nearest_picks_m": null
+   }
+  ]
+ },
+ "predictions": {
+  "T1_car_recall_between": true,
+  "T2_ped_recall_le_0.15": true,
+  "T3_animal_picks_zero_ref_le_3": false
+ },
+ "prediction_values": {
+  "car_recall_ref_iou05": 0.4312,
+  "ped_recall_ref_iou05": 0.0,
+  "animal_graded_frames": 19,
+  "animal_hits_ref_2m": 6,
+  "animal_hits_picks_2m": 6
+ },
+ "claim_fence": "Frozen CADC test split only (the 14 drives of the Nov 27 freeze). This detector, this data, the Layer-3 ruler. No generalisation beyond those drives is claimed.",
+ "timing_s": {
+  "trip pass (inference + adapt)": 524.964,
+  "grading": 395.087
+ },
+ "total_wall_s": 933.9
+}

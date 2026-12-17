@@ -1,0 +1,215 @@
+{
+ "session": "LiDAR persistence filter - PointPillars detections reported only once their track has been seen K frames running; structural grade on odometry sequence 00 (no labels: no precision/recall computed or claimed)",
+ "detector": "PointPillars, OpenPCDet-trained KITTI checkpoint exported to ONNX by NVIDIA's CUDA-PointPillars project; repaired graph as in the sibling lidar builds; nothing trained in this notebook",
+ "model_sha256": "b48eada794191301b1255a327542b772152fd9a9364b2c7c184e11e58bcbf517",
+ "model_repair": {
+  "keepdims_fixed": 1,
+  "nodes_added": 21,
+  "initializers_checked": 60
+ },
+ "labelled_route_attempt": {
+  "dataset": "KITTI tracking training set (data_tracking_velodyne.zip, 36,829,852,418 bytes)",
+  "labels_zip_sha256": "6ad1fa0125e3cddcbe4d182e41cd12a854a11b0c733b26c706595f6db5c254e0",
+  "chosen_slice": "sequence 0015 frames 0..249 - the only sequence meeting the census criteria fixed in advance (>=250 frames; first 250 with >=300 Car, >=300 Pedestrian, >=100 Cyclist label instances: 597 / 752 / 411)",
+  "desk_full_run": {
+   "frames_attempted": 250,
+   "frames_admitted": 0,
+   "occupied_pillars_min": 11750,
+   "occupied_pillars_median": 13416,
+   "occupied_pillars_max": 16337,
+   "graph_limit": 10000
+  },
+  "stride5_scans": {
+   "seq_0002_frames_0_232": "0 of 47 admitted",
+   "seq_0015_frames_126_375": "0 of 50 admitted",
+   "seq_0016_frames_0_208": "0 of 42 admitted"
+  },
+  "conclusion": "the published graph admits essentially none of the labelled consecutive data; a labels-graded persistence test cannot be run on it. This build therefore grades the filter structurally, and the sample check in section 6's cell reproduces the dead end in-run."
+ },
+ "dataset": {
+  "archive": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_velodyne.zip",
+  "archive_total_bytes": 84786535790,
+  "sequence": "00",
+  "frame_range": [
+   0,
+   199
+  ],
+  "frames_run": 178,
+  "frames_skipped_pillar_cap": 22,
+  "detections_total": 1829,
+  "tracks_total": 320
+ },
+ "filter": {
+  "definition": "offline: a detection is reported at level K iff its track's final observed length is >= K; a causal deployment reports from the K-th sighting, (K-1) frames late - the delay table prices that reading",
+  "k_levels": [
+   1,
+   2,
+   3
+  ],
+  "persistent_core_min_length": 5,
+  "tracker": "the tracking build's: per-class greedy nearest-first association on BEV centre distance, gate 2.0 m, death after 3 consecutive misses, a pillar-cap skip closes all open tracks"
+ },
+ "cross_check": {
+  "points": 17238,
+  "voxels": 3947,
+  "inference_s": 3.515,
+  "candidates": 262,
+  "after_nms": 24,
+  "kept_total": 11,
+  "kept_car": 10,
+  "kept_pedestrian": 1,
+  "kept_cyclist": 0
+ },
+ "results": {
+  "Car/K1": {
+   "detections_total": 1625,
+   "reported": 1625,
+   "removed": 0,
+   "bite": 0.0,
+   "removed_by_track_length": {},
+   "reported_in_persistent_tracks": 1442,
+   "persistent_share_of_reported": 0.8874
+  },
+  "Car/K2": {
+   "detections_total": 1625,
+   "reported": 1542,
+   "removed": 83,
+   "bite": 0.0511,
+   "removed_by_track_length": {
+    "1": 83
+   },
+   "reported_in_persistent_tracks": 1442,
+   "persistent_share_of_reported": 0.9351
+  },
+  "Car/K3": {
+   "detections_total": 1625,
+   "reported": 1492,
+   "removed": 133,
+   "bite": 0.0818,
+   "removed_by_track_length": {
+    "1": 83,
+    "2": 50
+   },
+   "reported_in_persistent_tracks": 1442,
+   "persistent_share_of_reported": 0.9665
+  },
+  "Pedestrian/K1": {
+   "detections_total": 113,
+   "reported": 113,
+   "removed": 0,
+   "bite": 0.0,
+   "removed_by_track_length": {},
+   "reported_in_persistent_tracks": 18,
+   "persistent_share_of_reported": 0.1593
+  },
+  "Pedestrian/K2": {
+   "detections_total": 113,
+   "reported": 56,
+   "removed": 57,
+   "bite": 0.5044,
+   "removed_by_track_length": {
+    "1": 57
+   },
+   "reported_in_persistent_tracks": 18,
+   "persistent_share_of_reported": 0.3214
+  },
+  "Pedestrian/K3": {
+   "detections_total": 113,
+   "reported": 40,
+   "removed": 73,
+   "bite": 0.646,
+   "removed_by_track_length": {
+    "1": 57,
+    "2": 16
+   },
+   "reported_in_persistent_tracks": 18,
+   "persistent_share_of_reported": 0.45
+  },
+  "Cyclist/K1": {
+   "detections_total": 91,
+   "reported": 91,
+   "removed": 0,
+   "bite": 0.0,
+   "removed_by_track_length": {},
+   "reported_in_persistent_tracks": 9,
+   "persistent_share_of_reported": 0.0989
+  },
+  "Cyclist/K2": {
+   "detections_total": 91,
+   "reported": 41,
+   "removed": 50,
+   "bite": 0.5495,
+   "removed_by_track_length": {
+    "1": 50
+   },
+   "reported_in_persistent_tracks": 9,
+   "persistent_share_of_reported": 0.2195
+  },
+  "Cyclist/K3": {
+   "detections_total": 91,
+   "reported": 19,
+   "removed": 72,
+   "bite": 0.7912,
+   "removed_by_track_length": {
+    "1": 50,
+    "2": 22
+   },
+   "reported_in_persistent_tracks": 9,
+   "persistent_share_of_reported": 0.4737
+  }
+ },
+ "delay_table": [
+  {
+   "K": 1,
+   "delay_frames": 0,
+   "delay_s": 0.0,
+   "share_of_persistent_core_detections_late": {
+    "all": 0.0,
+    "Car": 0.0,
+    "Pedestrian": 0.0,
+    "Cyclist": 0.0
+   }
+  },
+  {
+   "K": 2,
+   "delay_frames": 1,
+   "delay_s": 0.1,
+   "share_of_persistent_core_detections_late": {
+    "all": 0.0415,
+    "Car": 0.0402,
+    "Pedestrian": 0.1111,
+    "Cyclist": 0.1111
+   }
+  },
+  {
+   "K": 3,
+   "delay_frames": 2,
+   "delay_s": 0.2,
+   "share_of_persistent_core_detections_late": {
+    "all": 0.083,
+    "Car": 0.0804,
+    "Pedestrian": 0.2222,
+    "Cyclist": 0.2222
+   }
+  }
+ ],
+ "prediction_grades": {
+  "S1 cross-check exact": true,
+  "S2 Pedestrian bite at K=3 >= 50%": true,
+  "S3 Car bite at K=3 <= 15%": true,
+  "S4 Cyclist bite at K=3 >= 50%": true,
+  "S5 Car persistent share of reported stream at K=3 >= 93%": true,
+  "S6 delay bill at K=3: <= 25% of persistent-core sightings delivered late": true
+ },
+ "run_wall_s": 345.6,
+ "provider": [
+  "CPUExecutionProvider"
+ ],
+ "versions": {
+  "python": "3.13.18",
+  "onnxruntime": "1.32.0",
+  "onnx": "1.23.2",
+  "numpy": "2.4.6"
+ },
+ "honest_scope": "Structural grade only: bite, removed-by-length, persistent share and delay over 200 frames of odometry sequence 00, computed on the detector's own unlabelled output. No precision, recall or accuracy is computed or claimed - the labelled route was attempted first and the published graph admits essentially none of that data (labelled_route_attempt). Whether the removed detections were mostly false alarms is unmeasured here; the ghost reading rests on the accuracy build's labelled rates and the tracking build's length distribution, cited as circumstantial evidence, not as a grade."
+}

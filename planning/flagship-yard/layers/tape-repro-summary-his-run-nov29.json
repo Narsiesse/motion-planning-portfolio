@@ -1,0 +1,90 @@
+{
+  "notebook": "tape-repro-run-nov28.ipynb",
+  "subject": "Nov 28 tape arc - his reproduction run",
+  "checks": [
+    {
+      "check": 1,
+      "name": "old map, original exit line",
+      "expected": {
+        "steps": 142,
+        "cost": 1520,
+        "checker": "PASS",
+        "trailer_grass": 0
+      },
+      "actual": {
+        "steps": 142,
+        "cost": 1520,
+        "checker": "PASS",
+        "trailer_grass": 0
+      },
+      "verdict": "PASS"
+    },
+    {
+      "check": 2,
+      "name": "tape-corrected map, original exit line",
+      "expected": {
+        "steps": 142,
+        "cost": 1520,
+        "checker": "PASS",
+        "trailer_grass": 6,
+        "trailer_curb": 1
+      },
+      "actual": {
+        "steps": 142,
+        "cost": 1520,
+        "checker": "PASS",
+        "trailer_grass": 6,
+        "trailer_curb": 1
+      },
+      "verdict": "PASS"
+    },
+    {
+      "check": 3,
+      "name": "tape-corrected map, re-anchored exit line",
+      "expected": {
+        "steps": 142,
+        "cost": 1504,
+        "checker": "PASS",
+        "trailer_grass": 0,
+        "trailer_curb": 0
+      },
+      "actual": {
+        "steps": 142,
+        "cost": 1504,
+        "checker": "PASS",
+        "trailer_grass": 0,
+        "trailer_curb": 0
+      },
+      "verdict": "PASS"
+    },
+    {
+      "check": 4,
+      "name": "taped geometry from raw tape inputs",
+      "expected": {
+        "chord_m": 9.4742,
+        "rise_m": 2.8829,
+        "R_m": 5.333,
+        "triangle_closes": true
+      },
+      "actual": {
+        "chord_m": 9.4742,
+        "rise_m": 2.8829,
+        "R_m": 5.333,
+        "triangle_closes": true
+      },
+      "verdict": "PASS"
+    },
+    {
+      "check": 5,
+      "name": "localization v8 stated geometry (gap point to taped curb)",
+      "expected": {
+        "gap_to_curb_m": 5.76
+      },
+      "actual": {
+        "gap_to_curb_m": 5.76
+      },
+      "verdict": "PASS"
+    }
+  ],
+  "all_pass": true
+}

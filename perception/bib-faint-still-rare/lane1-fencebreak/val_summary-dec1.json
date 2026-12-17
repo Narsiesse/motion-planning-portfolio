@@ -1,0 +1,259 @@
+{
+ "stage": "val",
+ "conf_threshold": 0.2,
+ "iou_rule": 0.3,
+ "pooled": {
+  "Truck": {
+   "found": 0,
+   "projected": 17883,
+   "recall": 0.0
+  },
+  "Car": {
+   "found": 7291,
+   "projected": 234162,
+   "recall": 0.0311
+  },
+  "Pedestrian": {
+   "found": 3646,
+   "projected": 25605,
+   "recall": 0.1424
+  }
+ },
+ "per_drive": {
+  "2018_03_06/0001": {
+   "Truck": {
+    "found": 0,
+    "projected": 3728,
+    "recall": 0.0
+   },
+   "Car": {
+    "found": 375,
+    "projected": 35048,
+    "recall": 0.0107
+   },
+   "Pedestrian": {
+    "found": 0,
+    "projected": 516,
+    "recall": 0.0
+   }
+  },
+  "2018_03_06/0005": {
+   "Car": {
+    "found": 309,
+    "projected": 5001,
+    "recall": 0.0618
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 533,
+    "recall": 0.0
+   },
+   "Pedestrian": {
+    "found": 0,
+    "projected": 1256,
+    "recall": 0.0
+   }
+  },
+  "2018_03_07/0006": {
+   "Car": {
+    "found": 443,
+    "projected": 51158,
+    "recall": 0.0087
+   },
+   "Pedestrian": {
+    "found": 644,
+    "projected": 4561,
+    "recall": 0.1412
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 624,
+    "recall": 0.0
+   }
+  },
+  "2019_02_27/0016": {
+   "Car": {
+    "found": 109,
+    "projected": 704,
+    "recall": 0.1548
+   },
+   "Pedestrian": {
+    "found": 1928,
+    "projected": 9738,
+    "recall": 0.198
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 601,
+    "recall": 0.0
+   }
+  },
+  "2019_02_27/0022": {
+   "Pedestrian": {
+    "found": 458,
+    "projected": 3206,
+    "recall": 0.1429
+   },
+   "Car": {
+    "found": 896,
+    "projected": 18623,
+    "recall": 0.0481
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 466,
+    "recall": 0.0
+   }
+  },
+  "2019_02_27/0025": {
+   "Car": {
+    "found": 1253,
+    "projected": 13075,
+    "recall": 0.0958
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 2536,
+    "recall": 0.0
+   },
+   "Pedestrian": {
+    "found": 162,
+    "projected": 1093,
+    "recall": 0.1482
+   }
+  },
+  "2019_02_27/0037": {
+   "Car": {
+    "found": 477,
+    "projected": 2329,
+    "recall": 0.2048
+   },
+   "Pedestrian": {
+    "found": 0,
+    "projected": 240,
+    "recall": 0.0
+   }
+  },
+  "2019_02_27/0040": {
+   "Car": {
+    "found": 975,
+    "projected": 64026,
+    "recall": 0.0152
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 1062,
+    "recall": 0.0
+   },
+   "Pedestrian": {
+    "found": 117,
+    "projected": 2050,
+    "recall": 0.0571
+   }
+  },
+  "2019_02_27/0043": {
+   "Car": {
+    "found": 539,
+    "projected": 8669,
+    "recall": 0.0622
+   },
+   "Pedestrian": {
+    "found": 86,
+    "projected": 343,
+    "recall": 0.2507
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 4559,
+    "recall": 0.0
+   }
+  },
+  "2019_02_27/0044": {
+   "Car": {
+    "found": 197,
+    "projected": 4167,
+    "recall": 0.0473
+   },
+   "Pedestrian": {
+    "found": 149,
+    "projected": 1402,
+    "recall": 0.1063
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 197,
+    "recall": 0.0
+   }
+  },
+  "2019_02_27/0049": {
+   "Truck": {
+    "found": 0,
+    "projected": 57,
+    "recall": 0.0
+   },
+   "Car": {
+    "found": 304,
+    "projected": 2884,
+    "recall": 0.1054
+   }
+  },
+  "2019_02_27/0050": {
+   "Car": {
+    "found": 594,
+    "projected": 11140,
+    "recall": 0.0533
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 773,
+    "recall": 0.0
+   },
+   "Pedestrian": {
+    "found": 19,
+    "projected": 461,
+    "recall": 0.0412
+   }
+  },
+  "2019_02_27/0072": {
+   "Car": {
+    "found": 315,
+    "projected": 11620,
+    "recall": 0.0271
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 2458,
+    "recall": 0.0
+   },
+   "Pedestrian": {
+    "found": 83,
+    "projected": 693,
+    "recall": 0.1198
+   }
+  },
+  "2019_02_27/0080": {
+   "Car": {
+    "found": 505,
+    "projected": 5718,
+    "recall": 0.0883
+   },
+   "Truck": {
+    "found": 0,
+    "projected": 289,
+    "recall": 0.0
+   },
+   "Pedestrian": {
+    "found": 0,
+    "projected": 46,
+    "recall": 0.0
+   }
+  }
+ },
+ "mechanics_verdict": "FAIL",
+ "mechanics_bars": {
+  "Car>=": 0.3,
+  "Pedestrian>=": 0.1
+ },
+ "teacher": "MegaDetectorV6",
+ "weights_sha256": "daa6cd5d2e3fd52754889cd9c702f73c0349a8388318952e6eaf83e0667543e4"
+}

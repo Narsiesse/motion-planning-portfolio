@@ -1,0 +1,7 @@
+{
+ "package": "wiser-footprint",
+ "stages": {
+  "wiser-footprint": "skipped (already done)"
+ },
+ "end_state": "all stages done or gate-stopped"
+}

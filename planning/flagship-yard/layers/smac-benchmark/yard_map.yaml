@@ -1,0 +1,19 @@
+# Nav2 occupancy grid for the Run 2 yard (Yard A, a known site).
+# Exported from frobi-map-run2.py - the same raster the Python
+# builds plan and judge on.
+#
+# Frame alignment: the model frame has x east, y north, and cell
+# (gx, gy) covering [gx, gx+1) x [gy, gy+1) metres. This image is
+# written with its top row at the model's highest y, and the
+# origin below is the model frame's (0, 0), so a ROS map cell
+# (x, y) is the model cell (x, y) - no offset, no rotation.
+# Resolution 1.0 m: chosen to match the model exactly, so the
+# benchmark grades Smac on the identical raster his planners
+# use. (Production Nav2 usually runs finer; stated, not hidden.)
+image: yard_map.pgm
+mode: trinary
+resolution: 1.0
+origin: [0.0, 0.0, 0.0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25

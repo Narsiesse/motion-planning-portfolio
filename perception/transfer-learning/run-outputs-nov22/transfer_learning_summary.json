@@ -1,0 +1,33 @@
+{
+  "session": "Transfer learning + LSTM - the third-place recipe at small scale (learning rep)",
+  "recipe_source": "MIT 6.S094 Lecture 4 (Fridman): the Udacity steering competition's third-place finisher - ImageNet CNN, head chopped, features into an LSTM",
+  "backbone": "ResNet50, IMAGENET1K_V2 weights, fc replaced with Identity, all weights frozen",
+  "feature_dim": 2048,
+  "sequence_length": 10,
+  "dataset": {
+    "name": "Udacity recorded driving dataset (behavioral-cloning project data)",
+    "url": "https://d17h27t6h515a5.cloudfront.net/topher/2016/December/584f6edd_data/data.zip",
+    "zip_bytes": 333137665,
+    "zip_sha256": "7ca6aba7f72df475de32959b3b7a5a825b345c94307e715639dc2a13eb61dd0c",
+    "frames_in_log": 8036,
+    "frames_used": 4000,
+    "camera": "center only"
+  },
+  "split": "one cut in time at ~80% of frames used; windows built per side inside recording segments only; SEQ_LEN-1 guard frames dropped after the cut; no shuffled frames",
+  "train_windows": 3177,
+  "val_windows": 782,
+  "training": {
+    "epochs": 15,
+    "batch": 128,
+    "lr": 0.001,
+    "loss": "MSE"
+  },
+  "metrics": {
+    "val_windows": 782,
+    "train_mean_steering": 0.035955190658569336,
+    "rmse_predict_the_mean": 0.15859681732578376,
+    "rmse_single_frame_head": 0.14153924895112122,
+    "rmse_lstm_sequence": 0.13681238920108757
+  },
+  "labels": "Small-subset learning-rep numbers. NOT comparable to the competition results or to full-dataset results."
+}

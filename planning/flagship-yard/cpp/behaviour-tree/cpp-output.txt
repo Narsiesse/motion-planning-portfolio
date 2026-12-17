@@ -1,0 +1,155 @@
+Loaded the cooperative build's lines and judges.
+  entry: 92 poses, gate to STOP; exit (wide): 174 poses, bay to the target
+  the ladder's constants: CITY HORN at entering step 1, HIGHWAY HORN 2 steps later, braking 3 steps, the walk-over talk 30 time units
+THE RELEASE - his words vs the cooperative build's:
+  gate foot along: 72.66 m in the fence frame
+  our combo's centres are west of it from step 152; the whole combo - every corner - is past from step 161. THIS build releases the entering rig at step 161: the vehicle has passed the gate when all of it has.
+  the cooperative build released at target-reach (step 173). His release is 12 steps earlier; the pass is re-measured below, at every timing.
+  static margins vs the entering rig's full run: poses 132-167 of the wide line would touch SOME entering pose if both rigs simply drove on; poses outside that window are clear of the whole run (worst inside the clear set: 0.07 m).
+Joint checker ready. The sweep: 25 timings x 3 behaviours.
+THE POST, boundary-true (disc-cleared) - a finding:
+  entering rig: tractor +1.05 m (step 2), trailer -0.94 m (step 20) - the trailer covers the post point on the turn-in, steps 19-21.
+  our exit, wide line: tractor -0.02 m (step 143), trailer -0.10 m (step 145) - the point 0.20 m clear of the trailer's side, the disc overlapping by 0.10.
+  the gate hold itself: tractor +2.10 m, trailer +6.35 m - clear.
+VARIANT A - COURTEOUS: entry waits at the gate; release = our rig PASSED THE GATE
+  off  verdict  closest (m) @t   their waits (coop)  total
+   -90  PASS    1.21 @43   0 (0)   173   already inside, at STOP
+     0  PASS    0.67 @163   161 (173)   252   released t=161
+    41  PASS    0.67 @163   120 (132)   252   released t=161
+    51  PASS    0.67 @163   110 (122)   252   released t=161
+    61  PASS    0.67 @163   100 (112)   252   released t=161
+    71  PASS    0.67 @163   90 (102)   252   released t=161
+    81  PASS    0.67 @163   80 (92)   252   released t=161
+    91  PASS    0.67 @163   70 (82)   252   released t=161
+   101  PASS    0.67 @163   60 (72)   252   released t=161
+   111  PASS    0.67 @163   50 (62)   252   released t=161
+   121  PASS    0.67 @163   40 (52)   252   released t=161
+   131  PASS    0.67 @163   30 (42)   252   released t=161
+   141  PASS    0.67 @163   20 (32)   252   released t=161
+   151  PASS    0.67 @163   10 (22)   252   released t=161
+   161  PASS    0.67 @163   0 (12)   252   arrives after the gate pass - no wait
+   171  PASS    0.67 @173   0 (2)   262   arrives after the gate pass - no wait
+   181  PASS    0.67 @183   0 (0)   272   arrives after the gate pass - no wait
+   191  PASS    0.67 @193   0 (0)   282   arrives after the gate pass - no wait
+   201  PASS    0.67 @203   0 (0)   292   arrives after the gate pass - no wait
+   211  PASS    0.67 @213   0 (0)   302   arrives after the gate pass - no wait
+   221  PASS    0.67 @223   0 (0)   312   arrives after the gate pass - no wait
+   231  PASS    0.67 @233   0 (0)   322   arrives after the gate pass - no wait
+   241  PASS    0.67 @243   0 (0)   332   arrives after the gate pass - no wait
+   251  PASS    0.67 @253   0 (0)   342   arrives after the gate pass - no wait
+   261  PASS    0.67 @263   0 (0)   352   arrives after the gate pass - no wait
+  A: 25 of 25 PASS. Worst separation 0.67 m (offset [0, 41, 51, 61, 71, 81, 91, 101, 111, 121, 131, 141, 151, 161, 171, 181, 191, 201, 211, 221, 231, 241, 251, 261]).
+  Against the cooperative build's target-release: the gate-pass release starts their entry 12 steps sooner and their waits fall by the same (offset 151: 22 -> 10); the price is the overlap window while we finish the endgame - the worst separation moves 0.78 -> 0.67 m (at offset 151: 0.67 m at t=163, our step 163 against their step 2 - we are westbound past the gate, they are turning in; the rigs diverge from there).
+  Their entry at offset 151, port-checked on its own line: PASS - OK - 91 drive steps, 10 waits, total 897; closest to the post -0.94 m - negative: its trailer's turn-in sweep covers the post (the finding above), on its own line, tree or no tree.
+VARIANT B - CITY HORN: entry comes in, stops at the horn, we pass
+  off  verdict  closest (m) @t   their waits  total  branch
+   -90  PASS    1.21 @43   -   173   already inside, at STOP - no horn
+     0  PASS    0.61 @156   160   251   horn t=1, stopped at step 1, we pass, it resumes t=161
+    41  PASS    0.61 @156   119   251   horn t=42, stopped at step 1, we pass, it resumes t=161
+    51  PASS    0.61 @156   109   251   horn t=52, stopped at step 1, we pass, it resumes t=161
+    61  PASS    0.61 @156   99   251   horn t=62, stopped at step 1, we pass, it resumes t=161
+    71  PASS    0.61 @156   89   251   horn t=72, stopped at step 1, we pass, it resumes t=161
+    81  PASS    0.61 @156   79   251   horn t=82, stopped at step 1, we pass, it resumes t=161
+    91  PASS    0.61 @156   69   251   horn t=92, stopped at step 1, we pass, it resumes t=161
+   101  PASS    0.61 @156   59   251   horn t=102, stopped at step 1, we pass, it resumes t=161
+   111  PASS    0.61 @156   49   251   horn t=112, stopped at step 1, we pass, it resumes t=161
+   121  PASS    0.61 @156   39   251   horn t=122, stopped at step 1, we pass, it resumes t=161
+   131  PASS    0.61 @156   29   251   horn t=132, stopped at step 1, we pass, it resumes t=161
+   141  PASS    0.61 @156   19   251   horn t=142, stopped at step 1, we pass, it resumes t=161
+   151  PASS    0.61 @156   9   251   horn t=152, stopped at step 1, we pass, it resumes t=161
+   161  PASS    0.67 @163   0   252   horn t=162, stopped at step 1, we pass, it resumes t=162
+   171  PASS    0.67 @173   0   262   horn t=172, stopped at step 1, we pass, it resumes t=172
+   181  PASS    0.67 @183   0   272   no encounter - we are out
+   191  PASS    0.67 @193   0   282   no encounter - we are out
+   201  PASS    0.67 @203   0   292   no encounter - we are out
+   211  PASS    0.67 @213   0   302   no encounter - we are out
+   221  PASS    0.67 @223   0   312   no encounter - we are out
+   231  PASS    0.67 @233   0   322   no encounter - we are out
+   241  PASS    0.67 @243   0   332   no encounter - we are out
+   251  PASS    0.67 @253   0   342   no encounter - we are out
+   261  PASS    0.67 @263   0   352   no encounter - we are out
+  B: 25 of 25 PASS. Worst separation 0.61 m.
+  At offset 151: the horn fires at t=152 with the entering rig at step 1 (93.6, 65.6), trailer on the driveway at (84.2, 67.6). It holds there while we pass - the pass itself measures 0.61 m (against step 156 of our line) - then resumes at the gate-pass release. Branch ends: a measured pass.
+  Their run at offset 151, port-checked on its own line: PASS - OK - 91 drive steps, 9 waits, total 897; closest to the post -0.94 m (the turn-in sweep, as in A). Its stopped pose at the horn, though, clears the post: tractor +1.19 m, trailer +5.31 m.
+VARIANT C - HIGHWAY HORN + STOP + WALK-OVER: the full ladder
+  off  verdict  our stop  their stop  closest (m) @t  total
+   -90  PASS    -        -      1.21 @43  173   already inside - no ladder
+     0  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+    41  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+    51  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+    61  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+    71  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+    81  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+    91  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   101  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   111  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   121  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   131  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   141  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   151  PASS    173       6      0.61 @156  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   161  PASS    173       6      0.67 @207  300   stop: the target - the exit completes; static vs their full path 0.67 m
+   171  PASS    -        -      0.67 @173  262   city horn t=172; we clear out before the highway horn
+   181  PASS    -        -      0.67 @183  272   no encounter - we are out
+   191  PASS    -        -      0.67 @193  282   no encounter - we are out
+   201  PASS    -        -      0.67 @203  292   no encounter - we are out
+   211  PASS    -        -      0.67 @213  302   no encounter - we are out
+   221  PASS    -        -      0.67 @223  312   no encounter - we are out
+   231  PASS    -        -      0.67 @233  322   no encounter - we are out
+   241  PASS    -        -      0.67 @243  332   no encounter - we are out
+   251  PASS    -        -      0.67 @253  342   no encounter - we are out
+   261  PASS    -        -      0.67 @263  352   no encounter - we are out
+  C: 25 of 25 PASS. Worst separation 0.61 m (offset [151]).
+  Offset 151, the ladder in full: city horn t=152 (they roll on); highway horn t=154 - we drive to our last safe point, step 173, and stop (static margin vs their full path 0.67 m); they brake to a stop at their step 6 (98.2, 64.7) at t=157; both stopped from t=173; the walk-over talk runs 30; they back out 6 steps along their own line to the gate hold (done t=209); we complete the exit; they proceed in, home at t=300. Their stopped steps: 46; ours before home: 0. Their back-out: every step one line step back, poses replayed from their own driven run, checked against our stopped rig at every time - closest in the whole encounter 0.61 m.
+  Their closest to the post across the ladder at 151: -0.94 m - again the turn-in sweep on their final entry, not the ladder: the pose they STOP in (step 6) clears the post, tractor +1.19 m, trailer +1.36 m, and so does every pose of the back-out (steps 6 down to the hold).
+ROBUSTNESS - if the entering rig stopped for NEITHER horn:
+  both rigs drive on regardless: contact at offsets [111, 121, 131, 141, 151] - the meeting the horns exist to prevent. At the other encounter timings ([0, 41, 51, 61, 71, 81, 91, 101, 161, 171]) even driving on never meets: the rigs are never in the shared ground together.
+  offset 111: a stop exists even then - step 131, static margin 0.29 m (the top leg, before the descent into the shared ground).
+  offset 121: a stop exists even then - step 131, static margin 0.29 m (the top leg, before the descent into the shared ground).
+  offsets [131, 141, 151]: by the time the highway horn sounds we are already in the shared ground - no stopped pose ahead of us is clear of a full, unstopped entry, and the beside-PC stop is behind us. What the ladder relies on there is rung 3's own model: the entering rig DOES stop for the highway horn (step 6), and against that rig the search above finds the target a safe stop at every one of those timings, its stopped pose also clear of the full path (static 0.67 m).
+  The meeting, measured (offset 151, both driving on):
+    t=161: ours step 161, theirs 10, separation 1.07 m
+    t=162: ours step 162, theirs 11, separation 0.62 m
+    t=163: ours step 163, theirs 12, separation 0.29 m
+    t=164: ours step 164, theirs 13, separation 0.00 m
+    t=165: ours step 165, theirs 14, separation 0.00 m
+    t=166: ours step 166, theirs 15, separation 0.69 m
+  Reading it: the two trailers swing into the gate ground in the same few steps - a closing window, not a wall. The port's recorded fail is this meeting with our rig STOPPED inside it. The tree's rungs exist so that neither rig is moving into it unannounced - and its terminal state, both stopped, cannot collide at all.
+  that final entry, port-checked against our rig parked at the target: PASS - OK - 91 drive steps, 0 waits, total 897
+Scenario A - all clear (entry) [regression]:
+  Behaviour log:
+  t=0-90: GO (92.5, 65.7) to (67.0, 45.0)
+  Drive steps: 91, wait steps: 0, total time: 91, driven cost: 897
+  Behaviour check PASS - OK - 91 drive steps, 0 waits, total 897
+Scenario B - PC on the road, then parks (entry) [regression]:
+  Behaviour log:
+  t=0-4: WAIT at (92.5, 65.7)
+  t=5-95: GO (92.5, 65.7) to (67.0, 45.0)
+  Drive steps: 91, wait steps: 5, total time: 96, driven cost: 897
+  Behaviour check PASS - OK - 91 drive steps, 5 waits, total 897
+Scenario C - a person crosses at the apron (entry) [regression]:
+  Behaviour log:
+  t=0-63: GO (92.5, 65.7) to (88.0, 35.0)
+  t=64-68: WAIT at (88.0, 35.0)
+  t=69-95: GO (88.0, 35.0) to (67.0, 45.0)
+  Drive steps: 91, wait steps: 5, total time: 96, driven cost: 897
+  Behaviour check PASS - OK - 91 drive steps, 5 waits, total 897
+  Closest to the person: 0.58 m
+Regression against the port's record:
+  A: PASS, 0 waits (port: PASS, 0 waits)
+  B: PASS, 5 waits (port: PASS, 5 waits)
+  C: PASS, 5 waits, person closest 0.58 m (port: PASS, 5 waits, 0.58 m)
+Doctored total: behaviour check FAIL - reported total 1717, measured total 1707
+  (expect FAIL.)
+The recorded D failure, replayed: behaviour check FAIL - time 165: the rig touches the oncoming rig
+  (expect FAIL at t=165 - kept data, still caught.)
+No tree at all, fresh run: behaviour check FAIL - time 165: the rig touches the oncoming rig
+  (expect FAIL - without the tree the meeting still happens; the tree is what prevents it.)
+============================================================
+SUMMARY - Scenario D as a decision tree
+  Foundation (his): it is in both drivers' best interest to avoid a collision. Every branch below was run at 25 timings and terminates with no contact - a measured pass, or both rigs stopped.
+  A COURTEOUS (entry waits at the gate, released at our gate pass, step 161): 25 of 25 PASS, worst 0.67 m. His release, not the coop build's target-reach:
+  B CITY HORN (entry stops where the horn catches it, step 1; we pass): 25 of 25 PASS, worst 0.61 m - the pass of its stopped pose.
+  C HIGHWAY HORN + STOP + WALK-OVER (entry stops at step 6; we stop at our last safe point; the talk; it backs out; we finish; it enters): 25 of 25 PASS, worst 0.61 m (offset [151]). Our last safe point was the target itself at every encounter timing - the search from the top found it contact- free through the whole ladder, and its stopped pose clears the entering rig's full path by 0.67 m.
+  Robustness, stated plainly: an entering rig that stops for NEITHER horn is outside the tree - and if both rigs simply drove on, they would meet at offsets [111, 121, 131, 141, 151]. That meeting is what the horns are for; the ladder's terminal state - both stopped - cannot collide.
+  Regression: A PASS 0 waits, B PASS 5 waits, C PASS 5 waits - unchanged from the port.
+  Fakes: doctored total, the recorded D timeline, and a fresh no-tree D - all FAIL, as designed.

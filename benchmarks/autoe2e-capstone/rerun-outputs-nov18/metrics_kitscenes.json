@@ -1,0 +1,219 @@
+{
+  "schema_version": "reactive_multitask_evaluation_v1",
+  "sample_count": 110,
+  "sample_uid_sha256": "9029620bd62b0cb6656adc718ccb621d41308fed37d12fa043c13616b6bbdbbb",
+  "inference_precision": {
+    "autocast_enabled": false,
+    "device_type": "cuda",
+    "dtype": "float32"
+  },
+  "trajectory": {
+    "valid_timestep_count": 5500,
+    "total_timestep_count": 7040,
+    "valid_horizon_coverage": 0.78125,
+    "mean_abs_longitudinal_error_m": 0.7837053409923207,
+    "mean_abs_lateral_error_m": 0.34162915247136894,
+    "nonfinite_prediction_count": 0,
+    "nonfinite_prediction_rate": 0.0,
+    "ade_1s_m": 0.12916692088950765,
+    "fde_1s_m": 0.20076050731268796,
+    "ade_1s_sample_count": 110,
+    "fde_1s_sample_count": 110,
+    "ade_2s_m": 0.23302121406251733,
+    "fde_2s_m": 0.492032236402685,
+    "ade_2s_sample_count": 110,
+    "fde_2s_sample_count": 110,
+    "ade_3s_m": 0.4135657543485815,
+    "fde_3s_m": 1.0303516669706865,
+    "ade_3s_sample_count": 110,
+    "fde_3s_sample_count": 110,
+    "ade_5s_m": 0.9384073073213751,
+    "fde_5s_m": 2.406776850873774,
+    "ade_5s_sample_count": 110,
+    "fde_5s_sample_count": 110,
+    "ade_6p4s_m": 0.9384073073213751,
+    "fde_6p4s_m": null,
+    "ade_6p4s_sample_count": 110,
+    "fde_6p4s_sample_count": 0
+  },
+  "bev_segmentation": {
+    "available": false,
+    "probability_bins": 100,
+    "per_class": {
+      "drivable_area": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "lane_boundary": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "intersection": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "crosswalk": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "stop_line": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "vehicle": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "vulnerable_road_user": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "other_obstacle": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      }
+    },
+    "macro": {
+      "iou": null,
+      "dice": null,
+      "precision": null,
+      "recall": null,
+      "average_precision_histogram": null,
+      "brier_score": null,
+      "expected_calibration_error": null,
+      "positive_prevalence": null,
+      "valid_cell_coverage": null
+    },
+    "class_groups": {
+      "static": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "dynamic": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "average_precision_histogram": null,
+        "brier_score": null,
+        "expected_calibration_error": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      }
+    },
+    "distance_bands": {
+      "0_to_30m": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "30_to_60m": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      },
+      "60m_plus": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "positive_prevalence": null,
+        "valid_cell_coverage": null
+      }
+    },
+    "unavailable_stratifications": [
+      "city",
+      "day_night"
+    ]
+  },
+  "route": {
+    "iou": 0.9998225886845373,
+    "dice": 0.9999112864728769,
+    "precision": 0.9998943904427575,
+    "recall": 0.9999281830740179,
+    "corridor_valid_sample_count": 110,
+    "destination_valid_sample_count": 110,
+    "destination_localization_error_m": 1.69701284495267,
+    "channel_valid_sample_count": [
+      110,
+      110
+    ],
+    "fusion_gate_mean_abs": null,
+    "route_input_gradient_mean_abs": null,
+    "route_zero_trajectory_delta_m": null,
+    "route_zero_sample_count": 0,
+    "route_swap_trajectory_delta_m": null,
+    "route_swap_sample_count": 0,
+    "route_swap_directional_correctness": null,
+    "route_swap_directional_sample_count": 0
+  }
+}

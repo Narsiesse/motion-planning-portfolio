@@ -1,0 +1,43 @@
+============================================================
+RUN 2 - 2a. THE PRESET (his manoeuvre)
+  checker: PASS - OK
+  tractor footprint: FAIL - grass corners 0, curb contacts 0, first fail (1, (90.57226662262056, 64.4325), (90, 64))
+  turn check: PASS
+  fold check: PASS
+  combo: FAIL - peak articulation 34.9 deg at step 18; trailer grass corners 4, curb contacts 0; first fail ('trailer hard contact', (10, (85.02454122620559, 66.9675), (85, 66)))
+  PRESET: 99 steps, 97.95 m, cost 979, peak 34.9 deg, grass 4, curb 0
+  peak at the road: 0.0 deg (step 13)
+  peak at the bend square: 34.9 deg (step 18)
+  peak at the bottom arc: 34.7 deg (step 29)
+  peak at the north turn: 29.2 deg (step 96)
+============================================================
+RUN 2 - 2a. THE BACK-UP, STOP -> B7
+  continuous: 44 steps, 44.18 m, cost 442
+  line-up portion (first 28.1 m of the reverse): footprint PASS (grass 0, curb 0); combo PASS - peak 0.0 deg, trailer grass 0, curb 0
+  grid: 44 steps, cost 456; checker: PASS - OK
+============================================================
+RUN 2 - 2b. A* START -> STOP
+  A* found 27 steps, cost 342
+  checker: PASS - OK
+  tractor footprint: FAIL - grass corners 18, curb contacts 0, first fail (0, (91.32797051018329, 62.5354548198754), 'grass')
+  combo: FAIL - peak articulation 71.2 deg at step 13; trailer grass corners 9, curb contacts 3; over 45 first at step 13 (71.2); over 50 first at step 13 (71.2); first fail ('trailer grass', (9, (84.54688272102736, 62.266216480935746), (84, 62)))
+============================================================
+RUN 2 - 2c. THE EXIT LOOP
+LOOP (his exit): 142 steps, cost 1520
+  pull out of the bay: steps 0-11
+  pull out of the bay: steps 11-22
+  north-east up the apron: steps 22-84
+  up the east side: steps 84-103
+  turn onto the gate road: steps 103-117
+  west along the gate road: steps 117-142
+  checker: PASS - OK
+  tractor footprint: FAIL - grass corners 2, curb contacts 0, first fail (0, (62.2325, -1.4249999999999998), 'outside the yard')
+  combo: FAIL - peak articulation 79.0 deg at step 25; trailer grass corners 0, curb contacts 0; over 45 first at step 12 (45.4); over 50 first at step 25 (79.0); first fail ('trailer outside yard', (10, (62.2325, -5.948124999999998)))
+  A* B7 -> gate: 74 steps, cost 832
+  A* exit checker: PASS - OK
+  the loop takes 68 more steps and 688 more cost than A*
+FOLLOWER on the exit loop, look-ahead 2: took 150 steps
+  biggest error 3.77 m at step 26, on the north-east up the apron
+  reached the gate: YES; final error 0.21 m
+  tracking checker: PASS - worst error 3.77 m and average 2.24 m re-measure the same
+  pavement checker: PASS - closest approach to the grass: 0.99 m (step 92)

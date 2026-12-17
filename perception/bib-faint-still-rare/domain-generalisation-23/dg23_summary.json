@@ -1,0 +1,134 @@
+{
+ "build": "bib-dg-reslice (#23)",
+ "source_files": [
+  "/home/hatch/workspace/goals/motion-planning-learning-portfolio/files/edge-case-gap/desk-run-b/edge-case-gap-summary.json",
+  "/home/hatch/workspace/goals/motion-planning-learning-portfolio/hidden_files/edge-case-transfer-scratch/runs/run0/transfer-run0-test-summary.json"
+ ],
+ "results": {
+  "arm1:Car": {
+   "pooled_n": 10950,
+   "pooled_recall": 0.4679,
+   "per_date": {
+    "2018_03_06": {
+     "n": 1003,
+     "recall": 0.5025,
+     "lodo_recall": 0.4645,
+     "lodo_delta": -0.0035,
+     "fn_share": 0.0856
+    },
+    "2018_03_07": {
+     "n": 2139,
+     "recall": 0.1515,
+     "lodo_recall": 0.5448,
+     "lodo_delta": 0.0768,
+     "fn_share": 0.3115
+    },
+    "2019_02_27": {
+     "n": 7808,
+     "recall": 0.5502,
+     "lodo_recall": 0.2635,
+     "lodo_delta": -0.2044,
+     "fn_share": 0.6028
+    }
+   },
+   "spread": 0.3987,
+   "worst_date": "2018_03_07"
+  },
+  "arm1:Pedestrian": {
+   "pooled_n": 3458,
+   "pooled_recall": 0.0813,
+   "per_date": {
+    "2018_03_06": {
+     "n": 80,
+     "recall": 0.2375,
+     "lodo_recall": 0.0776,
+     "lodo_delta": -0.0037,
+     "fn_share": 0.0192
+    },
+    "2018_03_07": {
+     "n": 472,
+     "recall": 0.0742,
+     "lodo_recall": 0.0824,
+     "lodo_delta": 0.0011,
+     "fn_share": 0.1375
+    },
+    "2019_02_27": {
+     "n": 2906,
+     "recall": 0.0781,
+     "lodo_recall": 0.0979,
+     "lodo_delta": 0.0166,
+     "fn_share": 0.8433
+    }
+   },
+   "spread": 0.1633,
+   "worst_date": "2018_03_07"
+  },
+  "run0:Car": {
+   "pooled_n": 10950,
+   "pooled_recall": 0.4545,
+   "per_date": {
+    "2018_03_06": {
+     "n": 1003,
+     "recall": 0.3779,
+     "lodo_recall": 0.4622,
+     "lodo_delta": 0.0077,
+     "fn_share": 0.1045
+    },
+    "2018_03_07": {
+     "n": 2139,
+     "recall": 0.3058,
+     "lodo_recall": 0.4906,
+     "lodo_delta": 0.0361,
+     "fn_share": 0.2486
+    },
+    "2019_02_27": {
+     "n": 7808,
+     "recall": 0.5051,
+     "lodo_recall": 0.3288,
+     "lodo_delta": -0.1257,
+     "fn_share": 0.6469
+    }
+   },
+   "spread": 0.1993,
+   "worst_date": "2018_03_07"
+  },
+  "run0:Pedestrian": {
+   "pooled_n": 3458,
+   "pooled_recall": 0.1753,
+   "per_date": {
+    "2018_03_06": {
+     "n": 80,
+     "recall": 0.15,
+     "lodo_recall": 0.1759,
+     "lodo_delta": 0.0006,
+     "fn_share": 0.0238
+    },
+    "2018_03_07": {
+     "n": 472,
+     "recall": 0.3623,
+     "lodo_recall": 0.1457,
+     "lodo_delta": -0.0296,
+     "fn_share": 0.1055
+    },
+    "2019_02_27": {
+     "n": 2906,
+     "recall": 0.1456,
+     "lodo_recall": 0.3315,
+     "lodo_delta": 0.1563,
+     "fn_share": 0.8706
+    }
+   },
+   "spread": 0.2167,
+   "worst_date": "2019_02_27"
+  }
+ },
+ "verdicts": {
+  "DG23-P1": true,
+  "DG23-P2": true,
+  "DG23-P3": true,
+  "DG23-P4": true,
+  "DG23-P5": true,
+  "DG23-K1_fired": false,
+  "DG23-K2_fired": false
+ }
+}

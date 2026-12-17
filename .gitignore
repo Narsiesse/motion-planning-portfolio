@@ -1,0 +1,22 @@
+# Generated data artifacts and transport packaging (regenerable from the notebooks)
+*.npz
+*.tar
+*.zip
+
+# Model weights — pins and SHA-256 hashes are recorded in the build notes; binaries are not shipped
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Build and run machinery
+__pycache__/
+build/
+log/
+*.pyc
+
+# Raw dataset directories — third-party data is never redistributed
+data/
+downloads/
+
+yard_sites_private.json

@@ -1,0 +1,15 @@
+GetDistance check (FROBI house numbers): 34 28 (expect 34 28)
+ENTRY preset (his line): 137 steps, cost 1458
+ENTRY A* cheapest: 92 steps, cost 1188
+ENTRY A* corners: [(75, 150), (109, 116), (116, 116), (116, 99), (117, 99), (150, 66)]
+COMBO SWEEP (entry A*): peak articulation 51.7 deg, min trailer-corner clearance 0.11 m
+A* cells inside the trailer-row band: 16
+BACK-IN preset (reverse, from past the bay): 103 steps, cost 1150 - docked at Bay (empty slot)
+PULL-OUT preset: 127 steps, cost 1334
+EXIT preset: 104 steps, cost 1363 (incl. grade steps at +5)
+CHECKER: exit total with grade omitted = 1128 -> FAIL as designed
+EXIT Scenario B (pad gate shut): no path - correct
+COMBO SWEEP (entry): peak articulation 31.1 deg (his line: 50), min trailer-corner clearance 4.78 m
+COMBO SWEEP (pull-out + exit): peak articulation 35.7 deg, min trailer-corner clearance 0.18 m
+COMBO SWEEP (back-in, run in travel order): peak articulation 14.0 deg, min clearance 0.48 m
+map saved: wiser-run4.png

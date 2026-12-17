@@ -1,0 +1,760 @@
+{
+ "notebook": "lidar-system-run (rungs 6+7 merged: the system run + the regression harness)",
+ "machine": "Windows-11-10.0.22631-SP0 | 12 CPUs | python 3.12.10",
+ "python": "3.12.10",
+ "torch_version": "2.7.1+cu126",
+ "device": "cuda",
+ "smoke_mode": false,
+ "detector_of_record": {
+  "fs_root": "C:\\content\\lidar_detector_fullscale",
+  "checkpoint_file": "lidar_detector_fullscale_checkpoint.pt",
+  "checkpoint_sha256": "c37fa8eb54f2b3ada49d3e1880ffad39c0e36906d195a3b363a5c6f4ea8e32f9",
+  "fs_summary_present": true,
+  "fs_full_run": true,
+  "fs_epochs_trained": 40,
+  "mode": "rung4_full",
+  "preflight_missing": []
+ },
+ "system_run": {
+  "sequence": "00",
+  "frames": 200,
+  "record_totals_at_0.30": {
+   "car": 9711,
+   "pedestrian": 3562,
+   "cyclist": 2500
+  },
+  "record_total": 15773,
+  "stream_totals_at_picks": {
+   "car": 7912,
+   "pedestrian": 3180,
+   "cyclist": 1796
+  },
+  "arm_a_thresholds_plain_matcher": {
+   "car": {
+    "detections": 7912,
+    "unique_tracks": 1998,
+    "length_median": 2.0,
+    "length_p90": 9,
+    "length_max": 59,
+    "share_detections_in_tracks_ge5": 0.64,
+    "deaths": {
+     "lost": 1920,
+     "gap": 0,
+     "end_of_run": 78
+    }
+   },
+   "pedestrian": {
+    "detections": 3180,
+    "unique_tracks": 890,
+    "length_median": 2.0,
+    "length_p90": 9,
+    "length_max": 57,
+    "share_detections_in_tracks_ge5": 0.613,
+    "deaths": {
+     "lost": 845,
+     "gap": 0,
+     "end_of_run": 45
+    }
+   },
+   "cyclist": {
+    "detections": 1796,
+    "unique_tracks": 590,
+    "length_median": 2.0,
+    "length_p90": 7,
+    "length_max": 44,
+    "share_detections_in_tracks_ge5": 0.553,
+    "deaths": {
+     "lost": 565,
+     "gap": 0,
+     "end_of_run": 25
+    }
+   }
+  },
+  "arm_b_thresholds_egocomp_matcher": {
+   "car": {
+    "detections": 7912,
+    "unique_tracks": 1730,
+    "length_median": 2.0,
+    "length_p90": 10,
+    "length_max": 69,
+    "share_detections_in_tracks_ge5": 0.707,
+    "deaths": {
+     "lost": 1659,
+     "gap": 0,
+     "end_of_run": 71
+    }
+   },
+   "pedestrian": {
+    "detections": 3180,
+    "unique_tracks": 692,
+    "length_median": 2.0,
+    "length_p90": 13,
+    "length_max": 59,
+    "share_detections_in_tracks_ge5": 0.718,
+    "deaths": {
+     "lost": 658,
+     "gap": 0,
+     "end_of_run": 34
+    }
+   },
+   "cyclist": {
+    "detections": 1796,
+    "unique_tracks": 473,
+    "length_median": 2,
+    "length_p90": 9,
+    "length_max": 45,
+    "share_detections_in_tracks_ge5": 0.674,
+    "deaths": {
+     "lost": 454,
+     "gap": 0,
+     "end_of_run": 19
+    }
+   }
+  },
+  "arm_c_thresholds_egocomp_kalman": {
+   "car": {
+    "detections": 7912,
+    "unique_tracks": 1786,
+    "length_median": 2.0,
+    "length_p90": 10,
+    "length_max": 69,
+    "share_detections_in_tracks_ge5": 0.685,
+    "deaths": {
+     "lost": 1718,
+     "gap": 0,
+     "end_of_run": 68
+    }
+   },
+   "pedestrian": {
+    "detections": 3180,
+    "unique_tracks": 665,
+    "length_median": 2,
+    "length_p90": 12,
+    "length_max": 70,
+    "share_detections_in_tracks_ge5": 0.735,
+    "deaths": {
+     "lost": 630,
+     "gap": 0,
+     "end_of_run": 35
+    }
+   },
+   "cyclist": {
+    "detections": 1796,
+    "unique_tracks": 447,
+    "length_median": 2,
+    "length_p90": 10,
+    "length_max": 68,
+    "share_detections_in_tracks_ge5": 0.701,
+    "deaths": {
+     "lost": 428,
+     "gap": 0,
+     "end_of_run": 19
+    }
+   }
+  },
+  "arm_b_persistence_surgery": {
+   "Car/K1": {
+    "detections_total": 7912,
+    "reported": 7912,
+    "removed": 0,
+    "bite": 0.0,
+    "removed_by_track_length": {},
+    "persistent_share_of_reported": 0.7069
+   },
+   "Car/K2": {
+    "detections_total": 7912,
+    "reported": 7231,
+    "removed": 681,
+    "bite": 0.0861,
+    "removed_by_track_length": {
+     "1": 681
+    },
+    "persistent_share_of_reported": 0.7735
+   },
+   "Car/K3": {
+    "detections_total": 7912,
+    "reported": 6647,
+    "removed": 1265,
+    "bite": 0.1599,
+    "removed_by_track_length": {
+     "1": 681,
+     "2": 584
+    },
+    "persistent_share_of_reported": 0.8414
+   },
+   "Pedestrian/K1": {
+    "detections_total": 3180,
+    "reported": 3180,
+    "removed": 0,
+    "bite": 0.0,
+    "removed_by_track_length": {},
+    "persistent_share_of_reported": 0.7182
+   },
+   "Pedestrian/K2": {
+    "detections_total": 3180,
+    "reported": 2899,
+    "removed": 281,
+    "bite": 0.0884,
+    "removed_by_track_length": {
+     "1": 281
+    },
+    "persistent_share_of_reported": 0.7879
+   },
+   "Pedestrian/K3": {
+    "detections_total": 3180,
+    "reported": 2645,
+    "removed": 535,
+    "bite": 0.1682,
+    "removed_by_track_length": {
+     "1": 281,
+     "2": 254
+    },
+    "persistent_share_of_reported": 0.8635
+   },
+   "Cyclist/K1": {
+    "detections_total": 1796,
+    "reported": 1796,
+    "removed": 0,
+    "bite": 0.0,
+    "removed_by_track_length": {},
+    "persistent_share_of_reported": 0.6737
+   },
+   "Cyclist/K2": {
+    "detections_total": 1796,
+    "reported": 1571,
+    "removed": 225,
+    "bite": 0.1253,
+    "removed_by_track_length": {
+     "1": 225
+    },
+    "persistent_share_of_reported": 0.7702
+   },
+   "Cyclist/K3": {
+    "detections_total": 1796,
+    "reported": 1411,
+    "removed": 385,
+    "bite": 0.2144,
+    "removed_by_track_length": {
+     "1": 225,
+     "2": 160
+    },
+    "persistent_share_of_reported": 0.8575
+   }
+  },
+  "arm_b_delay_bill": {
+   "K1": 0.0,
+   "K2": 0.0807,
+   "K3": 0.1613
+  },
+  "arm_c_persistence_surgery": {
+   "Car/K1": {
+    "detections_total": 7912,
+    "reported": 7912,
+    "removed": 0,
+    "bite": 0.0,
+    "removed_by_track_length": {},
+    "persistent_share_of_reported": 0.6853
+   },
+   "Car/K2": {
+    "detections_total": 7912,
+    "reported": 7212,
+    "removed": 700,
+    "bite": 0.0885,
+    "removed_by_track_length": {
+     "1": 700
+    },
+    "persistent_share_of_reported": 0.7518
+   },
+   "Car/K3": {
+    "detections_total": 7912,
+    "reported": 6568,
+    "removed": 1344,
+    "bite": 0.1699,
+    "removed_by_track_length": {
+     "1": 700,
+     "2": 644
+    },
+    "persistent_share_of_reported": 0.8255
+   },
+   "Pedestrian/K1": {
+    "detections_total": 3180,
+    "reported": 3180,
+    "removed": 0,
+    "bite": 0.0,
+    "removed_by_track_length": {},
+    "persistent_share_of_reported": 0.7346
+   },
+   "Pedestrian/K2": {
+    "detections_total": 3180,
+    "reported": 2901,
+    "removed": 279,
+    "bite": 0.0877,
+    "removed_by_track_length": {
+     "1": 279
+    },
+    "persistent_share_of_reported": 0.8052
+   },
+   "Pedestrian/K3": {
+    "detections_total": 3180,
+    "reported": 2671,
+    "removed": 509,
+    "bite": 0.1601,
+    "removed_by_track_length": {
+     "1": 279,
+     "2": 230
+    },
+    "persistent_share_of_reported": 0.8746
+   },
+   "Cyclist/K1": {
+    "detections_total": 1796,
+    "reported": 1796,
+    "removed": 0,
+    "bite": 0.0,
+    "removed_by_track_length": {},
+    "persistent_share_of_reported": 0.701
+   },
+   "Cyclist/K2": {
+    "detections_total": 1796,
+    "reported": 1580,
+    "removed": 216,
+    "bite": 0.1203,
+    "removed_by_track_length": {
+     "1": 216
+    },
+    "persistent_share_of_reported": 0.7968
+   },
+   "Cyclist/K3": {
+    "detections_total": 1796,
+    "reported": 1432,
+    "removed": 364,
+    "bite": 0.2027,
+    "removed_by_track_length": {
+     "1": 216,
+     "2": 148
+    },
+    "persistent_share_of_reported": 0.8792
+   }
+  },
+  "arm_c_delay_bill": {
+   "K1": 0.0,
+   "K2": 0.0783,
+   "K3": 0.1566
+  },
+  "detect_from_cache": true
+ },
+ "side_by_side_vs_rung4_part_b": {
+  "frames_rung4": 200,
+  "frames_ours": 200,
+  "record_totals_at_0.30": {
+   "rung4": {
+    "car": 9711,
+    "pedestrian": 3562,
+    "cyclist": 2500
+   },
+   "ours": {
+    "car": 9711,
+    "pedestrian": 3562,
+    "cyclist": 2500
+   }
+  },
+  "arm_a_total_tracks": {
+   "rung4": null,
+   "ours": 3478
+  },
+  "arm_b_total_tracks": {
+   "rung4": null,
+   "ours": 2895
+  }
+ },
+ "regression_harness": {
+  "checks": [
+   {
+    "build": "cap_fix",
+    "check": "summary/frames_run",
+    "expected": 200,
+    "source": "C:\\content\\lidar_system_run\\lidar-cap-fix/colab-outputs-nov25/lidar_cap_fix_outputs.zip",
+    "found": 200,
+    "status": "PASS"
+   },
+   {
+    "build": "cap_fix",
+    "check": "summary/per_class_totals/car",
+    "expected": 1941,
+    "source": "C:\\content\\lidar_system_run\\lidar-cap-fix/colab-outputs-nov25/lidar_cap_fix_outputs.zip",
+    "found": 1941,
+    "status": "PASS"
+   },
+   {
+    "build": "cap_fix",
+    "check": "summary/per_class_totals/pedestrian",
+    "expected": 124,
+    "source": "C:\\content\\lidar_system_run\\lidar-cap-fix/colab-outputs-nov25/lidar_cap_fix_outputs.zip",
+    "found": 124,
+    "status": "PASS"
+   },
+   {
+    "build": "cap_fix",
+    "check": "summary/per_class_totals/cyclist",
+    "expected": 99,
+    "source": "C:\\content\\lidar_system_run\\lidar-cap-fix/colab-outputs-nov25/lidar_cap_fix_outputs.zip",
+    "found": 99,
+    "status": "PASS"
+   },
+   {
+    "build": "cap_fix",
+    "check": "cross_check/kept_total",
+    "expected": 11,
+    "source": "C:\\content\\lidar_system_run\\lidar-cap-fix/colab-outputs-nov25/lidar_cap_fix_outputs.zip",
+    "found": 11,
+    "status": "PASS"
+   },
+   {
+    "build": "composed",
+    "check": "record/totals_at_0.30/car",
+    "expected": 1941,
+    "source": "C:\\content\\lidar_system_run\\lidar-composed/colab-outputs-nov26/metrics.json",
+    "found": 1941,
+    "status": "PASS"
+   },
+   {
+    "build": "composed",
+    "check": "arm_a_thresholds_plain_matcher/car/unique_tracks",
+    "expected": 181,
+    "source": "C:\\content\\lidar_system_run\\lidar-composed/colab-outputs-nov26/metrics.json",
+    "found": 181,
+    "status": "PASS"
+   },
+   {
+    "build": "composed",
+    "check": "arm_a_thresholds_plain_matcher/car/deaths/lost",
+    "expected": 168,
+    "source": "C:\\content\\lidar_system_run\\lidar-composed/colab-outputs-nov26/metrics.json",
+    "found": 168,
+    "status": "PASS"
+   },
+   {
+    "build": "composed",
+    "check": "arm_b_thresholds_egocomp_matcher/car/unique_tracks",
+    "expected": 99,
+    "source": "C:\\content\\lidar_system_run\\lidar-composed/colab-outputs-nov26/metrics.json",
+    "found": 99,
+    "status": "PASS"
+   },
+   {
+    "build": "composed",
+    "check": "arm_b_thresholds_egocomp_matcher/car/deaths/lost",
+    "expected": 87,
+    "source": "C:\\content\\lidar_system_run\\lidar-composed/colab-outputs-nov26/metrics.json",
+    "found": 87,
+    "status": "PASS"
+   },
+   {
+    "build": "composed",
+    "check": "arm_b_persistence_surgery/Car/K3/persistent_share_of_reported",
+    "expected": 0.9946,
+    "source": "C:\\content\\lidar_system_run\\lidar-composed/colab-outputs-nov26/metrics.json",
+    "found": 0.9946,
+    "status": "PASS"
+   },
+   {
+    "build": "threshold_sweep",
+    "check": "recommendations/Car/threshold",
+    "expected": 0.4,
+    "source": "C:\\content\\lidar_system_run\\lidar-threshold-sweep/colab-outputs-nov25/lidar_threshold_sweep_outputs.zip",
+    "found": 0.4,
+    "status": "PASS"
+   },
+   {
+    "build": "threshold_sweep",
+    "check": "recommendations/Pedestrian/threshold",
+    "expected": 0.35,
+    "source": "C:\\content\\lidar_system_run\\lidar-threshold-sweep/colab-outputs-nov25/lidar_threshold_sweep_outputs.zip",
+    "found": 0.35,
+    "status": "PASS"
+   },
+   {
+    "build": "threshold_sweep",
+    "check": "recommendations/Cyclist/threshold",
+    "expected": 0.4,
+    "source": "C:\\content\\lidar_system_run\\lidar-threshold-sweep/colab-outputs-nov25/lidar_threshold_sweep_outputs.zip",
+    "found": 0.4,
+    "status": "PASS"
+   },
+   {
+    "build": "tracking_fix",
+    "check": "headline_car/B/lost_deaths",
+    "expected": 102,
+    "source": "C:\\content\\lidar_system_run\\lidar-tracking-fix/colab-outputs-nov25/lidar_tracking_fix_outputs.zip",
+    "found": 102,
+    "status": "PASS"
+   },
+   {
+    "build": "tracking_fix",
+    "check": "headline_car/C/lost_deaths",
+    "expected": 114,
+    "source": "C:\\content\\lidar_system_run\\lidar-tracking-fix/colab-outputs-nov25/lidar_tracking_fix_outputs.zip",
+    "found": 114,
+    "status": "PASS"
+   },
+   {
+    "build": "persistence",
+    "check": "results/Car/K3/bite",
+    "expected": 0.0818,
+    "source": "C:\\content\\lidar_system_run\\lidar-persistence/colab-outputs-nov25/metrics.json",
+    "found": 0.0818,
+    "status": "PASS"
+   },
+   {
+    "build": "persistence",
+    "check": "results/Pedestrian/K3/bite",
+    "expected": 0.646,
+    "source": "C:\\content\\lidar_system_run\\lidar-persistence/colab-outputs-nov25/metrics.json",
+    "found": 0.646,
+    "status": "PASS"
+   },
+   {
+    "build": "persistence",
+    "check": "results/Cyclist/K3/bite",
+    "expected": 0.7912,
+    "source": "C:\\content\\lidar_system_run\\lidar-persistence/colab-outputs-nov25/metrics.json",
+    "found": 0.7912,
+    "status": "PASS"
+   },
+   {
+    "build": "kalman",
+    "check": "arm_c_thresholds_egocomp_kalman/car/unique_tracks",
+    "expected": 100,
+    "source": "C:\\content\\lidar_system_run\\lidar-kalman-tracking/lidar_kalman_tracking_outputs.zip",
+    "found": 100,
+    "status": "PASS"
+   },
+   {
+    "build": "kalman",
+    "check": "arm_c_thresholds_egocomp_kalman/car/deaths/lost",
+    "expected": 88,
+    "source": "C:\\content\\lidar_system_run\\lidar-kalman-tracking/lidar_kalman_tracking_outputs.zip",
+    "found": 88,
+    "status": "PASS"
+   },
+   {
+    "build": "kalman",
+    "check": "controls_reproduction/reproduced_exactly",
+    "expected": true,
+    "source": "C:\\content\\lidar_system_run\\lidar-kalman-tracking/lidar_kalman_tracking_outputs.zip",
+    "found": true,
+    "status": "PASS"
+   },
+   {
+    "build": "fulltrain_desk",
+    "check": "epoch_means/0/total",
+    "expected": 0.5586979697768887,
+    "source": "C:\\content\\lidar_system_run\\lidar-detector-fulltrain/desk-run/lidar_detector_fulltrain_summary.json",
+    "found": 0.5586979697768887,
+    "status": "PASS"
+   },
+   {
+    "build": "fulltrain_desk",
+    "check": "epoch_means/-1/total",
+    "expected": 0.34996088303936024,
+    "source": "C:\\content\\lidar_system_run\\lidar-detector-fulltrain/desk-run/lidar_detector_fulltrain_summary.json",
+    "found": 0.34996088303936024,
+    "status": "PASS"
+   },
+   {
+    "build": "fulltrain_desk",
+    "check": "ref_decoded_total",
+    "expected": 14439,
+    "source": "C:\\content\\lidar_system_run\\lidar-detector-fulltrain/desk-run/lidar_detector_fulltrain_summary.json",
+    "found": 14439,
+    "status": "PASS"
+   },
+   {
+    "build": "fullscale",
+    "check": "summary checkpoint_sha256 == checkpoint file sha256",
+    "expected": "c37fa8eb54f2b3ada49d3e1880ffad39c0e36906d195a3b363a5c6f4ea8e32f9",
+    "found": "c37fa8eb54f2b3ada49d3e1880ffad39c0e36906d195a3b363a5c6f4ea8e32f9",
+    "status": "PASS",
+    "source": "C:\\content\\lidar_detector_fullscale\\lidar_detector_fullscale_summary.json"
+   },
+   {
+    "build": "composed_live_rerun",
+    "check": "arm A re-run on the recorded detections vs the composed metrics (total tracks / Car tracks / Car lost / Car median)",
+    "expected": {
+     "total_tracks": 262,
+     "car_tracks": 181,
+     "car_lost": 168,
+     "car_median": 1
+    },
+    "found": {
+     "total_tracks": 262,
+     "car_tracks": 181,
+     "car_lost": 168,
+     "car_median": 1
+    },
+    "status": "PASS",
+    "source": "C:\\content\\lidar_system_run\\lidar-composed/colab-outputs-nov26/detections.json"
+   }
+  ],
+  "n_pass": 27,
+  "n_diff": 0,
+  "n_missing": 0,
+  "builds_found": [
+   "cap_fix",
+   "composed",
+   "composed_live_rerun",
+   "fullscale",
+   "fulltrain_desk",
+   "kalman",
+   "persistence",
+   "threshold_sweep",
+   "tracking_fix"
+  ],
+  "records_roots": [
+   "C:\\content\\lidar_system_run",
+   "C:\\content\\lidar_detector_fullscale",
+   "C:\\content"
+  ]
+ },
+ "timing_table": {
+  "machine": "Windows-11-10.0.22631-SP0 | 12 CPUs | python 3.12.10",
+  "device": "cuda",
+  "recorded": [
+   {
+    "run": "composed (PointPillars record)",
+    "machine": "Colab, 2 vCPU, CPU (onnxruntime)",
+    "acquisition_s": 408.2,
+    "stages_ms_per_frame": {
+     "detect": 1786.23,
+     "threshold": 0.02,
+     "match_a": 0.54,
+     "match_b": 0.41,
+     "match_c": null,
+     "persist": 0.07,
+     "score": 0.01
+    }
+   },
+   {
+    "run": "composed (PointPillars record)",
+    "machine": "desk VM, 4 vCPU, CPU (onnxruntime)",
+    "acquisition_s": 457.0,
+    "stages_ms_per_frame": {
+     "detect": 1226.25,
+     "threshold": 0.01,
+     "match_a": 0.37,
+     "match_b": 0.33,
+     "match_c": null,
+     "persist": 0.03,
+     "score": 0.0
+    }
+   },
+   {
+    "run": "kalman (PointPillars record)",
+    "machine": "desk VM, 4 vCPU, CPU (onnxruntime)",
+    "acquisition_s": 503.1,
+    "stages_ms_per_frame": {
+     "detect": 5054.46,
+     "threshold": 0.02,
+     "match_a": 1.71,
+     "match_b": 1.94,
+     "match_c": 3.0,
+     "persist": null,
+     "score": 0.02
+    }
+   },
+   {
+    "run": "fullscale smoke Part B (our detector, 12 fr)",
+    "machine": "desk VM, CPU (torch 2.7.1+cpu)",
+    "acquisition_s": 15.98,
+    "stages_ms_per_frame": {
+     "detect": 3323.68,
+     "threshold": 0.05,
+     "match_a": 83.71,
+     "match_b": 85.02,
+     "match_c": null,
+     "persist": 0.82,
+     "score": 0.15
+    }
+   }
+  ],
+  "training_stage_totals": [
+   {
+    "run": "fulltrain (detector training, run of record)",
+    "machine": "user PC, RTX 3050",
+    "stages_total_s": {
+     "feature_build": 53.7,
+     "train": 199.9,
+     "decode": 94.9,
+     "grade": 113.8
+    },
+    "basis": "40 epochs over 240 train frames; totals as recorded, not per-frame"
+   }
+  ],
+  "this_run": {
+   "acquisition_s": 83.5,
+   "frames": 200,
+   "detect_from_cache": true,
+   "stages": {
+    "detect": {
+     "ms_per_frame": 0.0,
+     "share_of_compute": 0.0,
+     "implied_hz": null
+    },
+    "threshold": {
+     "ms_per_frame": 0.01,
+     "share_of_compute": 0.0004,
+     "implied_hz": 100000.0
+    },
+    "match_a": {
+     "ms_per_frame": 8.83,
+     "share_of_compute": 0.3142,
+     "implied_hz": 113.25
+    },
+    "match_b": {
+     "ms_per_frame": 8.73,
+     "share_of_compute": 0.3107,
+     "implied_hz": 114.55
+    },
+    "match_c": {
+     "ms_per_frame": 10.34,
+     "share_of_compute": 0.368,
+     "implied_hz": 96.71
+    },
+    "persist": {
+     "ms_per_frame": 0.17,
+     "share_of_compute": 0.006,
+     "implied_hz": 5882.35
+    },
+    "score": {
+     "ms_per_frame": 0.02,
+     "share_of_compute": 0.0007,
+     "implied_hz": 50000.0
+    }
+   },
+   "compute_total_ms_per_frame": 28.1
+  }
+ },
+ "timings_s": {
+  "acquisition_s": 83.48601530000451,
+  "stages_s": {
+   "detect": 0.0,
+   "threshold": 0.0016533000161871314,
+   "match_a": 1.7669943000073545,
+   "match_b": 1.7462248000083491,
+   "match_c": 2.0674749000172596,
+   "score": 0.00480490000336431,
+   "persist": 0.03452450002077967
+  }
+ },
+ "prediction_grades": {
+  "G1_gate_reproduces_rung4_part_b": true,
+  "G2_arm_c_behaves": false,
+  "G3_harness_finds_the_record": true,
+  "G4_detect_dominates": null,
+  "G5_filter_prices_arm_c_like_b": true,
+  "G6_preflight_honesty_in_summary": true
+ },
+ "prediction_diffs": {
+  "G1": []
+ },
+ "claim_fence": "Sequence 00 ships without labels: no precision or recall is computed or claimed for any arm's stream. Poses are ground truth - an oracle. Part B-style structural comparison only, as in the composed, Kalman and rung 4 builds."
+}

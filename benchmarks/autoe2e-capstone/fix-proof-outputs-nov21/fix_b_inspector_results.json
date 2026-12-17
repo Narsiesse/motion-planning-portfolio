@@ -1,0 +1,10 @@
+{
+  "kitscenes_patched_inspector": {
+    "accepted": true,
+    "legacy_warning": false
+  },
+  "nuplan_original_patched_inspector": {
+    "accepted": true,
+    "legacy_warning": true
+  }
+}

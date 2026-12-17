@@ -1,0 +1,5 @@
+setting,change_made,prediction,rmse_m,max_abs_m,tail_abs_m
+"Kp=0.08, Ki=0, Kd=0",first setting - P only,rough tracking; lag/overshoot on the swings; a lingering offset from the steering bias,0.6751,1.753,0.4553
+"Kp=0.08, Ki=0, Kd=0.08",added D only (Kp unchanged),"swings shrink, RMSE and max down; a steady offset remains - D has little to say when the error barely changes",0.241,0.5324,0.1894
+"Kp=0.08, Ki=0.01, Kd=0.08","added I only (Kp, Kd unchanged)",tail error falls hard as the integral cancels the bias; RMSE improves only modestly,0.1853,0.4619,0.0258
+"Kp=1.20, Ki=0, Kd=0",P multiplied by 15 (deliberately bad),oscillation - each correction overshoots into a bigger opposite error; worse than Stage 1,4.6292,10.3858,5.9581

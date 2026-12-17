@@ -1,0 +1,21 @@
+GetDistance checks: 3 across 1 up = 34 | 2 across 2 up = 28 (expect 34 / 28)
+
+ENTRY (gate -> STOP in front of Bay 24)
+  preset: 140 steps, cost 1546 | checker: PASS
+  A*    : 116 steps, cost 1294 | checker: PASS
+
+BACK-UP (STOP -> Bay 24, straight south)
+  steps: 21 cost 210 | straight: True | checker: PASS
+
+EXIT Scenario A (gate open, pull out -> west road -> up the grade)
+  preset: 275 steps, cost 6098 | grade steps: 61 | checker: PASS
+  doctored total (grade left out): FAIL (cost) (expect FAIL)
+
+EXIT Scenario B (exit gate shut, no FOB / no pad): no path
+
+COMBO SWEEP on the entry preset (trailer follow, hitch 12 m)
+  peak articulation: 39.7 deg (line to judge: 50)
+  min trailer-corner clearance: 4.50 m at truck (160, 149), obstacle (166, 156)
+
+Positions approximate, fine-tune with the driver.
+picture saved: wiser-run1.png

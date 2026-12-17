@@ -1,0 +1,70 @@
+{
+ "session": "Layer 7 notebook 1 - detector data prep: KITTI object slice pillarized on the sibling grid, labels encoded as centre-based targets, checker-decoded back against the labels",
+ "machine": "x86_64 / Linux",
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "slice": {
+  "start_frame": 0,
+  "n_frames": 300
+ },
+ "label_totals_all_rows": {
+  "Pedestrian": 141,
+  "Truck": 42,
+  "Car": 1094,
+  "Cyclist": 71,
+  "Misc": 38,
+  "Van": 100,
+  "Tram": 32,
+  "Person_sitting": 14
+ },
+ "dontcare_rows": 610,
+ "encoded_totals": {
+  "Pedestrian": 141,
+  "Car": 1077,
+  "Cyclist": 71
+ },
+ "frames_over_pillar_cap_sampled": 185,
+ "points_stored": 14894942,
+ "points_dropped_pillar_sampling": 2925348,
+ "points_in_range_total": 17820290,
+ "pillars_stored": 2708406,
+ "heatmap_cells_stored": 91791,
+ "artifact_bytes": 143648827,
+ "artifact_sha256": "9350bf3f011221bf93bab2dcbcb9096cd172cb08798c4a45e614b9a100527eaa",
+ "split": {
+  "train": 240,
+  "val": 60
+ },
+ "checker": {
+  "frames_checked": 31,
+  "centre_bar_m": 0.25,
+  "iou_bar": 0.9,
+  "per_class": {
+   "Car": {
+    "labels": 86,
+    "decoded": 86,
+    "matched": 86,
+    "match_rate": 1.0
+   },
+   "Pedestrian": {
+    "labels": 10,
+    "decoded": 10,
+    "matched": 10,
+    "match_rate": 1.0
+   },
+   "Cyclist": {
+    "labels": 3,
+    "decoded": 3,
+    "matched": 3,
+    "match_rate": 1.0
+   }
+  },
+  "worst_centre_error_m": 3.257012765246649e-09,
+  "worst_matched_iou": 0.999999840828553
+ },
+ "timing_s": {
+  "acquire_s": 578.5253870487213,
+  "prep_loop_s": 40.529552936553955,
+  "checker_s": 0.1672680377960205
+ }
+}

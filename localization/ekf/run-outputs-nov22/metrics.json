@@ -1,0 +1,20 @@
+{
+  "steps": 251,
+  "seed": 7,
+  "ekf_position_rmse_m": 0.3474049950543123,
+  "ekf_position_rmse_xy_m": [
+    0.21979277883519469,
+    0.2690378504236718
+  ],
+  "ekf_velocity_rmse_mps": 0.936099777791292,
+  "raw_lidar_position_rmse_m": 0.535304376156825,
+  "raw_radar_converted_rmse_m": 1.0464784788701929,
+  "ekf_final_position_error_m": 0.46909845114278576,
+  "ekf_max_position_error_m": 0.8853695299029172,
+  "ekf_rmse_by_phase_m": {
+    "straight_east": 0.2354329001341598,
+    "turn": 0.6550547296761149,
+    "straight_north": 0.2621447061431201
+  },
+  "improvement_vs_raw_lidar_pct": 35.10140949183366
+}

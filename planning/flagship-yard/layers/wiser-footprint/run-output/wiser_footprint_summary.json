@@ -1,0 +1,198 @@
+{
+ "package": "wiser-footprint",
+ "scenario": "Run 4 entry, GATE_IN (75, 150) -> STOP (150, 66), 13 measured reefers, pitch 3.9 m",
+ "articulation_line_deg": 50.0,
+ "point_planner_record": {
+  "steps": 92,
+  "cost": 1188,
+  "corners": [
+   [
+    75,
+    150
+   ],
+   [
+    109,
+    116
+   ],
+   [
+    116,
+    116
+   ],
+   [
+    116,
+    99
+   ],
+   [
+    117,
+    99
+   ],
+   [
+    150,
+    66
+   ]
+  ],
+  "run4_sweep_peak_deg": 51.7,
+  "run4_sweep_min_clear_m": 0.11,
+  "cells_in_row_band": 16
+ },
+ "footprint_planner": {
+  "path_found": true,
+  "steps": 102,
+  "cost": 1248,
+  "corners": [
+   [
+    75,
+    150
+   ],
+   [
+    76,
+    150
+   ],
+   [
+    105,
+    121
+   ],
+   [
+    108,
+    121
+   ],
+   [
+    109,
+    120
+   ],
+   [
+    117,
+    120
+   ],
+   [
+    118,
+    119
+   ],
+   [
+    119,
+    119
+   ],
+   [
+    121,
+    117
+   ],
+   [
+    122,
+    117
+   ],
+   [
+    123,
+    116
+   ],
+   [
+    125,
+    116
+   ],
+   [
+    126,
+    115
+   ],
+   [
+    126,
+    114
+   ],
+   [
+    128,
+    112
+   ],
+   [
+    129,
+    112
+   ],
+   [
+    132,
+    109
+   ],
+   [
+    133,
+    109
+   ],
+   [
+    135,
+    107
+   ],
+   [
+    135,
+    81
+   ],
+   [
+    150,
+    66
+   ]
+  ],
+  "expansions": 5794,
+  "run4_sweep_peak_deg": 45.3,
+  "run4_sweep_min_clear_m": 0.41
+ },
+ "swept_footprint": {
+  "point A* dogleg": {
+   "peak_articulation_deg": 51.8,
+   "peak_at_hitch": [
+    116.0,
+    113.0
+   ],
+   "min_clearance_m": 0.0,
+   "min_clearance_at": [
+    "tractor",
+    [
+     105.5,
+     119.5
+    ]
+   ],
+   "contact_poses": 195,
+   "poses_graded": 503,
+   "first_contact": [
+    "tractor",
+    [
+     105.5,
+     119.5
+    ],
+    [
+     109,
+     115
+    ]
+   ]
+  },
+  "his preset road": {
+   "peak_articulation_deg": 30.8,
+   "peak_at_hitch": [
+    149.0,
+    120.0
+   ],
+   "min_clearance_m": 4.2,
+   "min_clearance_at": [
+    "trailer",
+    [
+     75.0,
+     150.0
+    ]
+   ],
+   "contact_poses": 0,
+   "poses_graded": 593,
+   "first_contact": null
+  },
+  "footprint planner": {
+   "peak_articulation_deg": 44.8,
+   "peak_at_hitch": [
+    135.0,
+    104.0
+   ],
+   "min_clearance_m": 0.2,
+   "min_clearance_at": [
+    "trailer",
+    [
+     133.0,
+     109.0
+    ]
+   ],
+   "contact_poses": 0,
+   "poses_graded": 523,
+   "first_contact": null
+  }
+ }
+}

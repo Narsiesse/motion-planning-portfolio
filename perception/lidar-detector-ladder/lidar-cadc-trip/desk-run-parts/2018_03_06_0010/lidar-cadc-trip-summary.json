@@ -1,0 +1,228 @@
+{
+ "build": "lidar-cadc-trip \u2014 the rung-4 detector on the frozen CADC test split, Layer-3 protocol",
+ "notebook": null,
+ "smoke_mode": true,
+ "machine": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "torch_version": "2.7.1+cpu",
+ "device": "cpu",
+ "checkpoint": {
+  "path": "/home/hatch/workspace/user/files/lidar_detector_fullscale_checkpoint.pt",
+  "file_sha256": "c37fa8eb54f2b3ada49d3e1880ffad39c0e36906d195a3b363a5c6f4ea8e32f9",
+  "member_digest": "862e2ab8dd4463725a6c4051ac0fe0b47c556c4e9548dd1aae1da9d6c400d24d",
+  "params": 122187
+ },
+ "dataset": {
+  "manifest": "/home/hatch/workspace/goals/motion-planning-learning-portfolio/hidden_files/edge-case-freeze-manifest-nov27.csv",
+  "manifest_sha256": "ebcf5ccbbbfff3ffb1a98276c84a4f4a9fd2289cbb6783e55387b6f46e36c9a1",
+  "test_drives": [
+   "2018_03_06/0006",
+   "2018_03_06/0010",
+   "2018_03_07/0004",
+   "2019_02_27/0008",
+   "2019_02_27/0009",
+   "2019_02_27/0020",
+   "2019_02_27/0031",
+   "2019_02_27/0051",
+   "2019_02_27/0058",
+   "2019_02_27/0059",
+   "2019_02_27/0066",
+   "2019_02_27/0073",
+   "2019_02_27/0076",
+   "2019_02_27/0079"
+  ],
+  "frames_graded": 100,
+  "scored_in_range": {
+   "Car": {
+    "in": 770,
+    "out": 2040
+   },
+   "Pedestrian": {
+    "in": 80,
+    "out": 154
+   },
+   "Cyclist": {
+    "in": 0,
+    "out": 0
+   }
+  },
+  "ignore_pool_entries": 8134
+ },
+ "ref_thresh": 0.3,
+ "stack_picks": {
+  "Car": 0.4,
+  "Pedestrian": 0.35,
+  "Cyclist": 0.4
+ },
+ "grade_ref": {
+  "iou0.5": {
+   "Car": {
+    "tp": 216,
+    "fp": 6829,
+    "fn": 554,
+    "ignored": 4,
+    "precision": 0.0307,
+    "recall": 0.2805
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1673,
+    "fn": 80,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1565,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 54,
+    "fp": 6995,
+    "fn": 716,
+    "ignored": 0,
+    "precision": 0.0077,
+    "recall": 0.0701
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1673,
+    "fn": 80,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1565,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "grade_picks": {
+  "iou0.5": {
+   "Car": {
+    "tp": 214,
+    "fp": 5178,
+    "fn": 556,
+    "ignored": 4,
+    "precision": 0.0397,
+    "recall": 0.2779
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1433,
+    "fn": 80,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1153,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "iou0.7": {
+   "Car": {
+    "tp": 54,
+    "fp": 5342,
+    "fn": 716,
+    "ignored": 0,
+    "precision": 0.01,
+    "recall": 0.0701
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1433,
+    "fn": 80,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1153,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "per_date_ref_iou05": {
+  "2018_03_06": {
+   "Car": {
+    "tp": 216,
+    "fp": 6829,
+    "fn": 554,
+    "ignored": 4,
+    "precision": 0.0307,
+    "recall": 0.2805
+   },
+   "Pedestrian": {
+    "tp": 0,
+    "fp": 1673,
+    "fn": 80,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "Cyclist": {
+    "tp": 0,
+    "fp": 1565,
+    "fn": 0,
+    "ignored": 0,
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  }
+ },
+ "decoded": {
+  "floor_total": 25626,
+  "ref_total": 10287,
+  "picks_total": 7982,
+  "ref_by_class": {
+   "Car": 7049,
+   "Pedestrian": 1673,
+   "Cyclist": 1565
+  }
+ },
+ "animal_case_study_0079": {
+  "frames_total": 0,
+  "frames_graded": 0,
+  "hits_ref_2m": 0,
+  "hits_picks_2m": 0,
+  "per_frame": []
+ },
+ "predictions": {
+  "T1_car_recall_between": false,
+  "T2_ped_recall_le_0.15": true,
+  "T3_animal_picks_zero_ref_le_3": true
+ },
+ "prediction_values": {
+  "car_recall_ref_iou05": 0.2805,
+  "ped_recall_ref_iou05": 0.0,
+  "animal_graded_frames": 0,
+  "animal_hits_ref_2m": 0,
+  "animal_hits_picks_2m": 0
+ },
+ "claim_fence": "Frozen CADC test split only (the 14 drives of the Nov 27 freeze). This detector, this data, the Layer-3 ruler. No generalisation beyond those drives is claimed.",
+ "timing_s": {
+  "trip pass (inference + adapt)": 247.683,
+  "grading": 425.17
+ },
+ "total_wall_s": 679.8
+}

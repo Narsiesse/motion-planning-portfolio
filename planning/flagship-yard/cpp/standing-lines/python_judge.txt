@@ -1,0 +1,43 @@
+[F7-6 standard line]
+points 181
+steps 180
+length 174.12142584045506
+cost 1741
+checker True turn True fold True
+combo_peak 44.852261661240135 at step 117
+combo_grass 1 combo_curb 1
+scan jog_tractor -0.7156285177409656 at 138
+scan jog_trailer -0.6523629995804785 at 155
+scan patch_cells 0 patch_pen 0.0
+scan grass 4 hard 0 outside 0 curb 4
+scan grass_past_jog 0 raster 6 artefact 21
+scan west_min 3.2897374770550014
+post tractor 0.1439865950734594 at 151
+post trailer 0.03823936786533605 at 150
+west min_off 3.2897374770550014 crossed 0
+seam_count 0
+seam_worst_offset 6.959165916511029
+strict_clean False (verdict worst_over 0.0)
+cont_clean False
+
+[wide encounter line]
+points 174
+steps 173
+length 170.74652873819406
+cost 1707
+checker True turn True fold True
+combo_peak 24.3788303840569 at step 33
+combo_grass 1 combo_curb 1
+scan jog_tractor -0.7552723471311609 at 130
+scan jog_trailer -0.6609384408504821 at 148
+scan patch_cells 0 patch_pen 0.0
+scan grass 3 hard 0 outside 0 curb 5
+scan grass_past_jog 0 raster 5 artefact 18
+scan west_min 3.289737477055028
+post tractor 0.19250209307278776 at 143
+post trailer 0.03748735588242941 at 158
+west min_off 3.289737477055028 crossed 0
+seam_count 0
+seam_worst_offset 6.951367779819364
+strict_clean False (verdict worst_over 0.0)
+cont_clean False

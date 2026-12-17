@@ -1,0 +1,27 @@
+======================================================================
+run_all started 2026-12-04T03:23:49+0000
+------------------------------------------------------------
+STAGE wiser-footprint: code/wiser_footprint.py
+GetDistance check (FROBI house numbers): 34 28 (expect 34 28)
+ENTRY preset (his line): 137 steps, cost 1458
+ENTRY point A* cheapest: 92 steps, cost 1188
+ENTRY point A* corners: [(75, 150), (109, 116), (116, 116), (116, 99), (117, 99), (150, 66)]
+COMBO SWEEP (entry point A*, Run 4 instrument): peak articulation 51.7 deg, min trailer-corner clearance 0.11 m
+Point A* cells inside the trailer-row band: 16
+FOOTPRINT A*: 102 steps, cost 1248 (5794 expansions, 3.0 s)
+FOOTPRINT A* corners: [(75, 150), (76, 150), (105, 121), (108, 121), (109, 120), (117, 120), (118, 119), (119, 119), (121, 117), (122, 117), (123, 116), (125, 116), (126, 115), (126, 114), (128, 112), (129, 112), (132, 109), (133, 109), (135, 107), (135, 81), (150, 66)]
+COMBO SWEEP (footprint path, Run 4 instrument): peak articulation 45.3 deg, min trailer-corner clearance 0.41 m
+SWEPT FOOTPRINT (point A* dogleg): peak articulation 51.8 deg, min clearance 0.00 m, contact poses 195 of 503
+  first contact: tractor at hitch (105.5, 119.5) vs blocked cell (109, 115)
+SWEPT FOOTPRINT (his preset road): peak articulation 30.8 deg, min clearance 4.20 m, contact poses 0 of 593
+SWEPT FOOTPRINT (footprint planner): peak articulation 44.8 deg, min clearance 0.20 m, contact poses 0 of 523
+map saved: run-output/wiser-footprint-map.svg
+summary written: run-output/wiser_footprint_summary.json
+SMOKE PASS
+END STATE: all stages done or gate-stopped
+summary written: run-output/run_all_summary.json
+======================================================================
+run_all started 2026-12-04T03:24:02+0000
+SKIP (marker exists): wiser-footprint
+END STATE: all stages done or gate-stopped
+summary written: run-output/run_all_summary.json

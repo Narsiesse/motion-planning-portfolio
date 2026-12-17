@@ -1,0 +1,6 @@
+{
+  "tamper": "one byte appended at EOF",
+  "accepted": false,
+  "refusal": "ValueError: Reactive checkpoint metrics_sha256 does not match its payload",
+  "warning_printed": false
+}

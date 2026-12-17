@@ -1,0 +1,161 @@
+{
+  "build": "closed-loop yard run - the sprint planner's route, driven by the PID build's controller",
+  "assistance": "Built with AI assistance (Beulah), directed, run, and reviewed by Narsiesse - assistance labelled openly, per his standing rule.",
+  "framing": "This narrows the stack's offline label; it does not remove it. The loop is closed in simulation only: no real vehicle, no sensor in the loop, the controller is handed the true position.",
+  "yard": {
+    "name": "Yard A",
+    "grid_cells": [
+      30,
+      20
+    ],
+    "cell_m": 1.25,
+    "wall": "column 14, gap at rows 2-4",
+    "grass": "north-east block, paved strip x=22..26"
+  },
+  "plan": {
+    "start": [
+      3,
+      3,
+      "east"
+    ],
+    "goal": [
+      24,
+      16,
+      "north"
+    ],
+    "states": 34,
+    "cost": 34,
+    "turns": 1,
+    "checker": "PASS",
+    "planner": "heading-state A* carried from Days 15-16"
+  },
+  "reference": {
+    "corner_radius_m": 6.0,
+    "length_m": 39.925,
+    "samples": 399,
+    "corner_m": [
+      30.625,
+      4.375
+    ]
+  },
+  "plant": {
+    "model": "kinematic bicycle",
+    "wheelbase_m": 3.1,
+    "speed_mps": 2.0,
+    "dt_s": 0.05,
+    "max_steer_rad": 0.6,
+    "steer_bias_rad": 0.015,
+    "note": "bias is in the plant only; the controller cannot see it"
+  },
+  "controller": "PID on signed cross-track error - the PID build's controller form (integral clip +/-30, derivative on error, steering clipped)",
+  "arms": {
+    "arm1_carried_gains": {
+      "gains": {
+        "kp": 0.08,
+        "ki": 0.01,
+        "kd": 0.08
+      },
+      "steps": 800,
+      "arrived": false,
+      "rmse_m": 4.8146,
+      "straight_rmse_m": 5.093,
+      "turn_rmse_m": 3.2411,
+      "worst_abs_error_m": 10.8971,
+      "worst_in_turn": false,
+      "tail_last_5s_m": 6.483,
+      "footprint_violating_steps": 518,
+      "final_error_m": -10.8971,
+      "goal_distance_m": 11.0342,
+      "vs_raw_plan_rmse_m": 4.7623,
+      "vs_raw_plan_worst_m": 10.8971
+    },
+    "arm2_retuned_gains": {
+      "gains": {
+        "kp": 1.0,
+        "ki": 0.05,
+        "kd": 1.0
+      },
+      "steps": 404,
+      "arrived": true,
+      "rmse_m": 0.2002,
+      "straight_rmse_m": 0.0987,
+      "turn_rmse_m": 0.3621,
+      "worst_abs_error_m": 0.4518,
+      "worst_in_turn": true,
+      "tail_last_5s_m": 0.147,
+      "footprint_violating_steps": 0,
+      "final_error_m": 0.1043,
+      "goal_distance_m": 0.1418,
+      "vs_raw_plan_rmse_m": 0.3064,
+      "vs_raw_plan_worst_m": 1.4219
+    }
+  },
+  "prediction_grades": [
+    {
+      "id": "C1",
+      "held": true,
+      "detail": "cost 34, turns 1, checker PASS"
+    },
+    {
+      "id": "C2",
+      "held": true,
+      "detail": "arm1 RMSE 4.815, worst 10.897, violations 518, arrived False"
+    },
+    {
+      "id": "C3",
+      "held": true,
+      "detail": "arm2 straight RMSE 0.0987 m"
+    },
+    {
+      "id": "C4",
+      "held": true,
+      "detail": "arm2 turn RMSE 0.3621 m, worst 0.4518 m in turn: True"
+    },
+    {
+      "id": "C5",
+      "held": true,
+      "detail": "arm2 overall RMSE 0.2002 m"
+    },
+    {
+      "id": "C6",
+      "held": true,
+      "detail": "arm2 tail 0.1470 m, arm1 tail 6.4830 m (44.1x)"
+    },
+    {
+      "id": "C7",
+      "held": true,
+      "detail": "arm2 max |error| 0.4518 m, violations 0"
+    },
+    {
+      "id": "C8",
+      "held": true,
+      "detail": "arm2 goal distance 0.1418 m, final error +0.1043 m"
+    },
+    {
+      "id": "C9",
+      "held": true,
+      "detail": "arm2 vs raw plan: RMSE 0.3064 m, worst 1.4219 m"
+    }
+  ],
+  "checker": {
+    "remeasure_pass": true,
+    "doctored_caught": true
+  },
+  "timing": {
+    "machine": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39 | cpus 4 | python 3.12.3 | numpy 2.5.5",
+    "plan_s": 0.054,
+    "reference_s": 0.002,
+    "arm1_s": 0.146,
+    "arm1_ms_per_step": 0.183,
+    "arm2_s": 0.084,
+    "arm2_ms_per_step": 0.208
+  },
+  "limits": [
+    "true position handed to the controller - no sensor or localization error in the loop",
+    "one constant steering bias is the only disturbance",
+    "footprint check samples centre + four corners, not full polygon overlap",
+    "reference rounds the plan's corner (R=6.0 m); raw-plan measures reported beside the graded ones",
+    "fixed speed - no slowing for the turn",
+    "simulation only - narrows the offline label, does not remove it"
+  ]
+}

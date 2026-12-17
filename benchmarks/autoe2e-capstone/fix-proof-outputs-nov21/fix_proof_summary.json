@@ -1,0 +1,64 @@
+{
+  "session": "AutoE2E fix proof - Fix B then Fix A, 110 samples, 2 scenes",
+  "finding": "nuplan-epoch-5 was published without an embedded metrics_sha256; their evaluation inspector rejects it while their training loader accepts it via pinned_checkpoint_sha256_v1",
+  "fix_b_inspector": {
+    "kitscenes_patched_inspector": {
+      "accepted": true,
+      "legacy_warning": false
+    },
+    "nuplan_original_patched_inspector": {
+      "accepted": true,
+      "legacy_warning": true
+    }
+  },
+  "fix_b_tamper": {
+    "tamper": "one byte appended at EOF",
+    "accepted": false,
+    "refusal": "ValueError: Reactive checkpoint metrics_sha256 does not match its payload",
+    "warning_printed": false
+  },
+  "fix_a_repair": {
+    "repaired_path": "/content/nuplan_repaired.pt",
+    "repaired_sha256": "485d4b88f24f358b2995e021b0b91235f46d8b55ab90c17fd0e828d5d35a574d"
+  },
+  "fix_a_inspector": {
+    "nuplan_original_pristine_inspector": {
+      "accepted": false,
+      "error": "ValueError: Reactive checkpoint metrics_sha256 does not match its payload"
+    },
+    "nuplan_repaired_pristine_inspector": {
+      "accepted": true,
+      "legacy_warning": false
+    }
+  },
+  "eval_legacy_path_run": {
+    "label": "legacy-path run (patched code, original artifact)",
+    "metrics": {
+      "sample_count": 110,
+      "ade_1s": 0.22383799254894257,
+      "ade_2s": 0.43585617325522685,
+      "ade_3s": 0.7634046316146851,
+      "ade_5s": 1.8149434436451306,
+      "fde_3s": 1.8970871210098266,
+      "coverage": 0.78125
+    }
+  },
+  "eval_repaired_artifact_run": {
+    "label": "repaired-artifact run (pristine code, repaired artifact)",
+    "metrics": {
+      "sample_count": 110,
+      "ade_1s": 0.22383799254894257,
+      "ade_2s": 0.43585617325522685,
+      "ade_3s": 0.7634046316146851,
+      "ade_5s": 1.8149434436451306,
+      "fde_3s": 1.8970871210098266,
+      "coverage": 0.78125
+    }
+  },
+  "ade_3s_delta": 0.0,
+  "cross_check": "agree",
+  "published_full_set_reference": {
+    "nuplan_zero_shot_ade_3s": 0.915,
+    "samples": 11035
+  }
+}

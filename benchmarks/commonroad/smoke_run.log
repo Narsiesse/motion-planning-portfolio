@@ -1,0 +1,107 @@
+SMOKE RUN -- CommonRoad audit starter
+date (sandbox): 2026-11-16 15:51 UTC
+python: Python 3.12.3
+venv: /tmp/cr_venv (disposable sandbox venv, not part of the deliverable)
+
+--- pip install commonroad-io (first attempt, latest) ---
+commonroad-io 2026.1 installed OK on its own.
+
+--- pip install commonroad-drivability-checker ---
+commonroad-drivability-checker 2025.4.0 installed OK.
+
+--- FIRST FAILURE (version incompatibility, verbatim) ---
+importing commonroad_dc.feasibility.solution_checker with commonroad-io 2026.1:
+ModuleNotFoundError: No module named 'commonroad.geometry.shape'
+Fix applied: pip install commonroad-io==2024.3 (downgrade). After that, all commonroad_dc imports succeed.
+
+--- additional installs for full verdict set ---
+commonroad-clcs                2025.2.0
+commonroad-drivability-checker 2025.4.0
+commonroad-io                  2024.3
+commonroad-vehicle-models      3.0.2
+osqp                           0.6.7.post3
+triangle                       20250106
+
+Without triangle: boundary_collision raised Exception: 'This operation requires a non-free third-party python package triangle to be installed...' and valid_solution() died inside that call.
+Without commonroad-clcs: TR1 cost evaluation raised ImportError: 'The CommonRoad Curvilinear Coordinate System package is required to use the RouteMatcher. Please install via pip install commonroad-clcs.'
+Both were then installed (commonroad-clcs 2025.2.0, triangle 20250106) and the run below is the full run.
+
+--- audit_starter.py run (full, exit code shown at end) ---
+========================================================================
+CommonRoad drivability-checker audit -- starter run
+========================================================================
+scenario source : built-in minimal scenario (1 straight lanelet)
+scenario id     : ZAM_Audit-1_1_T-1
+dt              : 0.1 s
+dynamic obstacles in scenario: 0
+static obstacles in scenario : 0
+baseline trajectory: KS forward simulation, zero inputs
+  states: 51, final position: [np.float64(50.00000000000001), np.float64(0.0)]
+
+structured verdict:
+{
+  "checker_available": true,
+  "solved_all_problems": true,
+  "starts_at_correct_state": true,
+  "goal_reached": true,
+  "obstacle_collision": false,
+  "ego_collision": false,
+  "boundary_collision": false,
+  "solution_feasible": true,
+  "valid_solution": true,
+  "tr1_cost_raw": "Total costs for benchmark KS1:TR1:ZAM_Audit-1_1_T-1:2020a:\n4.005313555974495e-24\nPartial costs for solution of planning problem 1:\nJlon:\t4.00530976944215e-24\nSR:\t0.0\nD:\t0.0\nLC:\t3.7865323450608565e-30",
+  "truck_ks_feasible_PROPOSED": true,
+  "classification": "PASS"
+}
+
+plain-words summary:
+  classification: PASS
+  Read the decomposed verdicts above one by one -- the whole
+  point of this audit is that 'failed' is not one thing.
+EXIT_CODE=0
+--- stderr (warnings only, first 5 lines) ---
+nanobind: leaked 1 instances!
+ - leaked instance 0x784f324dd768 of type "commonroad_dc.pycrcc.ShapeGroup"
+nanobind: leaked 2 types!
+ - leaked type "commonroad_dc.pycrcc.ShapeGroup"
+ - leaked type "commonroad_dc.pycrcc.CollisionObject"
+
+--- degradation test: system python3 WITHOUT the packages installed ---
+========================================================================
+CommonRoad drivability-checker audit -- starter run
+========================================================================
+import problems detected:
+  - commonroad-io: ModuleNotFoundError("No module named 'commonroad'")
+  - commonroad-drivability-checker: ModuleNotFoundError("No module named 'commonroad_dc'")
+{
+  "classification": "LOAD_ERROR",
+  "reason": "commonroad-io not importable",
+  "detail": "ModuleNotFoundError(\"No module named 'commonroad'\")"
+}
+EXIT_CODE_NO_PACKAGES=2
+
+--- notebook verification (commonroad-audit.ipynb) ---
+python3 -m json.tool: VALID
+ast.parse: all 6 code cells OK; audit_starter.py OK
+Notebook code cells (minus the pip-install cell) executed in the same venv, output:
+scenario built: ZAM_Audit-1_1_T-1 | dt = 0.1
+trajectory states: 51 | final position: [50.  0.]
+solved_all_problems                        True
+starts_at_correct_state                    True
+goal_reached                               True
+obstacle_collision                         False
+ego_collision                              False
+boundary_collision (road compliance)       False
+solution_feasible                          True
+valid_solution (combined)                  True
+Total costs for benchmark KS1:TR1:ZAM_Audit-1_1_T-1:2020a:
+4.005313555974495e-24
+Partial costs for solution of planning problem 1:
+Jlon:	4.00530976944215e-24
+SR:	0.0
+D:	0.0
+LC:	3.7865323450608565e-30
+teleport trajectory feasible (FORD_ESCORT): False
+classification: KINEMATIC_INFEASIBLE
+baseline (straight)      car feasible: True   truck feasible: True
+teleport (broken)        car feasible: False   truck feasible: False
