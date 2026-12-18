@@ -1,8 +1,11 @@
 # Can It Fit? — Yard Planning and Validation
 
+**Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt — Faint, Still, Rare: night, winter, small animals (36 of 50).** Archived release v1.0.1 — DOI: [10.5281/zenodo.25333962](https://doi.org/10.5281/zenodo.25333962)
+
 **Method — VRG: Verify, Reproduce, Grade.** Predictions are registered before a run, the run is reproduced, and the result is graded against the prediction — misses stand, and a fired gate is a finding, never a bypass. Every planner here is measured by an independent checker, not by its own output.
 
 Research note: `RESEARCH-NOTE.md` — headline intensity finding, quantified outcomes, dead ends.
+
 
 Verify the checker in minutes: `python3 benchmarks/fields2cover/turn_checker.py` (self-test: gentle arc PASS, tight arc FAIL at 2.00 m, straight PASS). Flagship checker: `planning/flagship-yard/cpp/checker-evaluator/`, tests `planning/flagship-yard/tests/test_frobi_checker.py`.
 

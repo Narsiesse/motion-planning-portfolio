@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt — Faint, Still, Rare: night, winter, small animals (36 of 50)"
+authors:
+  - family-names: "Paul"
+    given-names: "Narsiesse"
+version: "1.0.1"
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.25333962"
+url: "https://github.com/Narsiesse/motion-planning-portfolio"
+repository-code: "https://github.com/Narsiesse/motion-planning-portfolio"
+abstract: "Motion-planning portfolio and edge-case research programme: fifty registered studies across night, winter, and small animals, thirty-six graded, predictions written before each run, misses in the open. Paired ablation on identical actor placements: vehicle coincident share 22/480 live, 276/480 muted, 372/480 zeroed; Wilson 95% intervals non-overlapping, Cohen's h 1.29-1.72; leakage audit 75 drives, zero duplicates."
