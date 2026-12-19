@@ -1,6 +1,7 @@
 # Can It Fit? — Yard Planning and Validation
 
-**Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt — Faint, Still, Rare: night, winter, small animals (36 of 50).** Archived release v1.0.1 — DOI: [10.5281/zenodo.25333962](https://doi.org/10.5281/zenodo.25333962)
+**Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt — Faint, Still, Rare: night, winter, small animals (36 of 50).** 
+Release v1.0.1, archived at DOI: [10.5281/zenodo.25333962](https://doi.org/10.5281/zenodo.25333962)
 
 **Method — VRG: Verify, Reproduce, Grade.** Predictions are registered before a run, the run is reproduced, and the result is graded against the prediction — misses stand, and a fired gate is a finding, never a bypass. Every planner here is measured by an independent checker, not by its own output.
 
@@ -129,7 +130,7 @@ scale.*
 - `docs/` — the working review questions, a plain-words definitions
   list, and the method statement.
 
-## C++ / ROS status (honest, as of Nov 14, 2026)
+## C++ / ROS status (honest, as of Dec 18, 2026)
 
 Builds exist **before** their teaching sessions, by design: each port
 was built and verified first; the explainer and accuracy review with
@@ -146,7 +147,7 @@ Python targets.
 | 3 | `planning/flagship-yard/cpp/follower/` — look-ahead tracker | Match (biggest 3.77 m, final 0.21 m) | Built, verified. |
 | 4 | `planning/flagship-yard/cpp/localization-v5/` — adopted estimator | Exact (max 1.42, mean 0.30, final 0.07) | Built, verified. |
 | 5 | `planning/flagship-yard/cpp/hybrid-astar/` — Hybrid A*, both variants | Output byte-for-byte identical | Built, verified. |
-| 6 | `planning/flagship-yard/ros/ros2-frobi/` — ROS 2 planner + checker nodes | Compiled and running on a VM (ROS 2 Jazzy); plan-check loop verified in Gazebo | Built, verified. Nav2 integration in progress. |
+| 6 | `planning/flagship-yard/ros/ros2-frobi/` — ROS 2 planner + checker nodes | Compiled and running on a VM (ROS 2 Jazzy); plan-check loop verified in Gazebo | Built, verified. Nav2 Smac Hybrid A* benchmarked Dec 14 (FAIL 0.43 m short, same checker); broader integration in progress. |
 | 7 | `planning/flagship-yard/cpp/behaviour-tree/` — decision-tree decider | Exact (75/75 PASS) | Built, verified. |
 | 8 | `planning/flagship-yard/cpp/standing-lines/` — both standing exit lines, graded | Exact match, both lines | Built, verified. |
 
