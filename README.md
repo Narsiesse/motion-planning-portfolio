@@ -25,7 +25,7 @@ model disagrees with the measured yard, the model is fixed and the
 correction is kept in the record. The stack follows SEE → KNOW WHERE
 YOU ARE → DECIDE → DO; this repo covers DECIDE (the planner), its
 checker, the follower (DO), a behaviour layer, and a first
-localization layer (KNOW). It was not a random yard. We chose a
+localization layer (KNOW). It was not a random yard. I chose a
 bounded one on purpose — one geofenced yard — in the industry's
 term, a small operational design domain (ODD) — a problem small
 enough to build a planner against and check end to end.
