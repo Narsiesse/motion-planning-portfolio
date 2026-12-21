@@ -1,0 +1,129 @@
+{
+  "status": "OK",
+  "arms": {
+    "ideal_direct": {
+      "final_x": 141.357,
+      "final_y": 2.114,
+      "reached": true,
+      "stopped": true,
+      "max_crosstrack_m": 0.218,
+      "max_lat_accel": 0.304,
+      "time_s": 32.42,
+      "watchdog_events": 0,
+      "blind_m": 0.0,
+      "mean_cmd_delay_s": 0.0,
+      "max_steer_rate": 12.177
+    },
+    "sitl_nominal": {
+      "final_x": 141.259,
+      "final_y": 2.101,
+      "reached": true,
+      "stopped": true,
+      "max_crosstrack_m": 0.195,
+      "max_lat_accel": 0.395,
+      "time_s": 32.48,
+      "watchdog_events": 0,
+      "blind_m": 0.0,
+      "mean_cmd_delay_s": 0.12,
+      "max_steer_rate": 0.6
+    },
+    "sitl_degraded_unmitigated": {
+      "final_x": 140.725,
+      "final_y": 3.336,
+      "reached": true,
+      "stopped": true,
+      "max_crosstrack_m": 6.377,
+      "max_lat_accel": 3.594,
+      "time_s": 38.8,
+      "watchdog_events": 0,
+      "blind_m": 1.4,
+      "mean_cmd_delay_s": 0.36,
+      "max_steer_rate": 0.6
+    },
+    "sitl_degraded_mitigated": {
+      "final_x": 140.203,
+      "final_y": 1.992,
+      "reached": true,
+      "stopped": true,
+      "max_crosstrack_m": 0.295,
+      "max_lat_accel": 0.576,
+      "time_s": 37.02,
+      "watchdog_events": 2,
+      "blind_m": 1.18,
+      "mean_cmd_delay_s": 0.36,
+      "max_steer_rate": 0.6
+    },
+    "sitl_linkloss_unmitigated": {
+      "final_x": 141.253,
+      "final_y": 2.094,
+      "reached": true,
+      "stopped": true,
+      "max_crosstrack_m": 0.829,
+      "max_lat_accel": 2.333,
+      "time_s": 32.5,
+      "watchdog_events": 0,
+      "blind_m": 12.7,
+      "mean_cmd_delay_s": 0.12,
+      "max_steer_rate": 0.6
+    },
+    "sitl_linkloss_mitigated": {
+      "final_x": 140.826,
+      "final_y": 2.069,
+      "reached": true,
+      "stopped": true,
+      "max_crosstrack_m": 0.33,
+      "max_lat_accel": 0.353,
+      "time_s": 41.38,
+      "watchdog_events": 1,
+      "blind_m": 5.1,
+      "mean_cmd_delay_s": 0.12,
+      "max_steer_rate": 0.6
+    }
+  },
+  "checker_recount": {
+    "ideal_direct": {
+      "ct": 0.218,
+      "blind_m": 0,
+      "steer_rate": 0.14
+    },
+    "sitl_nominal": {
+      "ct": 0.195,
+      "blind_m": 0,
+      "steer_rate": 0.6
+    },
+    "sitl_degraded_unmitigated": {
+      "ct": 6.373,
+      "blind_m": 1.0,
+      "steer_rate": 0.6
+    },
+    "sitl_degraded_mitigated": {
+      "ct": 0.295,
+      "blind_m": 0.84,
+      "steer_rate": 0.583
+    },
+    "sitl_linkloss_unmitigated": {
+      "ct": 0.828,
+      "blind_m": 12.5,
+      "steer_rate": 0.6
+    },
+    "sitl_linkloss_mitigated": {
+      "ct": 0.33,
+      "blind_m": 5.1,
+      "steer_rate": 0.6
+    }
+  },
+  "bars": {
+    "ideal_reaches_stops_ct_lt_1m": true,
+    "sitl_nominal_reaches_stops_ct_lt_1p5m": true,
+    "cmd_delay_measured_in_loop": true,
+    "actuator_rate_respected_sitl": true,
+    "degraded_unmitigated_ct_gt_3x_nominal": true,
+    "degraded_mitigated_recovers": true,
+    "linkloss_mitigated_blind_lt_unmitigated": true,
+    "linkloss_watchdog_stops_and_resumes": true,
+    "checker_recount_ok": true
+  },
+  "checker_pass": true,
+  "prediction_pass": true,
+  "fence": "synthetic SITL, chosen impairments, no hardware/HIL claim"
+}
