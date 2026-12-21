@@ -1,0 +1,108 @@
+{
+  "target_seat": "3050",
+  "suite": "regression14",
+  "cases": [
+    {
+      "case": "latency",
+      "pass": true,
+      "detail": "{'checker_all_ok': True} file=latency-results.json",
+      "seconds": 0.685,
+      "tail": ""
+    },
+    {
+      "case": "dynamic-actor",
+      "pass": true,
+      "detail": "structural file=dynamic-results.json",
+      "seconds": 0.135,
+      "tail": ""
+    },
+    {
+      "case": "localization",
+      "pass": true,
+      "detail": "structural file=offset-results.json",
+      "seconds": 0.077,
+      "tail": ""
+    },
+    {
+      "case": "safety-buffer",
+      "pass": true,
+      "detail": "{'checker_pass': True} file=safety-buffer-results.json",
+      "seconds": 0.165,
+      "tail": ""
+    },
+    {
+      "case": "gps-loss",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=gps-loss-results.json",
+      "seconds": 0.21,
+      "tail": ""
+    },
+    {
+      "case": "gps-ekf",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=gps-ekf-results.json",
+      "seconds": 0.212,
+      "tail": ""
+    },
+    {
+      "case": "cellular-sensor",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=cellular-sensor-results.json",
+      "seconds": 0.201,
+      "tail": ""
+    },
+    {
+      "case": "traction-load-trailer",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=traction-load-trailer-results.json",
+      "seconds": 0.071,
+      "tail": ""
+    },
+    {
+      "case": "weather-light-snow-edge",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=weather-light-snow-edge-results.json",
+      "seconds": 0.426,
+      "tail": ""
+    },
+    {
+      "case": "stale-map",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=stale-map-results.json",
+      "seconds": 0.387,
+      "tail": ""
+    },
+    {
+      "case": "cpp-astar",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=cpp-astar-results.json",
+      "seconds": 1.724,
+      "tail": ""
+    },
+    {
+      "case": "prediction-module",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=prediction-results.json",
+      "seconds": 0.551,
+      "tail": ""
+    },
+    {
+      "case": "onboard-crawl",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=onboard-crawl-results.json",
+      "seconds": 0.243,
+      "tail": ""
+    },
+    {
+      "case": "mixed-hazard",
+      "pass": true,
+      "detail": "{'prediction_pass': True, 'checker_pass': True} file=mixed-hazard-results.json",
+      "seconds": 0.641,
+      "tail": ""
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "prediction_pass": true,
+  "checker_pass": true
+}
