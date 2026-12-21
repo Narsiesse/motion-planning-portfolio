@@ -1,0 +1,154 @@
+{
+  "target_seat": "3050",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "model_total_m": 9987.4,
+  "length_sum_m": 9987.4,
+  "chain": [
+    {
+      "from": "yard-a-gate",
+      "kind": "yard",
+      "length_m": 787.4,
+      "length_source": "model remainder 9987.4 - 2x4600; aggregate of yard stages, sub-stage partition not exported here",
+      "stage": "yard-stages-aggregate",
+      "to": "yard-a-gate-exit"
+    },
+    {
+      "from": "yard-a-gate-exit",
+      "kind": "road",
+      "length_m": 4600.0,
+      "length_source": "model estimate, labelled estimate; measured gate-stop legs 5000-5100 m, estimate is low",
+      "stage": "road-leg-out",
+      "to": "yard-b-gate"
+    },
+    {
+      "from": "yard-b-gate",
+      "kind": "road",
+      "length_m": 4600.0,
+      "length_source": "model estimate, labelled estimate; symmetry not claimed from equal displays",
+      "stage": "road-leg-return",
+      "to": "yard-a-gate"
+    }
+  ],
+  "handoffs": [
+    {
+      "from_stage": "yard-stages-aggregate",
+      "to_stage": "road-leg-out",
+      "node": "yard-a-gate-exit",
+      "next_from": "yard-a-gate-exit",
+      "ok": true
+    },
+    {
+      "from_stage": "road-leg-out",
+      "to_stage": "road-leg-return",
+      "node": "yard-b-gate",
+      "next_from": "yard-b-gate",
+      "ok": true
+    },
+    {
+      "from_stage": "road-leg-return",
+      "to_stage": "yard-stages-aggregate",
+      "node": "yard-a-gate",
+      "next_from": "yard-a-gate",
+      "ok": true
+    }
+  ],
+  "loop_closed": true,
+  "claim_gate": {
+    "boundaries_pinned_to_model_stages": false,
+    "checker_rerun_on_replaced_leg": false,
+    "leg_length_resolution_matches_total": false,
+    "new_claim_allowed": false,
+    "overlap_m_known": false
+  },
+  "fence": "9987.4 m is the checker-graded model as built: 787.4 m yard stages + 2 x 4600 m road-leg estimate. Measured gate-stop road legs (5000-5100 m) show the 4600 m estimate is low; arithmetic re-chain range 10887.4-10987.4 m before overlap subtraction is NOT a new claim. True total = 787.4 + legA + legB - overlap_m, overlap unknown >= 0, boundaries not pinned, leg resolution 0.1 km vs total 0.1 m. No new loop total until boundaries pinned, overlap quantified, finer leg derived, checker re-run.",
+  "queries": {
+    "gate_to_stop": {
+      "start": [
+        10,
+        35
+      ],
+      "goal": [
+        63,
+        35
+      ],
+      "path_cells": 54,
+      "cost": 530,
+      "expanded": 54,
+      "checker_ok": true,
+      "first_query_ms": 0.336,
+      "steady_median_ms": 0.283,
+      "steady_p95_ms": 0.293,
+      "steady_max_ms": 0.352,
+      "first_over_steady_ratio": 1.19
+    },
+    "gate_to_b7": {
+      "start": [
+        10,
+        35
+      ],
+      "goal": [
+        63,
+        1
+      ],
+      "path_cells": 55,
+      "cost": 672,
+      "expanded": 748,
+      "checker_ok": true,
+      "first_query_ms": 3.945,
+      "steady_median_ms": 3.442,
+      "steady_p95_ms": 3.631,
+      "steady_max_ms": 3.788,
+      "first_over_steady_ratio": 1.15
+    },
+    "gate_to_east_lane": {
+      "start": [
+        10,
+        35
+      ],
+      "goal": [
+        200,
+        35
+      ],
+      "path_cells": 191,
+      "cost": 1900,
+      "expanded": 191,
+      "checker_ok": true,
+      "first_query_ms": 1.389,
+      "steady_median_ms": 1.033,
+      "steady_p95_ms": 1.077,
+      "steady_max_ms": 1.342,
+      "first_over_steady_ratio": 1.34
+    },
+    "b7_to_gate_return": {
+      "start": [
+        63,
+        1
+      ],
+      "goal": [
+        10,
+        35
+      ],
+      "path_cells": 55,
+      "cost": 672,
+      "expanded": 715,
+      "checker_ok": true,
+      "first_query_ms": 4.086,
+      "steady_median_ms": 3.694,
+      "steady_p95_ms": 3.764,
+      "steady_max_ms": 4.078,
+      "first_over_steady_ratio": 1.11
+    }
+  },
+  "bars": {
+    "length_sum_9987p4": true,
+    "handoffs_closed_zero_breaks": true,
+    "claim_gate_blocked_no_new_total": true,
+    "all_query_paths_checker_ok": true,
+    "first_query_lt_50ms_each": true,
+    "steady_median_lt_10ms_each": true
+  },
+  "checker_reasons": [],
+  "prediction_pass": true,
+  "checker_pass": true
+}
