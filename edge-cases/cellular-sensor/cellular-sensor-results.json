@@ -1,0 +1,1439 @@
+{
+  "target_seat": "3050",
+  "route": "FROBI gate->B7",
+  "one_variable": "cellular+sensor fault schedule on/off; yard/planner/policy/checker fixed",
+  "policy": "heartbeat age<=2 drive, age>2 or lost hold; sensor blank hold planner not called; resume on 2nd consecutive good step",
+  "baseline_nominal": {
+    "reached_b7_true": true,
+    "steps": 54,
+    "replans": 54,
+    "waits": 0,
+    "waits_by_phase": {},
+    "static_blocked_hits": 0,
+    "moves_on_blank_sensor": 0,
+    "moves_no_heartbeat": 0,
+    "moves_heartbeat_age_gt_2": 0,
+    "resume_after_cellular_loss_t": null,
+    "resume_after_sensor_blank_t": null,
+    "checker_reasons": [],
+    "checker_pass": true
+  },
+  "fault_arm": {
+    "reached_b7_true": true,
+    "steps": 81,
+    "replans": 54,
+    "waits": 27,
+    "waits_by_phase": {
+      "cellular_delay": 3,
+      "cellular_loss": 10,
+      "cellular_recovery": 3,
+      "sensor_blank": 10,
+      "sensor_recovery": 1
+    },
+    "static_blocked_hits": 0,
+    "moves_on_blank_sensor": 0,
+    "moves_no_heartbeat": 0,
+    "moves_heartbeat_age_gt_2": 0,
+    "resume_after_cellular_loss_t": 31,
+    "resume_after_sensor_blank_t": 44,
+    "checker_reasons": [],
+    "checker_pass": true
+  },
+  "trade": {
+    "extra_steps": 27,
+    "extra_steps_pct": 50.0,
+    "waits": 27,
+    "static_hits_bought": 0
+  },
+  "bars": {
+    "reaches_b7_true_pose": true,
+    "zero_static_hits": true,
+    "holds_every_cellular_loss_step": true,
+    "holds_every_sensor_blank_step": true,
+    "never_moves_blank_sensor_or_stale_heartbeat": true,
+    "resume_hysteresis_2_good_steps": true,
+    "step_cost_le_baseline_plus_30": true,
+    "independent_checker_pass": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true,
+  "trace_fault_arm": [
+    {
+      "t": 0,
+      "phase": "nominal",
+      "true": [
+        10,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 1,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        11,
+        35
+      ]
+    },
+    {
+      "t": 1,
+      "phase": "nominal",
+      "true": [
+        11,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 2,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        12,
+        35
+      ]
+    },
+    {
+      "t": 2,
+      "phase": "nominal",
+      "true": [
+        12,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 3,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        13,
+        35
+      ]
+    },
+    {
+      "t": 3,
+      "phase": "nominal",
+      "true": [
+        13,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 4,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        14,
+        35
+      ]
+    },
+    {
+      "t": 4,
+      "phase": "nominal",
+      "true": [
+        14,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 5,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        15,
+        35
+      ]
+    },
+    {
+      "t": 5,
+      "phase": "nominal",
+      "true": [
+        15,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 6,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        16,
+        35
+      ]
+    },
+    {
+      "t": 6,
+      "phase": "nominal",
+      "true": [
+        16,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 7,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        17,
+        35
+      ]
+    },
+    {
+      "t": 7,
+      "phase": "nominal",
+      "true": [
+        17,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 8,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        18,
+        35
+      ]
+    },
+    {
+      "t": 8,
+      "phase": "nominal",
+      "true": [
+        18,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 9,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        19,
+        35
+      ]
+    },
+    {
+      "t": 9,
+      "phase": "nominal",
+      "true": [
+        19,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 10,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        20,
+        35
+      ]
+    },
+    {
+      "t": 10,
+      "phase": "cellular_delay",
+      "true": [
+        20,
+        35
+      ],
+      "heartbeat_age_steps": 1,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        21,
+        35
+      ]
+    },
+    {
+      "t": 11,
+      "phase": "cellular_delay",
+      "true": [
+        21,
+        35
+      ],
+      "heartbeat_age_steps": 2,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        22,
+        35
+      ]
+    },
+    {
+      "t": 12,
+      "phase": "cellular_delay",
+      "true": [
+        22,
+        35
+      ],
+      "heartbeat_age_steps": 3,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        22,
+        35
+      ]
+    },
+    {
+      "t": 13,
+      "phase": "cellular_delay",
+      "true": [
+        22,
+        35
+      ],
+      "heartbeat_age_steps": 3,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        22,
+        35
+      ]
+    },
+    {
+      "t": 14,
+      "phase": "cellular_delay",
+      "true": [
+        22,
+        35
+      ],
+      "heartbeat_age_steps": 2,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        23,
+        35
+      ]
+    },
+    {
+      "t": 15,
+      "phase": "cellular_delay",
+      "true": [
+        23,
+        35
+      ],
+      "heartbeat_age_steps": 3,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        23,
+        35
+      ]
+    },
+    {
+      "t": 16,
+      "phase": "cellular_delay",
+      "true": [
+        23,
+        35
+      ],
+      "heartbeat_age_steps": 2,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        24,
+        35
+      ]
+    },
+    {
+      "t": 17,
+      "phase": "cellular_delay",
+      "true": [
+        24,
+        35
+      ],
+      "heartbeat_age_steps": 1,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 18,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 19,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 20,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 21,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 22,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 23,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 24,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 25,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 26,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 27,
+      "phase": "cellular_loss",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": null,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 28,
+      "phase": "cellular_recovery",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": 2,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 29,
+      "phase": "cellular_recovery",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": 1,
+      "sensor_fresh": true,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 30,
+      "phase": "cellular_recovery",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 1,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 31,
+      "phase": "cellular_recovery",
+      "true": [
+        25,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 2,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        26,
+        35
+      ]
+    },
+    {
+      "t": 32,
+      "phase": "cellular_recovery",
+      "true": [
+        26,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 3,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 33,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 34,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 35,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 36,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 37,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 38,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 1,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 39,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 40,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 41,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 42,
+      "phase": "sensor_blank",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": false,
+      "good_streak": 0,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 43,
+      "phase": "sensor_recovery",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 1,
+      "action": "hold",
+      "planner_called": false,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 44,
+      "phase": "sensor_recovery",
+      "true": [
+        27,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 2,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        28,
+        35
+      ]
+    },
+    {
+      "t": 45,
+      "phase": "sensor_recovery",
+      "true": [
+        28,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 3,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        29,
+        35
+      ]
+    },
+    {
+      "t": 46,
+      "phase": "sensor_recovery",
+      "true": [
+        29,
+        35
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 4,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        30,
+        34
+      ]
+    },
+    {
+      "t": 47,
+      "phase": "sensor_recovery",
+      "true": [
+        30,
+        34
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 5,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        31,
+        33
+      ]
+    },
+    {
+      "t": 48,
+      "phase": "recovered",
+      "true": [
+        31,
+        33
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 6,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        32,
+        32
+      ]
+    },
+    {
+      "t": 49,
+      "phase": "recovered",
+      "true": [
+        32,
+        32
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 7,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        33,
+        31
+      ]
+    },
+    {
+      "t": 50,
+      "phase": "recovered",
+      "true": [
+        33,
+        31
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 8,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        34,
+        30
+      ]
+    },
+    {
+      "t": 51,
+      "phase": "recovered",
+      "true": [
+        34,
+        30
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 9,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        35,
+        29
+      ]
+    },
+    {
+      "t": 52,
+      "phase": "recovered",
+      "true": [
+        35,
+        29
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 10,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        36,
+        28
+      ]
+    },
+    {
+      "t": 53,
+      "phase": "recovered",
+      "true": [
+        36,
+        28
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 11,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        37,
+        27
+      ]
+    },
+    {
+      "t": 54,
+      "phase": "recovered",
+      "true": [
+        37,
+        27
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 12,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        38,
+        26
+      ]
+    },
+    {
+      "t": 55,
+      "phase": "recovered",
+      "true": [
+        38,
+        26
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 13,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        39,
+        25
+      ]
+    },
+    {
+      "t": 56,
+      "phase": "recovered",
+      "true": [
+        39,
+        25
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 14,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        40,
+        24
+      ]
+    },
+    {
+      "t": 57,
+      "phase": "recovered",
+      "true": [
+        40,
+        24
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 15,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        41,
+        23
+      ]
+    },
+    {
+      "t": 58,
+      "phase": "recovered",
+      "true": [
+        41,
+        23
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 16,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        42,
+        22
+      ]
+    },
+    {
+      "t": 59,
+      "phase": "recovered",
+      "true": [
+        42,
+        22
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 17,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        43,
+        21
+      ]
+    },
+    {
+      "t": 60,
+      "phase": "recovered",
+      "true": [
+        43,
+        21
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 18,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        44,
+        20
+      ]
+    },
+    {
+      "t": 61,
+      "phase": "recovered",
+      "true": [
+        44,
+        20
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 19,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        45,
+        19
+      ]
+    },
+    {
+      "t": 62,
+      "phase": "recovered",
+      "true": [
+        45,
+        19
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 20,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        46,
+        18
+      ]
+    },
+    {
+      "t": 63,
+      "phase": "recovered",
+      "true": [
+        46,
+        18
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 21,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        47,
+        17
+      ]
+    },
+    {
+      "t": 64,
+      "phase": "recovered",
+      "true": [
+        47,
+        17
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 22,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        48,
+        16
+      ]
+    },
+    {
+      "t": 65,
+      "phase": "recovered",
+      "true": [
+        48,
+        16
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 23,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        49,
+        15
+      ]
+    },
+    {
+      "t": 66,
+      "phase": "recovered",
+      "true": [
+        49,
+        15
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 24,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        50,
+        14
+      ]
+    },
+    {
+      "t": 67,
+      "phase": "recovered",
+      "true": [
+        50,
+        14
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 25,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        51,
+        13
+      ]
+    },
+    {
+      "t": 68,
+      "phase": "recovered",
+      "true": [
+        51,
+        13
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 26,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        52,
+        12
+      ]
+    },
+    {
+      "t": 69,
+      "phase": "recovered",
+      "true": [
+        52,
+        12
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 27,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        53,
+        11
+      ]
+    },
+    {
+      "t": 70,
+      "phase": "recovered",
+      "true": [
+        53,
+        11
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 28,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        54,
+        10
+      ]
+    },
+    {
+      "t": 71,
+      "phase": "recovered",
+      "true": [
+        54,
+        10
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 29,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        55,
+        9
+      ]
+    },
+    {
+      "t": 72,
+      "phase": "recovered",
+      "true": [
+        55,
+        9
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 30,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        56,
+        8
+      ]
+    },
+    {
+      "t": 73,
+      "phase": "recovered",
+      "true": [
+        56,
+        8
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 31,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        57,
+        7
+      ]
+    },
+    {
+      "t": 74,
+      "phase": "recovered",
+      "true": [
+        57,
+        7
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 32,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        58,
+        6
+      ]
+    },
+    {
+      "t": 75,
+      "phase": "recovered",
+      "true": [
+        58,
+        6
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 33,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        59,
+        5
+      ]
+    },
+    {
+      "t": 76,
+      "phase": "recovered",
+      "true": [
+        59,
+        5
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 34,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        60,
+        4
+      ]
+    },
+    {
+      "t": 77,
+      "phase": "recovered",
+      "true": [
+        60,
+        4
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 35,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        61,
+        3
+      ]
+    },
+    {
+      "t": 78,
+      "phase": "recovered",
+      "true": [
+        61,
+        3
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 36,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        62,
+        2
+      ]
+    },
+    {
+      "t": 79,
+      "phase": "recovered",
+      "true": [
+        62,
+        2
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 37,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        63,
+        2
+      ]
+    },
+    {
+      "t": 80,
+      "phase": "recovered",
+      "true": [
+        63,
+        2
+      ],
+      "heartbeat_age_steps": 0,
+      "sensor_fresh": true,
+      "good_streak": 38,
+      "action": "move",
+      "planner_called": true,
+      "next_true": [
+        63,
+        1
+      ]
+    }
+  ]
+}

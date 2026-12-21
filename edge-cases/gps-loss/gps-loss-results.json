@@ -1,0 +1,1809 @@
+{
+  "target_seat": "3050",
+  "route": "FROBI gate->B7",
+  "one_variable": "GPS fault schedule on/off; yard/planner/policy/checker fixed",
+  "true_pose": "checker only; planner receives believed pose only",
+  "baseline_nominal": {
+    "reached_b7_true": true,
+    "steps": 54,
+    "replans": 54,
+    "waits": 0,
+    "waits_by_phase": {},
+    "static_blocked_hits": 0,
+    "max_error_moving_m": 0.0,
+    "max_error_held_m": null,
+    "resume_t": null,
+    "resume_error_m": null,
+    "checker_reasons": [],
+    "checker_pass": true
+  },
+  "fault_arm": {
+    "reached_b7_true": true,
+    "steps": 77,
+    "replans": 55,
+    "waits": 22,
+    "waits_by_phase": {
+      "stale": 9,
+      "loss": 10,
+      "recovery": 3
+    },
+    "static_blocked_hits": 0,
+    "max_error_moving_m": 1.414,
+    "max_error_held_m": 2.236,
+    "resume_t": 43,
+    "resume_error_m": 0.2,
+    "checker_reasons": [],
+    "checker_pass": true
+  },
+  "trade": {
+    "extra_steps": 23,
+    "extra_steps_pct": 42.6,
+    "waits": 22,
+    "static_hits_bought": 0
+  },
+  "bars": {
+    "reaches_b7_true_pose": true,
+    "zero_static_hits": true,
+    "holds_every_loss_step": true,
+    "max_error_while_moving_le_1p5m": true,
+    "resume_error_le_0p30m": true,
+    "step_cost_le_baseline_plus_30": true,
+    "independent_checker_pass": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true,
+  "trace_fault_arm": [
+    {
+      "t": 0,
+      "phase": "nominal",
+      "true": [
+        10,
+        35
+      ],
+      "believed": [
+        10.0,
+        35.0
+      ],
+      "planner_cell": [
+        10,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        11,
+        35
+      ]
+    },
+    {
+      "t": 1,
+      "phase": "nominal",
+      "true": [
+        11,
+        35
+      ],
+      "believed": [
+        11.0,
+        35.0
+      ],
+      "planner_cell": [
+        11,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        12,
+        35
+      ]
+    },
+    {
+      "t": 2,
+      "phase": "nominal",
+      "true": [
+        12,
+        35
+      ],
+      "believed": [
+        12.0,
+        35.0
+      ],
+      "planner_cell": [
+        12,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        13,
+        35
+      ]
+    },
+    {
+      "t": 3,
+      "phase": "nominal",
+      "true": [
+        13,
+        35
+      ],
+      "believed": [
+        13.0,
+        35.0
+      ],
+      "planner_cell": [
+        13,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        14,
+        35
+      ]
+    },
+    {
+      "t": 4,
+      "phase": "nominal",
+      "true": [
+        14,
+        35
+      ],
+      "believed": [
+        14.0,
+        35.0
+      ],
+      "planner_cell": [
+        14,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        15,
+        35
+      ]
+    },
+    {
+      "t": 5,
+      "phase": "nominal",
+      "true": [
+        15,
+        35
+      ],
+      "believed": [
+        15.0,
+        35.0
+      ],
+      "planner_cell": [
+        15,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        16,
+        35
+      ]
+    },
+    {
+      "t": 6,
+      "phase": "nominal",
+      "true": [
+        16,
+        35
+      ],
+      "believed": [
+        16.0,
+        35.0
+      ],
+      "planner_cell": [
+        16,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        17,
+        35
+      ]
+    },
+    {
+      "t": 7,
+      "phase": "nominal",
+      "true": [
+        17,
+        35
+      ],
+      "believed": [
+        17.0,
+        35.0
+      ],
+      "planner_cell": [
+        17,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        18,
+        35
+      ]
+    },
+    {
+      "t": 8,
+      "phase": "nominal",
+      "true": [
+        18,
+        35
+      ],
+      "believed": [
+        18.0,
+        35.0
+      ],
+      "planner_cell": [
+        18,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        19,
+        35
+      ]
+    },
+    {
+      "t": 9,
+      "phase": "nominal",
+      "true": [
+        19,
+        35
+      ],
+      "believed": [
+        19.0,
+        35.0
+      ],
+      "planner_cell": [
+        19,
+        35
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        20,
+        35
+      ]
+    },
+    {
+      "t": 10,
+      "phase": "drift",
+      "true": [
+        20,
+        35
+      ],
+      "believed": [
+        20.0,
+        34.9
+      ],
+      "planner_cell": [
+        20,
+        35
+      ],
+      "sigma_m": 0.1,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.1,
+      "next_true": [
+        21,
+        35
+      ]
+    },
+    {
+      "t": 11,
+      "phase": "drift",
+      "true": [
+        21,
+        35
+      ],
+      "believed": [
+        21.0,
+        34.8
+      ],
+      "planner_cell": [
+        21,
+        35
+      ],
+      "sigma_m": 0.2,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.2,
+      "next_true": [
+        22,
+        35
+      ]
+    },
+    {
+      "t": 12,
+      "phase": "drift",
+      "true": [
+        22,
+        35
+      ],
+      "believed": [
+        22.0,
+        34.7
+      ],
+      "planner_cell": [
+        22,
+        35
+      ],
+      "sigma_m": 0.3,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.3,
+      "next_true": [
+        23,
+        35
+      ]
+    },
+    {
+      "t": 13,
+      "phase": "drift",
+      "true": [
+        23,
+        35
+      ],
+      "believed": [
+        23.0,
+        34.6
+      ],
+      "planner_cell": [
+        23,
+        35
+      ],
+      "sigma_m": 0.4,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.4,
+      "next_true": [
+        24,
+        35
+      ]
+    },
+    {
+      "t": 14,
+      "phase": "drift",
+      "true": [
+        24,
+        35
+      ],
+      "believed": [
+        24.0,
+        34.5
+      ],
+      "planner_cell": [
+        24,
+        34
+      ],
+      "sigma_m": 0.5,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.5,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 15,
+      "phase": "drift",
+      "true": [
+        25,
+        35
+      ],
+      "believed": [
+        25.0,
+        34.4
+      ],
+      "planner_cell": [
+        25,
+        34
+      ],
+      "sigma_m": 0.6,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.6,
+      "next_true": [
+        26,
+        35
+      ]
+    },
+    {
+      "t": 16,
+      "phase": "drift",
+      "true": [
+        26,
+        35
+      ],
+      "believed": [
+        26.0,
+        34.3
+      ],
+      "planner_cell": [
+        26,
+        34
+      ],
+      "sigma_m": 0.7,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.7,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 17,
+      "phase": "drift",
+      "true": [
+        27,
+        35
+      ],
+      "believed": [
+        27.0,
+        34.2
+      ],
+      "planner_cell": [
+        27,
+        34
+      ],
+      "sigma_m": 0.8,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.8,
+      "next_true": [
+        28,
+        35
+      ]
+    },
+    {
+      "t": 18,
+      "phase": "drift",
+      "true": [
+        28,
+        35
+      ],
+      "believed": [
+        28.0,
+        34.1
+      ],
+      "planner_cell": [
+        28,
+        34
+      ],
+      "sigma_m": 0.9,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.9,
+      "next_true": [
+        29,
+        35
+      ]
+    },
+    {
+      "t": 19,
+      "phase": "drift",
+      "true": [
+        29,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": [
+        29,
+        34
+      ],
+      "sigma_m": 1.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 1.0,
+      "next_true": [
+        30,
+        35
+      ]
+    },
+    {
+      "t": 20,
+      "phase": "stale",
+      "true": [
+        30,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": [
+        29,
+        34
+      ],
+      "sigma_m": 1.1,
+      "fix_age_steps": 1,
+      "action": "move",
+      "error_m": 1.414,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 21,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.2,
+      "fix_age_steps": 2,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 22,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.3,
+      "fix_age_steps": 3,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 23,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.4,
+      "fix_age_steps": 4,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 24,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.5,
+      "fix_age_steps": 5,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 25,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.6,
+      "fix_age_steps": 6,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 26,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.7,
+      "fix_age_steps": 7,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 27,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.8,
+      "fix_age_steps": 8,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 28,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 1.9,
+      "fix_age_steps": 9,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 29,
+      "phase": "stale",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        29.0,
+        34.0
+      ],
+      "planner_cell": null,
+      "sigma_m": 2.0,
+      "fix_age_steps": 10,
+      "action": "hold",
+      "error_m": 2.236,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 30,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 1,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 31,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 2,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 32,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 3,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 33,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 4,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 34,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 5,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 35,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 6,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 36,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 7,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 37,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 8,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 38,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 9,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 39,
+      "phase": "loss",
+      "true": [
+        31,
+        35
+      ],
+      "believed": null,
+      "planner_cell": null,
+      "sigma_m": null,
+      "fix_age_steps": 10,
+      "action": "hold",
+      "error_m": null,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 40,
+      "phase": "recovery",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        31.0,
+        34.2
+      ],
+      "planner_cell": null,
+      "sigma_m": 0.8,
+      "fix_age_steps": 0,
+      "action": "hold",
+      "error_m": 0.8,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 41,
+      "phase": "recovery",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        31.0,
+        34.4
+      ],
+      "planner_cell": null,
+      "sigma_m": 0.6,
+      "fix_age_steps": 0,
+      "action": "hold",
+      "error_m": 0.6,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 42,
+      "phase": "recovery",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        31.0,
+        34.6
+      ],
+      "planner_cell": null,
+      "sigma_m": 0.4,
+      "fix_age_steps": 0,
+      "action": "hold",
+      "error_m": 0.4,
+      "next_true": [
+        31,
+        35
+      ]
+    },
+    {
+      "t": 43,
+      "phase": "recovery",
+      "true": [
+        31,
+        35
+      ],
+      "believed": [
+        31.0,
+        34.8
+      ],
+      "planner_cell": [
+        31,
+        35
+      ],
+      "sigma_m": 0.2,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.2,
+      "next_true": [
+        32,
+        34
+      ]
+    },
+    {
+      "t": 44,
+      "phase": "recovery",
+      "true": [
+        32,
+        34
+      ],
+      "believed": [
+        32.0,
+        34.0
+      ],
+      "planner_cell": [
+        32,
+        34
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        33,
+        33
+      ]
+    },
+    {
+      "t": 45,
+      "phase": "recovered",
+      "true": [
+        33,
+        33
+      ],
+      "believed": [
+        33.0,
+        33.0
+      ],
+      "planner_cell": [
+        33,
+        33
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        34,
+        32
+      ]
+    },
+    {
+      "t": 46,
+      "phase": "recovered",
+      "true": [
+        34,
+        32
+      ],
+      "believed": [
+        34.0,
+        32.0
+      ],
+      "planner_cell": [
+        34,
+        32
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        35,
+        31
+      ]
+    },
+    {
+      "t": 47,
+      "phase": "recovered",
+      "true": [
+        35,
+        31
+      ],
+      "believed": [
+        35.0,
+        31.0
+      ],
+      "planner_cell": [
+        35,
+        31
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        36,
+        30
+      ]
+    },
+    {
+      "t": 48,
+      "phase": "recovered",
+      "true": [
+        36,
+        30
+      ],
+      "believed": [
+        36.0,
+        30.0
+      ],
+      "planner_cell": [
+        36,
+        30
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        37,
+        29
+      ]
+    },
+    {
+      "t": 49,
+      "phase": "recovered",
+      "true": [
+        37,
+        29
+      ],
+      "believed": [
+        37.0,
+        29.0
+      ],
+      "planner_cell": [
+        37,
+        29
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        38,
+        28
+      ]
+    },
+    {
+      "t": 50,
+      "phase": "recovered",
+      "true": [
+        38,
+        28
+      ],
+      "believed": [
+        38.0,
+        28.0
+      ],
+      "planner_cell": [
+        38,
+        28
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        39,
+        27
+      ]
+    },
+    {
+      "t": 51,
+      "phase": "recovered",
+      "true": [
+        39,
+        27
+      ],
+      "believed": [
+        39.0,
+        27.0
+      ],
+      "planner_cell": [
+        39,
+        27
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        40,
+        26
+      ]
+    },
+    {
+      "t": 52,
+      "phase": "recovered",
+      "true": [
+        40,
+        26
+      ],
+      "believed": [
+        40.0,
+        26.0
+      ],
+      "planner_cell": [
+        40,
+        26
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        41,
+        25
+      ]
+    },
+    {
+      "t": 53,
+      "phase": "recovered",
+      "true": [
+        41,
+        25
+      ],
+      "believed": [
+        41.0,
+        25.0
+      ],
+      "planner_cell": [
+        41,
+        25
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        42,
+        24
+      ]
+    },
+    {
+      "t": 54,
+      "phase": "recovered",
+      "true": [
+        42,
+        24
+      ],
+      "believed": [
+        42.0,
+        24.0
+      ],
+      "planner_cell": [
+        42,
+        24
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        43,
+        23
+      ]
+    },
+    {
+      "t": 55,
+      "phase": "recovered",
+      "true": [
+        43,
+        23
+      ],
+      "believed": [
+        43.0,
+        23.0
+      ],
+      "planner_cell": [
+        43,
+        23
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        44,
+        22
+      ]
+    },
+    {
+      "t": 56,
+      "phase": "recovered",
+      "true": [
+        44,
+        22
+      ],
+      "believed": [
+        44.0,
+        22.0
+      ],
+      "planner_cell": [
+        44,
+        22
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        45,
+        21
+      ]
+    },
+    {
+      "t": 57,
+      "phase": "recovered",
+      "true": [
+        45,
+        21
+      ],
+      "believed": [
+        45.0,
+        21.0
+      ],
+      "planner_cell": [
+        45,
+        21
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        46,
+        20
+      ]
+    },
+    {
+      "t": 58,
+      "phase": "recovered",
+      "true": [
+        46,
+        20
+      ],
+      "believed": [
+        46.0,
+        20.0
+      ],
+      "planner_cell": [
+        46,
+        20
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        47,
+        19
+      ]
+    },
+    {
+      "t": 59,
+      "phase": "recovered",
+      "true": [
+        47,
+        19
+      ],
+      "believed": [
+        47.0,
+        19.0
+      ],
+      "planner_cell": [
+        47,
+        19
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        48,
+        18
+      ]
+    },
+    {
+      "t": 60,
+      "phase": "recovered",
+      "true": [
+        48,
+        18
+      ],
+      "believed": [
+        48.0,
+        18.0
+      ],
+      "planner_cell": [
+        48,
+        18
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        49,
+        17
+      ]
+    },
+    {
+      "t": 61,
+      "phase": "recovered",
+      "true": [
+        49,
+        17
+      ],
+      "believed": [
+        49.0,
+        17.0
+      ],
+      "planner_cell": [
+        49,
+        17
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        50,
+        16
+      ]
+    },
+    {
+      "t": 62,
+      "phase": "recovered",
+      "true": [
+        50,
+        16
+      ],
+      "believed": [
+        50.0,
+        16.0
+      ],
+      "planner_cell": [
+        50,
+        16
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        51,
+        15
+      ]
+    },
+    {
+      "t": 63,
+      "phase": "recovered",
+      "true": [
+        51,
+        15
+      ],
+      "believed": [
+        51.0,
+        15.0
+      ],
+      "planner_cell": [
+        51,
+        15
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        52,
+        14
+      ]
+    },
+    {
+      "t": 64,
+      "phase": "recovered",
+      "true": [
+        52,
+        14
+      ],
+      "believed": [
+        52.0,
+        14.0
+      ],
+      "planner_cell": [
+        52,
+        14
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        53,
+        13
+      ]
+    },
+    {
+      "t": 65,
+      "phase": "recovered",
+      "true": [
+        53,
+        13
+      ],
+      "believed": [
+        53.0,
+        13.0
+      ],
+      "planner_cell": [
+        53,
+        13
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        54,
+        12
+      ]
+    },
+    {
+      "t": 66,
+      "phase": "recovered",
+      "true": [
+        54,
+        12
+      ],
+      "believed": [
+        54.0,
+        12.0
+      ],
+      "planner_cell": [
+        54,
+        12
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        55,
+        11
+      ]
+    },
+    {
+      "t": 67,
+      "phase": "recovered",
+      "true": [
+        55,
+        11
+      ],
+      "believed": [
+        55.0,
+        11.0
+      ],
+      "planner_cell": [
+        55,
+        11
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        56,
+        10
+      ]
+    },
+    {
+      "t": 68,
+      "phase": "recovered",
+      "true": [
+        56,
+        10
+      ],
+      "believed": [
+        56.0,
+        10.0
+      ],
+      "planner_cell": [
+        56,
+        10
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        57,
+        9
+      ]
+    },
+    {
+      "t": 69,
+      "phase": "recovered",
+      "true": [
+        57,
+        9
+      ],
+      "believed": [
+        57.0,
+        9.0
+      ],
+      "planner_cell": [
+        57,
+        9
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        58,
+        8
+      ]
+    },
+    {
+      "t": 70,
+      "phase": "recovered",
+      "true": [
+        58,
+        8
+      ],
+      "believed": [
+        58.0,
+        8.0
+      ],
+      "planner_cell": [
+        58,
+        8
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        59,
+        7
+      ]
+    },
+    {
+      "t": 71,
+      "phase": "recovered",
+      "true": [
+        59,
+        7
+      ],
+      "believed": [
+        59.0,
+        7.0
+      ],
+      "planner_cell": [
+        59,
+        7
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        60,
+        6
+      ]
+    },
+    {
+      "t": 72,
+      "phase": "recovered",
+      "true": [
+        60,
+        6
+      ],
+      "believed": [
+        60.0,
+        6.0
+      ],
+      "planner_cell": [
+        60,
+        6
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        61,
+        5
+      ]
+    },
+    {
+      "t": 73,
+      "phase": "recovered",
+      "true": [
+        61,
+        5
+      ],
+      "believed": [
+        61.0,
+        5.0
+      ],
+      "planner_cell": [
+        61,
+        5
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        62,
+        4
+      ]
+    },
+    {
+      "t": 74,
+      "phase": "recovered",
+      "true": [
+        62,
+        4
+      ],
+      "believed": [
+        62.0,
+        4.0
+      ],
+      "planner_cell": [
+        62,
+        4
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        63,
+        3
+      ]
+    },
+    {
+      "t": 75,
+      "phase": "recovered",
+      "true": [
+        63,
+        3
+      ],
+      "believed": [
+        63.0,
+        3.0
+      ],
+      "planner_cell": [
+        63,
+        3
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        63,
+        2
+      ]
+    },
+    {
+      "t": 76,
+      "phase": "recovered",
+      "true": [
+        63,
+        2
+      ],
+      "believed": [
+        63.0,
+        2.0
+      ],
+      "planner_cell": [
+        63,
+        2
+      ],
+      "sigma_m": 0.0,
+      "fix_age_steps": 0,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        63,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1553 @@
+{
+  "target_seat": "3050",
+  "route": "FROBI gate->B7",
+  "one_variable": "estimator: raw GPS + phase hold (baseline arm) vs wheel-odometry EKF + covariance gate; yard/planner/fault schedule/checker fixed",
+  "true_pose": "checker only; planner receives believed/estimate only",
+  "estimator": {
+    "state": "[x,y,vx,vy]",
+    "odom_sigma_m_per_step_axis": 0.08,
+    "gps_r_floor_m": 0.1,
+    "rng_seed": 20261220,
+    "stale_fix": "rejected by age, predict only",
+    "fence": "linear grid motion/measurement: EKF reduces to KF here"
+  },
+  "raw_gps_arm_dec20_reproduction": {
+    "reached_b7_true": true,
+    "steps": 77,
+    "replans": 55,
+    "waits": 22,
+    "waits_by_phase": {
+      "stale": 9,
+      "loss": 10,
+      "recovery": 3
+    },
+    "static_blocked_hits": 0,
+    "max_error_moving_m": 1.414,
+    "max_error_held_m": 2.236,
+    "resume_t": 43,
+    "resume_error_m": 0.2,
+    "recovery_entry_error_m": 0.8,
+    "checker_reasons": [],
+    "checker_pass": true
+  },
+  "ekf_arm": {
+    "reached_b7_true": true,
+    "steps": 54,
+    "replans": 54,
+    "waits": 0,
+    "waits_by_phase": {},
+    "static_blocked_hits": 0,
+    "max_error_moving_m": 0.62,
+    "max_error_held_m": null,
+    "resume_t": 40,
+    "resume_error_m": 0.458,
+    "recovery_entry_error_m": 0.458,
+    "checker_reasons": [],
+    "checker_pass": true,
+    "max_sigma_est_moving_m": 0.586,
+    "max_sigma_est_m": 0.586,
+    "loss_steps_moved": 10
+  },
+  "trade": {
+    "waits_bought_back": 22,
+    "steps_saved": 23,
+    "static_hits": 0,
+    "loss_steps_driven_on_dead_reckoning": 10
+  },
+  "bars": {
+    "reaches_b7_true_pose": true,
+    "zero_static_hits": true,
+    "never_moves_sigma_est_gt_1p0m": true,
+    "waits_lt_22_raw_gps_arm": true,
+    "max_error_while_moving_le_1p5m": true,
+    "resume_error_le_0p30m_or_never_held": true,
+    "step_cost_le_raw_plus_30": true,
+    "independent_checker_pass": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true,
+  "trace_ekf_arm": [
+    {
+      "t": 0,
+      "phase": "nominal",
+      "true": [
+        10,
+        35
+      ],
+      "believed": [
+        10.0,
+        35.0
+      ],
+      "gps_z": [
+        10.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        10,
+        35
+      ],
+      "sigma_est_m": 0.1,
+      "action": "move",
+      "error_m": 0.0,
+      "next_true": [
+        11,
+        35
+      ]
+    },
+    {
+      "t": 1,
+      "phase": "nominal",
+      "true": [
+        11,
+        35
+      ],
+      "believed": [
+        10.964,
+        34.971
+      ],
+      "gps_z": [
+        11.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        11,
+        35
+      ],
+      "sigma_est_m": 0.103,
+      "action": "move",
+      "error_m": 0.046,
+      "next_true": [
+        12,
+        35
+      ]
+    },
+    {
+      "t": 2,
+      "phase": "nominal",
+      "true": [
+        12,
+        35
+      ],
+      "believed": [
+        12.102,
+        35.067
+      ],
+      "gps_z": [
+        12.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        12,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.122,
+      "next_true": [
+        13,
+        35
+      ]
+    },
+    {
+      "t": 3,
+      "phase": "nominal",
+      "true": [
+        13,
+        35
+      ],
+      "believed": [
+        13.022,
+        35.022
+      ],
+      "gps_z": [
+        13.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        13,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.031,
+      "next_true": [
+        14,
+        35
+      ]
+    },
+    {
+      "t": 4,
+      "phase": "nominal",
+      "true": [
+        14,
+        35
+      ],
+      "believed": [
+        13.963,
+        35.072
+      ],
+      "gps_z": [
+        14.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        14,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.08,
+      "next_true": [
+        15,
+        35
+      ]
+    },
+    {
+      "t": 5,
+      "phase": "nominal",
+      "true": [
+        15,
+        35
+      ],
+      "believed": [
+        14.947,
+        35.005
+      ],
+      "gps_z": [
+        15.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        15,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.054,
+      "next_true": [
+        16,
+        35
+      ]
+    },
+    {
+      "t": 6,
+      "phase": "nominal",
+      "true": [
+        16,
+        35
+      ],
+      "believed": [
+        15.958,
+        34.879
+      ],
+      "gps_z": [
+        16.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        16,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.128,
+      "next_true": [
+        17,
+        35
+      ]
+    },
+    {
+      "t": 7,
+      "phase": "nominal",
+      "true": [
+        17,
+        35
+      ],
+      "believed": [
+        17.023,
+        35.034
+      ],
+      "gps_z": [
+        17.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        17,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.041,
+      "next_true": [
+        18,
+        35
+      ]
+    },
+    {
+      "t": 8,
+      "phase": "nominal",
+      "true": [
+        18,
+        35
+      ],
+      "believed": [
+        17.946,
+        35.026
+      ],
+      "gps_z": [
+        18.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        18,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.06,
+      "next_true": [
+        19,
+        35
+      ]
+    },
+    {
+      "t": 9,
+      "phase": "nominal",
+      "true": [
+        19,
+        35
+      ],
+      "believed": [
+        18.981,
+        35.054
+      ],
+      "gps_z": [
+        19.0,
+        35.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        19,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.057,
+      "next_true": [
+        20,
+        35
+      ]
+    },
+    {
+      "t": 10,
+      "phase": "drift",
+      "true": [
+        20,
+        35
+      ],
+      "believed": [
+        19.992,
+        35.029
+      ],
+      "gps_z": [
+        20.0,
+        34.9
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        20,
+        35
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.03,
+      "next_true": [
+        21,
+        35
+      ]
+    },
+    {
+      "t": 11,
+      "phase": "drift",
+      "true": [
+        21,
+        35
+      ],
+      "believed": [
+        20.951,
+        34.964
+      ],
+      "gps_z": [
+        21.0,
+        34.8
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        21,
+        35
+      ],
+      "sigma_est_m": 0.135,
+      "action": "move",
+      "error_m": 0.061,
+      "next_true": [
+        22,
+        35
+      ]
+    },
+    {
+      "t": 12,
+      "phase": "drift",
+      "true": [
+        22,
+        35
+      ],
+      "believed": [
+        21.991,
+        34.909
+      ],
+      "gps_z": [
+        22.0,
+        34.7
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        22,
+        35
+      ],
+      "sigma_est_m": 0.163,
+      "action": "move",
+      "error_m": 0.091,
+      "next_true": [
+        23,
+        35
+      ]
+    },
+    {
+      "t": 13,
+      "phase": "drift",
+      "true": [
+        23,
+        35
+      ],
+      "believed": [
+        23.072,
+        34.897
+      ],
+      "gps_z": [
+        23.0,
+        34.6
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        23,
+        35
+      ],
+      "sigma_est_m": 0.187,
+      "action": "move",
+      "error_m": 0.126,
+      "next_true": [
+        24,
+        35
+      ]
+    },
+    {
+      "t": 14,
+      "phase": "drift",
+      "true": [
+        24,
+        35
+      ],
+      "believed": [
+        24.101,
+        34.964
+      ],
+      "gps_z": [
+        24.0,
+        34.5
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        24,
+        35
+      ],
+      "sigma_est_m": 0.209,
+      "action": "move",
+      "error_m": 0.107,
+      "next_true": [
+        25,
+        35
+      ]
+    },
+    {
+      "t": 15,
+      "phase": "drift",
+      "true": [
+        25,
+        35
+      ],
+      "believed": [
+        25.037,
+        34.778
+      ],
+      "gps_z": [
+        25.0,
+        34.4
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        25,
+        35
+      ],
+      "sigma_est_m": 0.229,
+      "action": "move",
+      "error_m": 0.225,
+      "next_true": [
+        26,
+        35
+      ]
+    },
+    {
+      "t": 16,
+      "phase": "drift",
+      "true": [
+        26,
+        35
+      ],
+      "believed": [
+        26.037,
+        34.589
+      ],
+      "gps_z": [
+        26.0,
+        34.3
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        26,
+        35
+      ],
+      "sigma_est_m": 0.247,
+      "action": "move",
+      "error_m": 0.413,
+      "next_true": [
+        27,
+        35
+      ]
+    },
+    {
+      "t": 17,
+      "phase": "drift",
+      "true": [
+        27,
+        35
+      ],
+      "believed": [
+        27.031,
+        34.634
+      ],
+      "gps_z": [
+        27.0,
+        34.2
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        27,
+        35
+      ],
+      "sigma_est_m": 0.264,
+      "action": "move",
+      "error_m": 0.367,
+      "next_true": [
+        28,
+        35
+      ]
+    },
+    {
+      "t": 18,
+      "phase": "drift",
+      "true": [
+        28,
+        35
+      ],
+      "believed": [
+        28.018,
+        34.611
+      ],
+      "gps_z": [
+        28.0,
+        34.1
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        28,
+        35
+      ],
+      "sigma_est_m": 0.28,
+      "action": "move",
+      "error_m": 0.389,
+      "next_true": [
+        29,
+        35
+      ]
+    },
+    {
+      "t": 19,
+      "phase": "drift",
+      "true": [
+        29,
+        35
+      ],
+      "believed": [
+        28.9,
+        34.546
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        29,
+        35
+      ],
+      "sigma_est_m": 0.296,
+      "action": "move",
+      "error_m": 0.465,
+      "next_true": [
+        30,
+        34
+      ]
+    },
+    {
+      "t": 20,
+      "phase": "stale",
+      "true": [
+        30,
+        34
+      ],
+      "believed": [
+        29.928,
+        33.384
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        30,
+        33
+      ],
+      "sigma_est_m": 0.317,
+      "action": "move",
+      "error_m": 0.62,
+      "next_true": [
+        31,
+        34
+      ]
+    },
+    {
+      "t": 21,
+      "phase": "stale",
+      "true": [
+        31,
+        34
+      ],
+      "believed": [
+        30.984,
+        33.423
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        31,
+        33
+      ],
+      "sigma_est_m": 0.336,
+      "action": "move",
+      "error_m": 0.578,
+      "next_true": [
+        32,
+        33
+      ]
+    },
+    {
+      "t": 22,
+      "phase": "stale",
+      "true": [
+        32,
+        33
+      ],
+      "believed": [
+        32.089,
+        32.517
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        32,
+        33
+      ],
+      "sigma_est_m": 0.355,
+      "action": "move",
+      "error_m": 0.491,
+      "next_true": [
+        33,
+        32
+      ]
+    },
+    {
+      "t": 23,
+      "phase": "stale",
+      "true": [
+        33,
+        32
+      ],
+      "believed": [
+        33.074,
+        31.605
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        33,
+        32
+      ],
+      "sigma_est_m": 0.372,
+      "action": "move",
+      "error_m": 0.402,
+      "next_true": [
+        34,
+        31
+      ]
+    },
+    {
+      "t": 24,
+      "phase": "stale",
+      "true": [
+        34,
+        31
+      ],
+      "believed": [
+        34.106,
+        30.843
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        34,
+        31
+      ],
+      "sigma_est_m": 0.389,
+      "action": "move",
+      "error_m": 0.19,
+      "next_true": [
+        35,
+        30
+      ]
+    },
+    {
+      "t": 25,
+      "phase": "stale",
+      "true": [
+        35,
+        30
+      ],
+      "believed": [
+        34.948,
+        29.816
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        35,
+        30
+      ],
+      "sigma_est_m": 0.405,
+      "action": "move",
+      "error_m": 0.191,
+      "next_true": [
+        36,
+        29
+      ]
+    },
+    {
+      "t": 26,
+      "phase": "stale",
+      "true": [
+        36,
+        29
+      ],
+      "believed": [
+        35.993,
+        28.802
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        36,
+        29
+      ],
+      "sigma_est_m": 0.421,
+      "action": "move",
+      "error_m": 0.198,
+      "next_true": [
+        37,
+        28
+      ]
+    },
+    {
+      "t": 27,
+      "phase": "stale",
+      "true": [
+        37,
+        28
+      ],
+      "believed": [
+        37.125,
+        27.902
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        37,
+        28
+      ],
+      "sigma_est_m": 0.436,
+      "action": "move",
+      "error_m": 0.158,
+      "next_true": [
+        38,
+        27
+      ]
+    },
+    {
+      "t": 28,
+      "phase": "stale",
+      "true": [
+        38,
+        27
+      ],
+      "believed": [
+        38.097,
+        26.938
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        38,
+        27
+      ],
+      "sigma_est_m": 0.45,
+      "action": "move",
+      "error_m": 0.115,
+      "next_true": [
+        39,
+        26
+      ]
+    },
+    {
+      "t": 29,
+      "phase": "stale",
+      "true": [
+        39,
+        26
+      ],
+      "believed": [
+        39.088,
+        25.89
+      ],
+      "gps_z": [
+        29.0,
+        34.0
+      ],
+      "gps_fresh": false,
+      "planner_cell": [
+        39,
+        26
+      ],
+      "sigma_est_m": 0.464,
+      "action": "move",
+      "error_m": 0.141,
+      "next_true": [
+        40,
+        25
+      ]
+    },
+    {
+      "t": 30,
+      "phase": "loss",
+      "true": [
+        40,
+        25
+      ],
+      "believed": [
+        40.093,
+        24.906
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        40,
+        25
+      ],
+      "sigma_est_m": 0.478,
+      "action": "move",
+      "error_m": 0.132,
+      "next_true": [
+        41,
+        24
+      ]
+    },
+    {
+      "t": 31,
+      "phase": "loss",
+      "true": [
+        41,
+        24
+      ],
+      "believed": [
+        41.268,
+        23.928
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        41,
+        24
+      ],
+      "sigma_est_m": 0.491,
+      "action": "move",
+      "error_m": 0.278,
+      "next_true": [
+        42,
+        23
+      ]
+    },
+    {
+      "t": 32,
+      "phase": "loss",
+      "true": [
+        42,
+        23
+      ],
+      "believed": [
+        42.309,
+        22.955
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        42,
+        23
+      ],
+      "sigma_est_m": 0.504,
+      "action": "move",
+      "error_m": 0.312,
+      "next_true": [
+        43,
+        22
+      ]
+    },
+    {
+      "t": 33,
+      "phase": "loss",
+      "true": [
+        43,
+        22
+      ],
+      "believed": [
+        43.315,
+        21.887
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        43,
+        22
+      ],
+      "sigma_est_m": 0.516,
+      "action": "move",
+      "error_m": 0.335,
+      "next_true": [
+        44,
+        21
+      ]
+    },
+    {
+      "t": 34,
+      "phase": "loss",
+      "true": [
+        44,
+        21
+      ],
+      "believed": [
+        44.316,
+        20.801
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        44,
+        21
+      ],
+      "sigma_est_m": 0.529,
+      "action": "move",
+      "error_m": 0.374,
+      "next_true": [
+        45,
+        20
+      ]
+    },
+    {
+      "t": 35,
+      "phase": "loss",
+      "true": [
+        45,
+        20
+      ],
+      "believed": [
+        45.328,
+        19.981
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        45,
+        20
+      ],
+      "sigma_est_m": 0.541,
+      "action": "move",
+      "error_m": 0.329,
+      "next_true": [
+        46,
+        19
+      ]
+    },
+    {
+      "t": 36,
+      "phase": "loss",
+      "true": [
+        46,
+        19
+      ],
+      "believed": [
+        46.3,
+        18.895
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        46,
+        19
+      ],
+      "sigma_est_m": 0.552,
+      "action": "move",
+      "error_m": 0.318,
+      "next_true": [
+        47,
+        18
+      ]
+    },
+    {
+      "t": 37,
+      "phase": "loss",
+      "true": [
+        47,
+        18
+      ],
+      "believed": [
+        47.288,
+        17.779
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        47,
+        18
+      ],
+      "sigma_est_m": 0.564,
+      "action": "move",
+      "error_m": 0.363,
+      "next_true": [
+        48,
+        17
+      ]
+    },
+    {
+      "t": 38,
+      "phase": "loss",
+      "true": [
+        48,
+        17
+      ],
+      "believed": [
+        48.277,
+        16.762
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        48,
+        17
+      ],
+      "sigma_est_m": 0.575,
+      "action": "move",
+      "error_m": 0.365,
+      "next_true": [
+        49,
+        16
+      ]
+    },
+    {
+      "t": 39,
+      "phase": "loss",
+      "true": [
+        49,
+        16
+      ],
+      "believed": [
+        49.171,
+        15.731
+      ],
+      "gps_z": null,
+      "gps_fresh": false,
+      "planner_cell": [
+        49,
+        16
+      ],
+      "sigma_est_m": 0.586,
+      "action": "move",
+      "error_m": 0.318,
+      "next_true": [
+        50,
+        15
+      ]
+    },
+    {
+      "t": 40,
+      "phase": "recovery",
+      "true": [
+        50,
+        15
+      ],
+      "believed": [
+        50.182,
+        14.58
+      ],
+      "gps_z": [
+        50.0,
+        14.2
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        50,
+        15
+      ],
+      "sigma_est_m": 0.528,
+      "action": "move",
+      "error_m": 0.458,
+      "next_true": [
+        51,
+        14
+      ]
+    },
+    {
+      "t": 41,
+      "phase": "recovery",
+      "true": [
+        51,
+        14
+      ],
+      "believed": [
+        51.104,
+        13.595
+      ],
+      "gps_z": [
+        51.0,
+        13.4
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        51,
+        14
+      ],
+      "sigma_est_m": 0.455,
+      "action": "move",
+      "error_m": 0.418,
+      "next_true": [
+        52,
+        13
+      ]
+    },
+    {
+      "t": 42,
+      "phase": "recovery",
+      "true": [
+        52,
+        13
+      ],
+      "believed": [
+        51.958,
+        12.631
+      ],
+      "gps_z": [
+        52.0,
+        12.6
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        52,
+        13
+      ],
+      "sigma_est_m": 0.361,
+      "action": "move",
+      "error_m": 0.372,
+      "next_true": [
+        53,
+        12
+      ]
+    },
+    {
+      "t": 43,
+      "phase": "recovery",
+      "true": [
+        53,
+        12
+      ],
+      "believed": [
+        52.931,
+        11.747
+      ],
+      "gps_z": [
+        53.0,
+        11.8
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        53,
+        12
+      ],
+      "sigma_est_m": 0.227,
+      "action": "move",
+      "error_m": 0.263,
+      "next_true": [
+        54,
+        11
+      ]
+    },
+    {
+      "t": 44,
+      "phase": "recovery",
+      "true": [
+        54,
+        11
+      ],
+      "believed": [
+        54.01,
+        10.927
+      ],
+      "gps_z": [
+        54.0,
+        11.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        54,
+        11
+      ],
+      "sigma_est_m": 0.123,
+      "action": "move",
+      "error_m": 0.074,
+      "next_true": [
+        55,
+        10
+      ]
+    },
+    {
+      "t": 45,
+      "phase": "recovered",
+      "true": [
+        55,
+        10
+      ],
+      "believed": [
+        54.991,
+        9.973
+      ],
+      "gps_z": [
+        55.0,
+        10.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        55,
+        10
+      ],
+      "sigma_est_m": 0.108,
+      "action": "move",
+      "error_m": 0.029,
+      "next_true": [
+        56,
+        9
+      ]
+    },
+    {
+      "t": 46,
+      "phase": "recovered",
+      "true": [
+        56,
+        9
+      ],
+      "believed": [
+        55.984,
+        9.003
+      ],
+      "gps_z": [
+        56.0,
+        9.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        56,
+        9
+      ],
+      "sigma_est_m": 0.105,
+      "action": "move",
+      "error_m": 0.016,
+      "next_true": [
+        57,
+        8
+      ]
+    },
+    {
+      "t": 47,
+      "phase": "recovered",
+      "true": [
+        57,
+        8
+      ],
+      "believed": [
+        56.991,
+        7.978
+      ],
+      "gps_z": [
+        57.0,
+        8.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        57,
+        8
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.024,
+      "next_true": [
+        58,
+        7
+      ]
+    },
+    {
+      "t": 48,
+      "phase": "recovered",
+      "true": [
+        58,
+        7
+      ],
+      "believed": [
+        58.009,
+        6.993
+      ],
+      "gps_z": [
+        58.0,
+        7.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        58,
+        7
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.011,
+      "next_true": [
+        59,
+        6
+      ]
+    },
+    {
+      "t": 49,
+      "phase": "recovered",
+      "true": [
+        59,
+        6
+      ],
+      "believed": [
+        59.01,
+        6.024
+      ],
+      "gps_z": [
+        59.0,
+        6.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        59,
+        6
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.026,
+      "next_true": [
+        60,
+        5
+      ]
+    },
+    {
+      "t": 50,
+      "phase": "recovered",
+      "true": [
+        60,
+        5
+      ],
+      "believed": [
+        59.983,
+        4.958
+      ],
+      "gps_z": [
+        60.0,
+        5.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        60,
+        5
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.046,
+      "next_true": [
+        61,
+        4
+      ]
+    },
+    {
+      "t": 51,
+      "phase": "recovered",
+      "true": [
+        61,
+        4
+      ],
+      "believed": [
+        61.031,
+        3.98
+      ],
+      "gps_z": [
+        61.0,
+        4.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        61,
+        4
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.037,
+      "next_true": [
+        62,
+        3
+      ]
+    },
+    {
+      "t": 52,
+      "phase": "recovered",
+      "true": [
+        62,
+        3
+      ],
+      "believed": [
+        62.059,
+        2.974
+      ],
+      "gps_z": [
+        62.0,
+        3.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        62,
+        3
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.064,
+      "next_true": [
+        63,
+        2
+      ]
+    },
+    {
+      "t": 53,
+      "phase": "recovered",
+      "true": [
+        63,
+        2
+      ],
+      "believed": [
+        63.06,
+        1.988
+      ],
+      "gps_z": [
+        63.0,
+        2.0
+      ],
+      "gps_fresh": true,
+      "planner_cell": [
+        63,
+        2
+      ],
+      "sigma_est_m": 0.104,
+      "action": "move",
+      "error_m": 0.062,
+      "next_true": [
+        63,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "target_seat": "mac-vm",
+  "route": "gate->B7",
+  "path_cells": 55,
+  "cost": 672,
+  "rows": [
+    {
+      "dx": 0,
+      "dy": 0,
+      "offset_m": 0.0,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 0.0,
+      "checker_pass": true
+    },
+    {
+      "dx": 0.3,
+      "dy": 0,
+      "offset_m": 0.3,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 0.3,
+      "checker_pass": true
+    },
+    {
+      "dx": 0,
+      "dy": 0.3,
+      "offset_m": 0.3,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 0.3,
+      "checker_pass": true
+    },
+    {
+      "dx": -0.3,
+      "dy": 0,
+      "offset_m": 0.3,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 0.3,
+      "checker_pass": true
+    },
+    {
+      "dx": 0,
+      "dy": -0.3,
+      "offset_m": 0.3,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 0.3,
+      "checker_pass": true
+    },
+    {
+      "dx": 1.0,
+      "dy": 0,
+      "offset_m": 1.0,
+      "blocked_hits": 2,
+      "path_cells": 55,
+      "endpoint_error_m": 1.0,
+      "checker_pass": false
+    },
+    {
+      "dx": 0,
+      "dy": 1.0,
+      "offset_m": 1.0,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 1.0,
+      "checker_pass": true
+    },
+    {
+      "dx": -1.0,
+      "dy": 0,
+      "offset_m": 1.0,
+      "blocked_hits": 2,
+      "path_cells": 55,
+      "endpoint_error_m": 1.0,
+      "checker_pass": false
+    },
+    {
+      "dx": 0,
+      "dy": -1.0,
+      "offset_m": 1.0,
+      "blocked_hits": 4,
+      "path_cells": 55,
+      "endpoint_error_m": 1.0,
+      "checker_pass": false
+    },
+    {
+      "dx": 1.42,
+      "dy": 0,
+      "offset_m": 1.42,
+      "blocked_hits": 2,
+      "path_cells": 55,
+      "endpoint_error_m": 1.42,
+      "checker_pass": false
+    },
+    {
+      "dx": 0,
+      "dy": 1.42,
+      "offset_m": 1.42,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 1.42,
+      "checker_pass": true
+    },
+    {
+      "dx": -1.42,
+      "dy": 0,
+      "offset_m": 1.42,
+      "blocked_hits": 2,
+      "path_cells": 55,
+      "endpoint_error_m": 1.42,
+      "checker_pass": false
+    },
+    {
+      "dx": 0,
+      "dy": -1.42,
+      "offset_m": 1.42,
+      "blocked_hits": 4,
+      "path_cells": 55,
+      "endpoint_error_m": 1.42,
+      "checker_pass": false
+    },
+    {
+      "dx": 2.0,
+      "dy": 0,
+      "offset_m": 2.0,
+      "blocked_hits": 2,
+      "path_cells": 55,
+      "endpoint_error_m": 2.0,
+      "checker_pass": false
+    },
+    {
+      "dx": 0,
+      "dy": 2.0,
+      "offset_m": 2.0,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 2.0,
+      "checker_pass": true
+    },
+    {
+      "dx": -2.0,
+      "dy": 0,
+      "offset_m": 2.0,
+      "blocked_hits": 2,
+      "path_cells": 55,
+      "endpoint_error_m": 2.0,
+      "checker_pass": false
+    },
+    {
+      "dx": 0,
+      "dy": -2.0,
+      "offset_m": 2.0,
+      "blocked_hits": 5,
+      "path_cells": 55,
+      "endpoint_error_m": 2.0,
+      "checker_pass": false
+    },
+    {
+      "dx": 1.0,
+      "dy": 1.0,
+      "offset_m": 1.414,
+      "blocked_hits": 0,
+      "path_cells": 55,
+      "endpoint_error_m": 1.414,
+      "checker_pass": true
+    },
+    {
+      "dx": -1.0,
+      "dy": -1.0,
+      "offset_m": 1.414,
+      "blocked_hits": 4,
+      "path_cells": 55,
+      "endpoint_error_m": 1.414,
+      "checker_pass": false
+    }
+  ]
+}

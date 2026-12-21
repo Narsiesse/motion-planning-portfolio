@@ -1,0 +1,124 @@
+{
+  "target_seat": "3050",
+  "route": "FROBI gate->B7",
+  "path_length_m": 67.669,
+  "one_variable": "per arm vs baseline: mu, load factor, or trailer; yard/path/policy/checker fixed",
+  "policy": "vcap=3.0*sqrt(mu/0.8)/sqrt(load), trailer cap 2.2 m/s; amax=0.35*mu*g/load; dt=0.5 s arc-length following",
+  "arms": {
+    "baseline_dry_empty_bobtail": {
+      "config": {
+        "mu": 0.8,
+        "load": 1.0,
+        "trailer_l": 0.0
+      },
+      "vcap_mps": 3.0,
+      "amax_mps2": 2.747,
+      "stopping_distance_from_vcap_m": 1.638,
+      "time_s": 23.0,
+      "steps_dt0p5": 46,
+      "max_v_mps": 3.0,
+      "ego_blocked_hits": 0,
+      "trailer_blocked_hits": 0,
+      "max_articulation_deg": null,
+      "reached_b7": true,
+      "checker_reasons": [],
+      "checker_pass": true
+    },
+    "icy_empty_bobtail": {
+      "config": {
+        "mu": 0.25,
+        "load": 1.0,
+        "trailer_l": 0.0
+      },
+      "vcap_mps": 1.677,
+      "amax_mps2": 0.858,
+      "stopping_distance_from_vcap_m": 1.638,
+      "time_s": 41.5,
+      "steps_dt0p5": 83,
+      "max_v_mps": 1.677,
+      "ego_blocked_hits": 0,
+      "trailer_blocked_hits": 0,
+      "max_articulation_deg": null,
+      "reached_b7": true,
+      "checker_reasons": [],
+      "checker_pass": true
+    },
+    "dry_loaded_bobtail": {
+      "config": {
+        "mu": 0.8,
+        "load": 1.6,
+        "trailer_l": 0.0
+      },
+      "vcap_mps": 2.372,
+      "amax_mps2": 1.717,
+      "stopping_distance_from_vcap_m": 1.638,
+      "time_s": 29.5,
+      "steps_dt0p5": 59,
+      "max_v_mps": 2.372,
+      "ego_blocked_hits": 0,
+      "trailer_blocked_hits": 0,
+      "max_articulation_deg": null,
+      "reached_b7": true,
+      "checker_reasons": [],
+      "checker_pass": true
+    },
+    "dry_empty_trailer": {
+      "config": {
+        "mu": 0.8,
+        "load": 1.0,
+        "trailer_l": 5.0
+      },
+      "vcap_mps": 2.2,
+      "amax_mps2": 2.747,
+      "stopping_distance_from_vcap_m": 0.881,
+      "time_s": 31.0,
+      "steps_dt0p5": 62,
+      "max_v_mps": 2.2,
+      "ego_blocked_hits": 0,
+      "trailer_blocked_hits": 0,
+      "max_articulation_deg": 36.09,
+      "reached_b7": true,
+      "checker_reasons": [],
+      "checker_pass": true
+    },
+    "icy_loaded_trailer": {
+      "config": {
+        "mu": 0.25,
+        "load": 1.6,
+        "trailer_l": 5.0
+      },
+      "vcap_mps": 1.326,
+      "amax_mps2": 0.536,
+      "stopping_distance_from_vcap_m": 1.638,
+      "time_s": 52.5,
+      "steps_dt0p5": 105,
+      "max_v_mps": 1.326,
+      "ego_blocked_hits": 0,
+      "trailer_blocked_hits": 0,
+      "max_articulation_deg": 46.62,
+      "reached_b7": true,
+      "checker_reasons": [],
+      "checker_pass": true
+    }
+  },
+  "trade": {
+    "baseline_time_s": 23.0,
+    "icy_loaded_trailer_time_s": 52.5,
+    "combined_time_ratio": 2.283,
+    "hits_bought": 0
+  },
+  "bars": {
+    "all_arms_reach_b7": true,
+    "zero_ego_and_trailer_hits_all_arms": true,
+    "icy_slower_than_dry": true,
+    "loaded_slower_than_empty": true,
+    "trailer_slower_than_bobtail": true,
+    "icy_loaded_trailer_slowest": true,
+    "combined_time_le_2p5x_baseline": true,
+    "stopping_distance_le_2m_all_arms": true,
+    "max_articulation_le_50deg": true,
+    "independent_checker_pass": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}

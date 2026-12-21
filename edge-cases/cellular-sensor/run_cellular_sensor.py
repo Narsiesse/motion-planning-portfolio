@@ -1,10 +1,8 @@
 """Cellular heartbeat delay/loss + sensor blank/dropout, FROBI gate->B7.
 
-the operator study (Dec 20 2026): degraded-conditions reported robustness
-simulations for degraded GPS, loss of cellular connectivity and
+Degraded-conditions study (Dec 20, 2026): degraded GPS, loss of cellular connectivity and
 sensor faults on forestry routes. GPS drift/stale/loss/recovery and
-the EKF buy-back ran earlier Dec 20. This pack studies the other two
-named faults. Sim only: no hardware, field, or equivalence claim.
+the EKF buy-back ran earlier Dec 20. This pack studies the other two faults. Sim only: no hardware, field, or equivalence claim.
 
 Design, one variable: FAULT SCHEDULE on/off. Same yard, same start
 gate (10,35) -> B7 (63,1), same A* planner, same safety policy,

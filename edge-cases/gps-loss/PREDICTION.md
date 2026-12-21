@@ -1,6 +1,6 @@
 # Prediction — GPS drift/stale/loss/recovery (registered Dec 20, 2026, before seat run)
 
-the operator study: degraded GPS / loss robustness in sim, FROBI gate→B7 yard.
+Degraded GPS / loss robustness in sim, FROBI gate→B7 yard.
 True pose checker-only; planner receives believed pose only.
 One variable: fault schedule on/off. Yard, planner, safety policy,
 checker fixed. Baseline nominal arm runs in the same script.
@@ -33,7 +33,6 @@ recovery, roughly +20–25 steps (~+40%), zero hits. Deterministic:
 desk smoke determines numbers; seat run is reproduction receipt.
 
 ## Fence
-Grid sim, 1 m cells, scripted fault. Studies the problem the operator/
-the institute described; not hardware, field, or equivalence evidence.
+Grid sim, 1 m cells, scripted fault. Grid-simulation study; not hardware, field, or equivalence evidence.
 Next iteration candidate: wheel-speed dead reckoning / EKF through
 the outage to buy back waits (feed idea Dec 20), graded same bars.

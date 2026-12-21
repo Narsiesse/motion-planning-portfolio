@@ -1,0 +1,108 @@
+{
+  "target_seat": "3050",
+  "route": "FROBI gate->B7",
+  "hazard_cells": [
+    [
+      42,
+      22
+    ],
+    [
+      43,
+      21
+    ]
+  ],
+  "one_variable": "weather/light condition (range, confidence); yard/planner/policy/checker fixed",
+  "policy": "confidence<0.70 crawl every 2nd step; first detection <=5 m adds 1-cell uncertainty buffer",
+  "arms": {
+    "clear_day": {
+      "config": {
+        "range_m": 12.0,
+        "confidence": 0.95
+      },
+      "crawl_divisor": 1,
+      "reached_b7": true,
+      "steps": 55,
+      "moves": 55,
+      "crawl_waits": 0,
+      "replans": 55,
+      "hazard_detected_at_m": 11.31,
+      "uncertainty_buffer_on": false,
+      "min_hazard_dist_m": 1.0,
+      "true_blocked_or_hazard_hits": 0,
+      "checker_reasons": [],
+      "checker_pass": true
+    },
+    "night": {
+      "config": {
+        "range_m": 7.0,
+        "confidence": 0.8
+      },
+      "crawl_divisor": 1,
+      "reached_b7": true,
+      "steps": 55,
+      "moves": 55,
+      "crawl_waits": 0,
+      "replans": 55,
+      "hazard_detected_at_m": 5.66,
+      "uncertainty_buffer_on": false,
+      "min_hazard_dist_m": 1.0,
+      "true_blocked_or_hazard_hits": 0,
+      "checker_reasons": [],
+      "checker_pass": true
+    },
+    "glare": {
+      "config": {
+        "range_m": 5.0,
+        "confidence": 0.65
+      },
+      "crawl_divisor": 2,
+      "reached_b7": true,
+      "steps": 113,
+      "moves": 57,
+      "crawl_waits": 56,
+      "replans": 57,
+      "hazard_detected_at_m": 4.24,
+      "uncertainty_buffer_on": true,
+      "min_hazard_dist_m": 2.0,
+      "true_blocked_or_hazard_hits": 0,
+      "checker_reasons": [],
+      "checker_pass": true
+    },
+    "snow_edge": {
+      "config": {
+        "range_m": 3.0,
+        "confidence": 0.5
+      },
+      "crawl_divisor": 2,
+      "reached_b7": true,
+      "steps": 113,
+      "moves": 57,
+      "crawl_waits": 56,
+      "replans": 57,
+      "hazard_detected_at_m": 2.83,
+      "uncertainty_buffer_on": true,
+      "min_hazard_dist_m": 2.0,
+      "true_blocked_or_hazard_hits": 0,
+      "checker_reasons": [],
+      "checker_pass": true
+    }
+  },
+  "trade": {
+    "clear_steps": 55,
+    "snow_steps": 113,
+    "snow_step_ratio": 2.055,
+    "hits_bought": 0
+  },
+  "bars": {
+    "all_arms_reach_b7": true,
+    "zero_hits_all_arms": true,
+    "snow_detected_later_than_clear": true,
+    "late_detection_buffer_on_glare_and_snow": true,
+    "buffered_arms_keep_2m_hazard_clearance": true,
+    "snow_and_glare_slower_than_clear": true,
+    "snow_step_cost_le_2p2x_clear": true,
+    "independent_checker_pass": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}

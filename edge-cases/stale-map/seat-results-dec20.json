@@ -1,0 +1,105 @@
+{
+  "target_seat": "3050",
+  "route": "FROBI gate->B7",
+  "new_snowbank_cells_truth_only": [
+    [
+      40,
+      24
+    ],
+    [
+      41,
+      23
+    ],
+    [
+      42,
+      22
+    ],
+    [
+      43,
+      21
+    ]
+  ],
+  "ghost_trailer_cells_map_only": [
+    [
+      30,
+      34
+    ],
+    [
+      31,
+      33
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      33,
+      31
+    ],
+    [
+      34,
+      30
+    ],
+    [
+      35,
+      29
+    ]
+  ],
+  "sensor_range_m": 3.0,
+  "one_variable": "map state fresh/stale and correction on/off; yard/planner/checker fixed",
+  "arms": {
+    "fresh_map": {
+      "reached_b7": true,
+      "steps": 54,
+      "moves": 54,
+      "replans": 54,
+      "true_blocked_or_snowbank_hits": 0,
+      "map_corrections": 0,
+      "snowbank_discovered_at_m": null,
+      "ghost_cleared_at_m": null,
+      "checker_reasons": [],
+      "checker_consistent": true
+    },
+    "stale_corrected": {
+      "reached_b7": true,
+      "steps": 55,
+      "moves": 55,
+      "replans": 55,
+      "true_blocked_or_snowbank_hits": 0,
+      "map_corrections": 10,
+      "snowbank_discovered_at_m": 2.83,
+      "ghost_cleared_at_m": 2.0,
+      "checker_reasons": [],
+      "checker_consistent": true
+    },
+    "stale_naive": {
+      "reached_b7": true,
+      "steps": 54,
+      "moves": 54,
+      "replans": 54,
+      "true_blocked_or_snowbank_hits": 4,
+      "map_corrections": 0,
+      "snowbank_discovered_at_m": null,
+      "ghost_cleared_at_m": null,
+      "checker_reasons": [],
+      "checker_consistent": true
+    }
+  },
+  "trade": {
+    "fresh_moves": 54,
+    "stale_corrected_moves": 55,
+    "extra_moves_for_stale_map": 1,
+    "naive_hits_without_correction": 4
+  },
+  "bars": {
+    "fresh_and_corrected_reach_b7": true,
+    "zero_hits_fresh_and_corrected": true,
+    "all_10_map_corrections_made": true,
+    "snowbank_discovered_within_sensor_range": true,
+    "corrected_extra_moves_le_6_vs_fresh": true,
+    "naive_stale_map_hits_snowbank_finding": true,
+    "independent_checker_consistent_all_arms": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}

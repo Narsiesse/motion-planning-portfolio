@@ -1,9 +1,7 @@
 # Prediction — cellular heartbeat + sensor faults (registered Dec 20, 2026, before seat run)
 
-the operator study: loss-of-cellular-connectivity and sensor-fault
-robustness in sim, FROBI gate→B7 yard. GPS drift/stale/loss and
-the EKF buy-back ran earlier Dec 20; this is the other two faults
-degraded-conditions named. One variable: fault schedule on/off.
+Loss-of-cellular-connectivity and sensor-fault robustness in sim, FROBI gate→B7 yard. GPS drift/stale/loss and
+the EKF buy-back ran earlier Dec 20; this is the other two faults. One variable: fault schedule on/off.
 Yard, planner, safety policy, checker fixed. Baseline nominal arm
 runs in the same script.
 
@@ -46,7 +44,7 @@ smoke determines numbers; seat run is reproduction receipt.
 
 ## Fence
 Grid sim, 1 m cells, scripted faults, stated supervision policy.
-Studies the problems degraded-conditions described; not hardware,
+Grid-simulation study; not hardware,
 field, or equivalence evidence. Next iteration candidate:
 onboard-autonomy crawl during cellular loss (sensor fresh, GPS/
 EKF healthy) to buy back loss waits, same zero-hit bar — the

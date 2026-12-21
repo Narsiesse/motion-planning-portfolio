@@ -1,7 +1,6 @@
 """GPS drift -> stale -> loss -> recovery, FROBI gate->B7 yard.
-the operator study (Dec 20 2026): degraded-conditions reported robustness
-simulations for degraded GPS, cellular loss and sensor faults on
-forestry routes. This studies the PROBLEM in sim only. No hardware,
+Degraded-conditions study (Dec 20, 2026): degraded GPS, cellular loss and sensor faults on
+forestry routes. This studies the problem in sim only. No hardware,
 field, or equivalence claim.
 
 Design, one variable: FAULT SCHEDULE on/off. Same yard, same start

@@ -2,7 +2,7 @@
 FROBI gate->B7 yard. Iteration on gps-loss-3050-dec20 (seat PASS
 Dec 20 2026: 77 steps, 22 waits, 0 hits, resume error 0.20 m).
 
-the operator study: degraded-GPS robustness in sim only. No hardware,
+Degraded-GPS robustness in sim only. No hardware,
 field, or equivalence claim.
 
 Design, ONE variable vs the GPS-loss build: THE ESTIMATOR.

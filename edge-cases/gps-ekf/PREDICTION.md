@@ -1,8 +1,7 @@
 # Prediction — GPS outage + wheel-odometry EKF (registered Dec 20, 2026, before seat run)
 
 Iteration on gps-loss-3050-dec20 (seat PASS Dec 20: 77 steps,
-22 waits, 0 hits, resume error 0.20 m). the operator study: degraded-GPS
-robustness in sim, FROBI gate→B7 yard. True pose checker-only;
+22 waits, 0 hits, resume error 0.20 m). Degraded-GPS robustness in sim, FROBI gate→B7 yard. True pose checker-only;
 planner receives estimate only.
 
 One variable: THE ESTIMATOR. Same yard, planner, fault schedule
@@ -47,5 +46,5 @@ reproduction receipt.
 
 ## Fence
 Grid sim, 1 m cells, scripted fault, modelled encoder noise.
-Studies the problem degraded-conditions described; not hardware,
+Grid-simulation study; not hardware,
 field, or equivalence evidence.
