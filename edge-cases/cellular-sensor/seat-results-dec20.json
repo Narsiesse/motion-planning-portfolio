@@ -1,0 +1,14 @@
+{
+  "target_seat": "3050",
+  "date": "2026-12-20",
+  "verification_grade": "a seat output reported and verified in chat",
+  "baseline_steps": 54,
+  "fault_steps": 81,
+  "waits": 27,
+  "static_hits": 0,
+  "illegal_moves": 0,
+  "resume_after_cellular_loss_t": 31,
+  "resume_after_sensor_blank_t": 44,
+  "prediction_pass": true,
+  "checker_pass": true
+}
