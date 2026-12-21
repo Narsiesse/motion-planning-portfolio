@@ -1,0 +1,74 @@
+{
+  "target_seat": "3050",
+  "route": "gate->B7",
+  "one_variable": "language port Python->C++; yard/planner/checker/timing protocol fixed",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "compiler_census": {
+    "g++": {
+      "path": null,
+      "found_via": null,
+      "version": null
+    },
+    "clang++": {
+      "path": "C:\\Program Files\\LLVM\\bin\\clang++.exe",
+      "found_via": "known install location",
+      "version": "clang version 23.1.7 (https://github.com/llvm/llvm-project 6532c21545b74e8dbc62183785d397da73e2442e)"
+    },
+    "cl": {
+      "path": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+      "found_via": "known install location",
+      "version": "present (version read at build; cl needs vcvars env)"
+    }
+  },
+  "build_attempts": [
+    {
+      "compiler": "cl",
+      "returncode": 1,
+      "stderr_tail": "'\\\"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Auxiliary\\Build\\vcvars64.bat\\\"' is not recognized as an internal or external command,\noperable program or batch file.\n"
+    },
+    {
+      "compiler": "clang++",
+      "returncode": 0,
+      "stderr_tail": ""
+    }
+  ],
+  "compiler_used": "clang++",
+  "build_cmd": "C:\\Program Files\\LLVM\\bin\\clang++.exe -O2 -std=c++17 -o C:\\Users\\Pixxi\\Downloads\\cpp-astar-v2-dec20\\astar_cpp.exe C:\\Users\\Pixxi\\Downloads\\cpp-astar-v2-dec20\\astar.cpp",
+  "status": "OK",
+  "cpp": {
+    "path_cells": 55,
+    "cost": 672,
+    "expanded": 748,
+    "first_query_ms": 0.624,
+    "steady_median_ms": 0.558,
+    "steady_p95_ms": 0.592,
+    "steady_max_ms": 0.641
+  },
+  "python_twin": {
+    "path_cells": 55,
+    "cost": 672,
+    "expanded": 748,
+    "first_query_ms": 3.921,
+    "steady_median_ms": 3.473,
+    "steady_p95_ms": 3.694,
+    "steady_max_ms": 4.049
+  },
+  "steady_median_speedup_x": 6.22,
+  "checker": {
+    "cpp_path_ok": true,
+    "reasons": [],
+    "recomputed_cost": 672
+  },
+  "bars": {
+    "cpp_reaches_b7_checker_pass": true,
+    "cost_matches_python_672": true,
+    "path_cells_match_python_55": true,
+    "expanded_matches_python": true,
+    "cpp_steady_median_lt_python": true,
+    "cpp_steady_median_lt_1ms": true,
+    "independent_checker_pass": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}
