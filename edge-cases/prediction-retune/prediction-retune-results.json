@@ -1,0 +1,1315 @@
+{
+  "build": "prediction retune: gain sweep tuning set labelled, fresh independence fixed gain",
+  "target_seat": "3050",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "params": {
+    "threshold": 0.6,
+    "decay": 0.85,
+    "alpha": 0.6,
+    "beta": 0.3,
+    "sigma_obs": 0.15,
+    "sigma_v": 0.15,
+    "horizon": 4,
+    "gains_swept": [
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.2,
+      2.5,
+      2.8,
+      3.2
+    ],
+    "chosen_gain": 2.0,
+    "tested_gain": 2.0
+  },
+  "tuning_set": {
+    "label": "TUNING SET - original+independence geometries/seeds, no claim",
+    "geometries": [
+      "orig_straight",
+      "orig_turn",
+      "straight_control_x40",
+      "early_east",
+      "late_west",
+      "southbound_west",
+      "s_double_turn",
+      "eastbound_south"
+    ],
+    "seeds": [
+      20261222,
+      20261223,
+      20261224,
+      20261225,
+      20261226
+    ],
+    "baseline": {
+      "turn_coverage": {
+        "1": {
+          "covered": 915,
+          "scored": 1235,
+          "coverage": 0.7409
+        },
+        "2": {
+          "covered": 864,
+          "scored": 1205,
+          "coverage": 0.717
+        },
+        "3": {
+          "covered": 783,
+          "scored": 1175,
+          "coverage": 0.6664
+        },
+        "4": {
+          "covered": 702,
+          "scored": 1145,
+          "coverage": 0.6131
+        }
+      },
+      "all_reached": true,
+      "collisions": 0,
+      "static_hits": 0,
+      "min_m": 1.41,
+      "mean_steps": 56.92,
+      "sigma_audit_ok": true,
+      "per_geometry": {
+        "orig_straight": {
+          "coverage_h4": {
+            "covered": 115,
+            "scored": 115,
+            "coverage": 1.0
+          },
+          "min_m": 2.0,
+          "mean_steps": 66.8
+        },
+        "orig_turn": {
+          "coverage_h4": {
+            "covered": 114,
+            "scored": 175,
+            "coverage": 0.6514
+          },
+          "min_m": 2.0,
+          "mean_steps": 54.0
+        },
+        "straight_control_x40": {
+          "coverage_h4": {
+            "covered": 115,
+            "scored": 115,
+            "coverage": 1.0
+          },
+          "min_m": 3.16,
+          "mean_steps": 54.0
+        },
+        "early_east": {
+          "coverage_h4": {
+            "covered": 134,
+            "scored": 195,
+            "coverage": 0.6872
+          },
+          "min_m": 2.0,
+          "mean_steps": 57.0
+        },
+        "late_west": {
+          "coverage_h4": {
+            "covered": 111,
+            "scored": 175,
+            "coverage": 0.6343
+          },
+          "min_m": 2.0,
+          "mean_steps": 56.6
+        },
+        "southbound_west": {
+          "coverage_h4": {
+            "covered": 112,
+            "scored": 175,
+            "coverage": 0.64
+          },
+          "min_m": 6.32,
+          "mean_steps": 54.0
+        },
+        "s_double_turn": {
+          "coverage_h4": {
+            "covered": 86,
+            "scored": 215,
+            "coverage": 0.4
+          },
+          "min_m": 1.41,
+          "mean_steps": 59.0
+        },
+        "eastbound_south": {
+          "coverage_h4": {
+            "covered": 145,
+            "scored": 210,
+            "coverage": 0.6905
+          },
+          "min_m": 8.0,
+          "mean_steps": 54.0
+        }
+      }
+    },
+    "sweep": {
+      "1.2": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1144,
+            "scored": 1235,
+            "coverage": 0.9263
+          },
+          "2": {
+            "covered": 1069,
+            "scored": 1205,
+            "coverage": 0.8871
+          },
+          "3": {
+            "covered": 1003,
+            "scored": 1175,
+            "coverage": 0.8536
+          },
+          "4": {
+            "covered": 940,
+            "scored": 1145,
+            "coverage": 0.821
+          }
+        },
+        "all_reached": true,
+        "collisions": 0,
+        "static_hits": 0,
+        "min_m": 1.0,
+        "mean_steps": 61.42,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 72.2
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 145,
+              "scored": 175,
+              "coverage": 0.8286
+            },
+            "min_m": 5.0,
+            "mean_steps": 59.4
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 54.0
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 164,
+              "scored": 195,
+              "coverage": 0.841
+            },
+            "min_m": 2.83,
+            "mean_steps": 61.0
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 141,
+              "scored": 175,
+              "coverage": 0.8057
+            },
+            "min_m": 2.0,
+            "mean_steps": 68.2
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 142,
+              "scored": 175,
+              "coverage": 0.8114
+            },
+            "min_m": 6.32,
+            "mean_steps": 54.8
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 172,
+              "scored": 215,
+              "coverage": 0.8
+            },
+            "min_m": 1.0,
+            "mean_steps": 67.2
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 176,
+              "scored": 210,
+              "coverage": 0.8381
+            },
+            "min_m": 8.0,
+            "mean_steps": 54.6
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": false
+      },
+      "1.4": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1149,
+            "scored": 1235,
+            "coverage": 0.9304
+          },
+          "2": {
+            "covered": 1081,
+            "scored": 1205,
+            "coverage": 0.8971
+          },
+          "3": {
+            "covered": 1016,
+            "scored": 1175,
+            "coverage": 0.8647
+          },
+          "4": {
+            "covered": 951,
+            "scored": 1145,
+            "coverage": 0.8306
+          }
+        },
+        "all_reached": true,
+        "collisions": 2,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 62.38,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 73.0
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 145,
+              "scored": 175,
+              "coverage": 0.8286
+            },
+            "min_m": 5.0,
+            "mean_steps": 60.4
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 54.0
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 164,
+              "scored": 195,
+              "coverage": 0.841
+            },
+            "min_m": 2.83,
+            "mean_steps": 61.6
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 144,
+              "scored": 175,
+              "coverage": 0.8229
+            },
+            "min_m": 2.0,
+            "mean_steps": 68.0
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 145,
+              "scored": 175,
+              "coverage": 0.8286
+            },
+            "min_m": 6.32,
+            "mean_steps": 55.6
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 175,
+              "scored": 215,
+              "coverage": 0.814
+            },
+            "min_m": 0.0,
+            "mean_steps": 69.8
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 178,
+              "scored": 210,
+              "coverage": 0.8476
+            },
+            "min_m": 6.71,
+            "mean_steps": 56.6
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": false
+      },
+      "1.6": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1156,
+            "scored": 1235,
+            "coverage": 0.936
+          },
+          "2": {
+            "covered": 1088,
+            "scored": 1205,
+            "coverage": 0.9029
+          },
+          "3": {
+            "covered": 1027,
+            "scored": 1175,
+            "coverage": 0.874
+          },
+          "4": {
+            "covered": 964,
+            "scored": 1145,
+            "coverage": 0.8419
+          }
+        },
+        "all_reached": true,
+        "collisions": 6,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 63.6,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 73.4
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 147,
+              "scored": 175,
+              "coverage": 0.84
+            },
+            "min_m": 6.0,
+            "mean_steps": 61.4
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 54.0
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 165,
+              "scored": 195,
+              "coverage": 0.8462
+            },
+            "min_m": 2.83,
+            "mean_steps": 62.2
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 145,
+              "scored": 175,
+              "coverage": 0.8286
+            },
+            "min_m": 0.0,
+            "mean_steps": 71.4
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 148,
+              "scored": 175,
+              "coverage": 0.8457
+            },
+            "min_m": 6.32,
+            "mean_steps": 56.6
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 180,
+              "scored": 215,
+              "coverage": 0.8372
+            },
+            "min_m": 0.0,
+            "mean_steps": 71.4
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 179,
+              "scored": 210,
+              "coverage": 0.8524
+            },
+            "min_m": 6.4,
+            "mean_steps": 58.4
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": false
+      },
+      "1.8": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1159,
+            "scored": 1235,
+            "coverage": 0.9385
+          },
+          "2": {
+            "covered": 1095,
+            "scored": 1205,
+            "coverage": 0.9087
+          },
+          "3": {
+            "covered": 1028,
+            "scored": 1175,
+            "coverage": 0.8749
+          },
+          "4": {
+            "covered": 970,
+            "scored": 1145,
+            "coverage": 0.8472
+          }
+        },
+        "all_reached": true,
+        "collisions": 4,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 64.58,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 73.8
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 148,
+              "scored": 175,
+              "coverage": 0.8457
+            },
+            "min_m": 6.0,
+            "mean_steps": 62.6
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 54.2
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 165,
+              "scored": 195,
+              "coverage": 0.8462
+            },
+            "min_m": 3.0,
+            "mean_steps": 62.4
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 145,
+              "scored": 175,
+              "coverage": 0.8286
+            },
+            "min_m": 0.0,
+            "mean_steps": 72.2
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 148,
+              "scored": 175,
+              "coverage": 0.8457
+            },
+            "min_m": 6.32,
+            "mean_steps": 56.6
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 185,
+              "scored": 215,
+              "coverage": 0.8605
+            },
+            "min_m": 2.0,
+            "mean_steps": 74.2
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 179,
+              "scored": 210,
+              "coverage": 0.8524
+            },
+            "min_m": 6.4,
+            "mean_steps": 60.6
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": false
+      },
+      "2.0": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1161,
+            "scored": 1235,
+            "coverage": 0.9401
+          },
+          "2": {
+            "covered": 1102,
+            "scored": 1205,
+            "coverage": 0.9145
+          },
+          "3": {
+            "covered": 1041,
+            "scored": 1175,
+            "coverage": 0.886
+          },
+          "4": {
+            "covered": 977,
+            "scored": 1145,
+            "coverage": 0.8533
+          }
+        },
+        "all_reached": true,
+        "collisions": 2,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 65.78,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 74.6
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 148,
+              "scored": 175,
+              "coverage": 0.8457
+            },
+            "min_m": 6.0,
+            "mean_steps": 63.8
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 54.4
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 166,
+              "scored": 195,
+              "coverage": 0.8513
+            },
+            "min_m": 3.0,
+            "mean_steps": 63.2
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 146,
+              "scored": 175,
+              "coverage": 0.8343
+            },
+            "min_m": 0.0,
+            "mean_steps": 74.2
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 149,
+              "scored": 175,
+              "coverage": 0.8514
+            },
+            "min_m": 6.32,
+            "mean_steps": 57.0
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 188,
+              "scored": 215,
+              "coverage": 0.8744
+            },
+            "min_m": 1.0,
+            "mean_steps": 77.8
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 180,
+              "scored": 210,
+              "coverage": 0.8571
+            },
+            "min_m": 5.83,
+            "mean_steps": 61.2
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": true
+      },
+      "2.2": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1164,
+            "scored": 1235,
+            "coverage": 0.9425
+          },
+          "2": {
+            "covered": 1106,
+            "scored": 1205,
+            "coverage": 0.9178
+          },
+          "3": {
+            "covered": 1043,
+            "scored": 1175,
+            "coverage": 0.8877
+          },
+          "4": {
+            "covered": 989,
+            "scored": 1145,
+            "coverage": 0.8638
+          }
+        },
+        "all_reached": true,
+        "collisions": 6,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 67.0,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 75.0
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 151,
+              "scored": 175,
+              "coverage": 0.8629
+            },
+            "min_m": 6.0,
+            "mean_steps": 64.2
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 54.6
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 168,
+              "scored": 195,
+              "coverage": 0.8615
+            },
+            "min_m": 3.0,
+            "mean_steps": 63.8
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 150,
+              "scored": 175,
+              "coverage": 0.8571
+            },
+            "min_m": 0.0,
+            "mean_steps": 75.6
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 150,
+              "scored": 175,
+              "coverage": 0.8571
+            },
+            "min_m": 6.32,
+            "mean_steps": 57.8
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 189,
+              "scored": 215,
+              "coverage": 0.8791
+            },
+            "min_m": 0.0,
+            "mean_steps": 81.2
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 181,
+              "scored": 210,
+              "coverage": 0.8619
+            },
+            "min_m": 5.66,
+            "mean_steps": 63.8
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": true
+      },
+      "2.5": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1168,
+            "scored": 1235,
+            "coverage": 0.9457
+          },
+          "2": {
+            "covered": 1115,
+            "scored": 1205,
+            "coverage": 0.9253
+          },
+          "3": {
+            "covered": 1057,
+            "scored": 1175,
+            "coverage": 0.8996
+          },
+          "4": {
+            "covered": 1003,
+            "scored": 1145,
+            "coverage": 0.876
+          }
+        },
+        "all_reached": true,
+        "collisions": 6,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 69.28,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 76.0
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 152,
+              "scored": 175,
+              "coverage": 0.8686
+            },
+            "min_m": 7.0,
+            "mean_steps": 65.6
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 54.8
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 171,
+              "scored": 195,
+              "coverage": 0.8769
+            },
+            "min_m": 3.0,
+            "mean_steps": 65.2
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 150,
+              "scored": 175,
+              "coverage": 0.8571
+            },
+            "min_m": 0.0,
+            "mean_steps": 80.8
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 150,
+              "scored": 175,
+              "coverage": 0.8571
+            },
+            "min_m": 6.32,
+            "mean_steps": 58.8
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 198,
+              "scored": 215,
+              "coverage": 0.9209
+            },
+            "min_m": 0.0,
+            "mean_steps": 86.8
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 182,
+              "scored": 210,
+              "coverage": 0.8667
+            },
+            "min_m": 5.83,
+            "mean_steps": 66.2
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": true
+      },
+      "2.8": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1170,
+            "scored": 1235,
+            "coverage": 0.9474
+          },
+          "2": {
+            "covered": 1117,
+            "scored": 1205,
+            "coverage": 0.927
+          },
+          "3": {
+            "covered": 1061,
+            "scored": 1175,
+            "coverage": 0.903
+          },
+          "4": {
+            "covered": 1012,
+            "scored": 1145,
+            "coverage": 0.8838
+          }
+        },
+        "all_reached": true,
+        "collisions": 4,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 71.05,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 77.4
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 153,
+              "scored": 175,
+              "coverage": 0.8743
+            },
+            "min_m": 7.0,
+            "mean_steps": 68.6
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 55.0
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 174,
+              "scored": 195,
+              "coverage": 0.8923
+            },
+            "min_m": 3.0,
+            "mean_steps": 65.6
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 151,
+              "scored": 175,
+              "coverage": 0.8629
+            },
+            "min_m": 0.0,
+            "mean_steps": 83.6
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 151,
+              "scored": 175,
+              "coverage": 0.8629
+            },
+            "min_m": 7.07,
+            "mean_steps": 60.2
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 199,
+              "scored": 215,
+              "coverage": 0.9256
+            },
+            "min_m": 0.0,
+            "mean_steps": 90.0
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 184,
+              "scored": 210,
+              "coverage": 0.8762
+            },
+            "min_m": 6.32,
+            "mean_steps": 68.0
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": true
+      },
+      "3.2": {
+        "turn_coverage": {
+          "1": {
+            "covered": 1177,
+            "scored": 1235,
+            "coverage": 0.953
+          },
+          "2": {
+            "covered": 1126,
+            "scored": 1205,
+            "coverage": 0.9344
+          },
+          "3": {
+            "covered": 1078,
+            "scored": 1175,
+            "coverage": 0.9174
+          },
+          "4": {
+            "covered": 1025,
+            "scored": 1145,
+            "coverage": 0.8952
+          }
+        },
+        "all_reached": true,
+        "collisions": 4,
+        "static_hits": 0,
+        "min_m": 0.0,
+        "mean_steps": 72.9,
+        "sigma_audit_ok": true,
+        "per_geometry": {
+          "orig_straight": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 2.0,
+            "mean_steps": 77.6
+          },
+          "orig_turn": {
+            "coverage_h4": {
+              "covered": 155,
+              "scored": 175,
+              "coverage": 0.8857
+            },
+            "min_m": 7.28,
+            "mean_steps": 70.8
+          },
+          "straight_control_x40": {
+            "coverage_h4": {
+              "covered": 115,
+              "scored": 115,
+              "coverage": 1.0
+            },
+            "min_m": 3.16,
+            "mean_steps": 55.8
+          },
+          "early_east": {
+            "coverage_h4": {
+              "covered": 174,
+              "scored": 195,
+              "coverage": 0.8923
+            },
+            "min_m": 3.0,
+            "mean_steps": 69.0
+          },
+          "late_west": {
+            "coverage_h4": {
+              "covered": 154,
+              "scored": 175,
+              "coverage": 0.88
+            },
+            "min_m": 1.0,
+            "mean_steps": 86.4
+          },
+          "southbound_west": {
+            "coverage_h4": {
+              "covered": 154,
+              "scored": 175,
+              "coverage": 0.88
+            },
+            "min_m": 8.0,
+            "mean_steps": 61.8
+          },
+          "s_double_turn": {
+            "coverage_h4": {
+              "covered": 202,
+              "scored": 215,
+              "coverage": 0.9395
+            },
+            "min_m": 0.0,
+            "mean_steps": 91.8
+          },
+          "eastbound_south": {
+            "coverage_h4": {
+              "covered": 186,
+              "scored": 210,
+              "coverage": 0.8857
+            },
+            "min_m": 5.83,
+            "mean_steps": 70.0
+          }
+        },
+        "meets_tuning_bars": false,
+        "meets_coverage_bars": true
+      }
+    }
+  },
+  "fresh_set": {
+    "label": "FRESH independence - new seeds/geometries, gain fixed before run",
+    "geometries": [
+      "straight_x44",
+      "early_west",
+      "late_east",
+      "southbound_east",
+      "s_double_2",
+      "westbound_north"
+    ],
+    "seeds": [
+      20270101,
+      20270102,
+      20270103,
+      20270104,
+      20270105
+    ],
+    "baseline": {
+      "turn_coverage": {
+        "1": {
+          "covered": 799,
+          "scored": 1080,
+          "coverage": 0.7398
+        },
+        "2": {
+          "covered": 761,
+          "scored": 1055,
+          "coverage": 0.7213
+        },
+        "3": {
+          "covered": 693,
+          "scored": 1030,
+          "coverage": 0.6728
+        },
+        "4": {
+          "covered": 630,
+          "scored": 1005,
+          "coverage": 0.6269
+        }
+      },
+      "all_reached": true,
+      "collisions": 0,
+      "static_hits": 0,
+      "min_m": 3.0,
+      "mean_steps": 54.17,
+      "sigma_audit_ok": true,
+      "per_geometry": {
+        "straight_x44": {
+          "coverage_h4": {
+            "covered": 115,
+            "scored": 115,
+            "coverage": 1.0
+          },
+          "min_m": 6.71,
+          "mean_steps": 54.0
+        },
+        "early_west": {
+          "coverage_h4": {
+            "covered": 119,
+            "scored": 185,
+            "coverage": 0.6432
+          },
+          "min_m": 9.85,
+          "mean_steps": 54.0
+        },
+        "late_east": {
+          "coverage_h4": {
+            "covered": 123,
+            "scored": 185,
+            "coverage": 0.6649
+          },
+          "min_m": 7.0,
+          "mean_steps": 54.0
+        },
+        "southbound_east": {
+          "coverage_h4": {
+            "covered": 128,
+            "scored": 190,
+            "coverage": 0.6737
+          },
+          "min_m": 3.0,
+          "mean_steps": 54.0
+        },
+        "s_double_2": {
+          "coverage_h4": {
+            "covered": 101,
+            "scored": 225,
+            "coverage": 0.4489
+          },
+          "min_m": 4.47,
+          "mean_steps": 55.0
+        },
+        "westbound_north": {
+          "coverage_h4": {
+            "covered": 159,
+            "scored": 220,
+            "coverage": 0.7227
+          },
+          "min_m": 5.39,
+          "mean_steps": 54.0
+        }
+      }
+    },
+    "spike": {
+      "turn_coverage": {
+        "1": {
+          "covered": 1021,
+          "scored": 1080,
+          "coverage": 0.9454
+        },
+        "2": {
+          "covered": 962,
+          "scored": 1055,
+          "coverage": 0.9118
+        },
+        "3": {
+          "covered": 916,
+          "scored": 1030,
+          "coverage": 0.8893
+        },
+        "4": {
+          "covered": 863,
+          "scored": 1005,
+          "coverage": 0.8587
+        }
+      },
+      "all_reached": true,
+      "collisions": 0,
+      "static_hits": 0,
+      "min_m": 2.0,
+      "mean_steps": 63.07,
+      "sigma_audit_ok": true,
+      "per_geometry": {
+        "straight_x44": {
+          "coverage_h4": {
+            "covered": 115,
+            "scored": 115,
+            "coverage": 1.0
+          },
+          "min_m": 6.71,
+          "mean_steps": 54.0
+        },
+        "early_west": {
+          "coverage_h4": {
+            "covered": 161,
+            "scored": 185,
+            "coverage": 0.8703
+          },
+          "min_m": 6.08,
+          "mean_steps": 59.2
+        },
+        "late_east": {
+          "coverage_h4": {
+            "covered": 156,
+            "scored": 185,
+            "coverage": 0.8432
+          },
+          "min_m": 2.0,
+          "mean_steps": 71.4
+        },
+        "southbound_east": {
+          "coverage_h4": {
+            "covered": 160,
+            "scored": 190,
+            "coverage": 0.8421
+          },
+          "min_m": 3.0,
+          "mean_steps": 59.2
+        },
+        "s_double_2": {
+          "coverage_h4": {
+            "covered": 196,
+            "scored": 225,
+            "coverage": 0.8711
+          },
+          "min_m": 5.0,
+          "mean_steps": 73.6
+        },
+        "westbound_north": {
+          "coverage_h4": {
+            "covered": 190,
+            "scored": 220,
+            "coverage": 0.8636
+          },
+          "min_m": 6.32,
+          "mean_steps": 61.0
+        }
+      }
+    }
+  },
+  "bars": {
+    "tuning_coverage_gain_found": true,
+    "tuning_chosen_gain_meets_all_bars_incl_min_collisions": false,
+    "fresh_all_reached": true,
+    "fresh_zero_collisions": true,
+    "fresh_zero_static_hits": true,
+    "fresh_sigma_audit": true,
+    "fresh_centres_unchanged": true,
+    "fresh_turn_coverage_h4_ge_0p85": true,
+    "fresh_turn_coverage_all_h_ge_0p85": true,
+    "fresh_turn_coverage_beats_baseline": true,
+    "fresh_min_m_ge_1p41": true,
+    "fresh_mean_steps_le_baseline_plus_10": true
+  },
+  "prediction_pass": false,
+  "checker_pass": false,
+  "fence": "Grid sim, one actor, chosen noise values. Tuning half is not evidence; fresh half is independence inside this simulator only. Miss stands."
+}
