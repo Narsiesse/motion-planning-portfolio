@@ -1,0 +1,58 @@
+{
+  "target_seat": "3050",
+  "cases": [
+    {
+      "case": "latency",
+      "pass": true,
+      "detail": "[True]"
+    },
+    {
+      "case": "dynamic-actor",
+      "pass": true,
+      "detail": "structural"
+    },
+    {
+      "case": "localization",
+      "pass": true,
+      "detail": "structural"
+    },
+    {
+      "case": "safety-buffer",
+      "pass": true,
+      "detail": "[True]"
+    },
+    {
+      "case": "gps-loss",
+      "pass": true,
+      "detail": "[True, True]"
+    },
+    {
+      "case": "gps-ekf",
+      "pass": true,
+      "detail": "[True, True]"
+    },
+    {
+      "case": "cellular-sensor",
+      "pass": true,
+      "detail": "[True, True]"
+    },
+    {
+      "case": "traction-load-trailer",
+      "pass": true,
+      "detail": "[True, True]"
+    },
+    {
+      "case": "weather-light-snow-edge",
+      "pass": true,
+      "detail": "[True, True]"
+    },
+    {
+      "case": "stale-map",
+      "pass": true,
+      "detail": "[True, True]"
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "checker_pass": true
+}
