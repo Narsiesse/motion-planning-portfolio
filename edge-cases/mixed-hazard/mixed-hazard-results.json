@@ -1,0 +1,7226 @@
+{
+  "build": "mixed actor + snowbank-wall hazard interaction: greedy replan vs wait-at-gap policy, naive arm kept",
+  "target_seat": "3050",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "params": {
+    "ego": "gate (10,35) -> B7 (63,1), A* replan every step",
+    "actor": "westbound y=23 from x=71, 1 cell/step, parks x=5; planner blocks current 3x3 ring",
+    "snowbank": "unmapped wall x=40, y=8..31, gap y=22..24; sensor range 3.0 m discovery, then cell + 1-cell buffer blocked",
+    "wait_policy": "hold while |actor_x-40|<=4 and ego west of gap within 6 cells of gap row",
+    "chosen_values": "wall/gap/actor timing/sensor range are chosen scenario values, not measured"
+  },
+  "interaction_steps": 15,
+  "interaction_arithmetic": "mixed_greedy 74 - actor_only 56 - snowbank_only 57 + nominal 54 = 15",
+  "summary": {
+    "nominal": {
+      "reached": true,
+      "steps": 54,
+      "waits": 0,
+      "collisions": 0,
+      "static_blocked_hits": 0,
+      "snowbank_hits": 0,
+      "min_ego_actor_m": null,
+      "discovered_cells": 0,
+      "discovery_audit_ok": true
+    },
+    "actor_only": {
+      "reached": true,
+      "steps": 56,
+      "waits": 0,
+      "collisions": 0,
+      "static_blocked_hits": 0,
+      "snowbank_hits": 0,
+      "min_ego_actor_m": 1.41,
+      "discovered_cells": 0,
+      "discovery_audit_ok": true
+    },
+    "snowbank_only": {
+      "reached": true,
+      "steps": 57,
+      "waits": 0,
+      "collisions": 0,
+      "static_blocked_hits": 0,
+      "snowbank_hits": 0,
+      "min_ego_actor_m": null,
+      "discovered_cells": 6,
+      "discovery_audit_ok": true
+    },
+    "mixed_greedy": {
+      "reached": true,
+      "steps": 74,
+      "waits": 0,
+      "collisions": 0,
+      "static_blocked_hits": 0,
+      "snowbank_hits": 0,
+      "min_ego_actor_m": 1.41,
+      "discovered_cells": 18,
+      "discovery_audit_ok": true
+    },
+    "mixed_wait": {
+      "reached": true,
+      "steps": 66,
+      "waits": 9,
+      "collisions": 0,
+      "static_blocked_hits": 0,
+      "snowbank_hits": 0,
+      "min_ego_actor_m": 4.0,
+      "discovered_cells": 6,
+      "discovery_audit_ok": true
+    },
+    "mixed_naive": {
+      "reached": true,
+      "steps": 54,
+      "waits": 0,
+      "collisions": 1,
+      "static_blocked_hits": 0,
+      "snowbank_hits": 0,
+      "min_ego_actor_m": 0.0,
+      "discovered_cells": 0,
+      "discovery_audit_ok": true
+    }
+  },
+  "bars": {
+    "all_corrected_arms_reach_b7": true,
+    "zero_collisions_corrected_arms": true,
+    "zero_static_and_snowbank_hits_corrected_arms": true,
+    "mixed_cost_superadditive_interaction_ge_5": true,
+    "mixed_greedy_min_dist_ge_1p4m_squeeze_finding": true,
+    "wait_policy_min_dist_gt_greedy": true,
+    "wait_policy_buys_back_ge_5_steps_vs_greedy": true,
+    "wait_policy_waits_le_12": true,
+    "wait_policy_min_dist_ge_2m": true,
+    "discovery_audit_ok_all_arms": true,
+    "naive_arm_fails_prices_layers": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true,
+  "fence": "Grid simulation, one actor, one chosen snowbank wall, reactive ring only (no forecast tube in this build). Process evidence that hazards compound and a wait policy prices the compound; not hardware/field/equivalence evidence.",
+  "next_iteration": "Wait-vs-detour decision by predicted actor clear time (forecast tube from prediction module) instead of fixed corridor rule; then two actors.",
+  "arms": {
+    "nominal": {
+      "reached": true,
+      "waits": 0,
+      "replans": 54,
+      "trace": [
+        {
+          "t": 0,
+          "ego": [
+            10,
+            35
+          ],
+          "ego_next": [
+            11,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 1,
+          "ego": [
+            11,
+            35
+          ],
+          "ego_next": [
+            12,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 2,
+          "ego": [
+            12,
+            35
+          ],
+          "ego_next": [
+            13,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 3,
+          "ego": [
+            13,
+            35
+          ],
+          "ego_next": [
+            14,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 4,
+          "ego": [
+            14,
+            35
+          ],
+          "ego_next": [
+            15,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 5,
+          "ego": [
+            15,
+            35
+          ],
+          "ego_next": [
+            16,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 6,
+          "ego": [
+            16,
+            35
+          ],
+          "ego_next": [
+            17,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 7,
+          "ego": [
+            17,
+            35
+          ],
+          "ego_next": [
+            18,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 8,
+          "ego": [
+            18,
+            35
+          ],
+          "ego_next": [
+            19,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 9,
+          "ego": [
+            19,
+            35
+          ],
+          "ego_next": [
+            20,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 10,
+          "ego": [
+            20,
+            35
+          ],
+          "ego_next": [
+            21,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 11,
+          "ego": [
+            21,
+            35
+          ],
+          "ego_next": [
+            22,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 12,
+          "ego": [
+            22,
+            35
+          ],
+          "ego_next": [
+            23,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 13,
+          "ego": [
+            23,
+            35
+          ],
+          "ego_next": [
+            24,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 14,
+          "ego": [
+            24,
+            35
+          ],
+          "ego_next": [
+            25,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 15,
+          "ego": [
+            25,
+            35
+          ],
+          "ego_next": [
+            26,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 16,
+          "ego": [
+            26,
+            35
+          ],
+          "ego_next": [
+            27,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 17,
+          "ego": [
+            27,
+            35
+          ],
+          "ego_next": [
+            28,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 18,
+          "ego": [
+            28,
+            35
+          ],
+          "ego_next": [
+            29,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 19,
+          "ego": [
+            29,
+            35
+          ],
+          "ego_next": [
+            30,
+            34
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 20,
+          "ego": [
+            30,
+            34
+          ],
+          "ego_next": [
+            31,
+            33
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 21,
+          "ego": [
+            31,
+            33
+          ],
+          "ego_next": [
+            32,
+            32
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 22,
+          "ego": [
+            32,
+            32
+          ],
+          "ego_next": [
+            33,
+            31
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 23,
+          "ego": [
+            33,
+            31
+          ],
+          "ego_next": [
+            34,
+            30
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 24,
+          "ego": [
+            34,
+            30
+          ],
+          "ego_next": [
+            35,
+            29
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 25,
+          "ego": [
+            35,
+            29
+          ],
+          "ego_next": [
+            36,
+            28
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 26,
+          "ego": [
+            36,
+            28
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 27,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            38,
+            26
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 28,
+          "ego": [
+            38,
+            26
+          ],
+          "ego_next": [
+            39,
+            25
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 29,
+          "ego": [
+            39,
+            25
+          ],
+          "ego_next": [
+            40,
+            24
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 30,
+          "ego": [
+            40,
+            24
+          ],
+          "ego_next": [
+            41,
+            23
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 31,
+          "ego": [
+            41,
+            23
+          ],
+          "ego_next": [
+            42,
+            22
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 32,
+          "ego": [
+            42,
+            22
+          ],
+          "ego_next": [
+            43,
+            21
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 33,
+          "ego": [
+            43,
+            21
+          ],
+          "ego_next": [
+            44,
+            20
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 34,
+          "ego": [
+            44,
+            20
+          ],
+          "ego_next": [
+            45,
+            19
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 35,
+          "ego": [
+            45,
+            19
+          ],
+          "ego_next": [
+            46,
+            18
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 36,
+          "ego": [
+            46,
+            18
+          ],
+          "ego_next": [
+            47,
+            17
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 37,
+          "ego": [
+            47,
+            17
+          ],
+          "ego_next": [
+            48,
+            16
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 38,
+          "ego": [
+            48,
+            16
+          ],
+          "ego_next": [
+            49,
+            15
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 39,
+          "ego": [
+            49,
+            15
+          ],
+          "ego_next": [
+            50,
+            14
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 40,
+          "ego": [
+            50,
+            14
+          ],
+          "ego_next": [
+            51,
+            13
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 41,
+          "ego": [
+            51,
+            13
+          ],
+          "ego_next": [
+            52,
+            12
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 42,
+          "ego": [
+            52,
+            12
+          ],
+          "ego_next": [
+            53,
+            11
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 43,
+          "ego": [
+            53,
+            11
+          ],
+          "ego_next": [
+            54,
+            10
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 44,
+          "ego": [
+            54,
+            10
+          ],
+          "ego_next": [
+            55,
+            9
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 45,
+          "ego": [
+            55,
+            9
+          ],
+          "ego_next": [
+            56,
+            8
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 46,
+          "ego": [
+            56,
+            8
+          ],
+          "ego_next": [
+            57,
+            7
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 47,
+          "ego": [
+            57,
+            7
+          ],
+          "ego_next": [
+            58,
+            6
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 48,
+          "ego": [
+            58,
+            6
+          ],
+          "ego_next": [
+            59,
+            5
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 49,
+          "ego": [
+            59,
+            5
+          ],
+          "ego_next": [
+            60,
+            4
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 50,
+          "ego": [
+            60,
+            4
+          ],
+          "ego_next": [
+            61,
+            3
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 51,
+          "ego": [
+            61,
+            3
+          ],
+          "ego_next": [
+            62,
+            2
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 52,
+          "ego": [
+            62,
+            2
+          ],
+          "ego_next": [
+            63,
+            2
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 53,
+          "ego": [
+            63,
+            2
+          ],
+          "ego_next": [
+            63,
+            1
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        }
+      ],
+      "discovery_events": [],
+      "discovered_cells": [],
+      "checker": {
+        "steps": 54,
+        "waits": 0,
+        "collisions": 0,
+        "static_blocked_hits": 0,
+        "snowbank_hits": 0,
+        "min_ego_actor_m": null,
+        "discovered_cells": 0,
+        "discovery_audit_ok": true
+      }
+    },
+    "actor_only": {
+      "reached": true,
+      "waits": 0,
+      "replans": 56,
+      "trace": [
+        {
+          "t": 0,
+          "ego": [
+            10,
+            35
+          ],
+          "ego_next": [
+            11,
+            35
+          ],
+          "actor": [
+            71,
+            23
+          ],
+          "actor_next": [
+            70,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 1,
+          "ego": [
+            11,
+            35
+          ],
+          "ego_next": [
+            12,
+            35
+          ],
+          "actor": [
+            70,
+            23
+          ],
+          "actor_next": [
+            69,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 2,
+          "ego": [
+            12,
+            35
+          ],
+          "ego_next": [
+            13,
+            35
+          ],
+          "actor": [
+            69,
+            23
+          ],
+          "actor_next": [
+            68,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 3,
+          "ego": [
+            13,
+            35
+          ],
+          "ego_next": [
+            14,
+            35
+          ],
+          "actor": [
+            68,
+            23
+          ],
+          "actor_next": [
+            67,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 4,
+          "ego": [
+            14,
+            35
+          ],
+          "ego_next": [
+            15,
+            35
+          ],
+          "actor": [
+            67,
+            23
+          ],
+          "actor_next": [
+            66,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 5,
+          "ego": [
+            15,
+            35
+          ],
+          "ego_next": [
+            16,
+            35
+          ],
+          "actor": [
+            66,
+            23
+          ],
+          "actor_next": [
+            65,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 6,
+          "ego": [
+            16,
+            35
+          ],
+          "ego_next": [
+            17,
+            35
+          ],
+          "actor": [
+            65,
+            23
+          ],
+          "actor_next": [
+            64,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 7,
+          "ego": [
+            17,
+            35
+          ],
+          "ego_next": [
+            18,
+            35
+          ],
+          "actor": [
+            64,
+            23
+          ],
+          "actor_next": [
+            63,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 8,
+          "ego": [
+            18,
+            35
+          ],
+          "ego_next": [
+            19,
+            35
+          ],
+          "actor": [
+            63,
+            23
+          ],
+          "actor_next": [
+            62,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 9,
+          "ego": [
+            19,
+            35
+          ],
+          "ego_next": [
+            20,
+            35
+          ],
+          "actor": [
+            62,
+            23
+          ],
+          "actor_next": [
+            61,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 10,
+          "ego": [
+            20,
+            35
+          ],
+          "ego_next": [
+            21,
+            35
+          ],
+          "actor": [
+            61,
+            23
+          ],
+          "actor_next": [
+            60,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 11,
+          "ego": [
+            21,
+            35
+          ],
+          "ego_next": [
+            22,
+            35
+          ],
+          "actor": [
+            60,
+            23
+          ],
+          "actor_next": [
+            59,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 12,
+          "ego": [
+            22,
+            35
+          ],
+          "ego_next": [
+            23,
+            35
+          ],
+          "actor": [
+            59,
+            23
+          ],
+          "actor_next": [
+            58,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 13,
+          "ego": [
+            23,
+            35
+          ],
+          "ego_next": [
+            24,
+            35
+          ],
+          "actor": [
+            58,
+            23
+          ],
+          "actor_next": [
+            57,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 14,
+          "ego": [
+            24,
+            35
+          ],
+          "ego_next": [
+            25,
+            35
+          ],
+          "actor": [
+            57,
+            23
+          ],
+          "actor_next": [
+            56,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 15,
+          "ego": [
+            25,
+            35
+          ],
+          "ego_next": [
+            26,
+            35
+          ],
+          "actor": [
+            56,
+            23
+          ],
+          "actor_next": [
+            55,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 16,
+          "ego": [
+            26,
+            35
+          ],
+          "ego_next": [
+            27,
+            35
+          ],
+          "actor": [
+            55,
+            23
+          ],
+          "actor_next": [
+            54,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 17,
+          "ego": [
+            27,
+            35
+          ],
+          "ego_next": [
+            28,
+            35
+          ],
+          "actor": [
+            54,
+            23
+          ],
+          "actor_next": [
+            53,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 18,
+          "ego": [
+            28,
+            35
+          ],
+          "ego_next": [
+            29,
+            35
+          ],
+          "actor": [
+            53,
+            23
+          ],
+          "actor_next": [
+            52,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 19,
+          "ego": [
+            29,
+            35
+          ],
+          "ego_next": [
+            30,
+            34
+          ],
+          "actor": [
+            52,
+            23
+          ],
+          "actor_next": [
+            51,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 20,
+          "ego": [
+            30,
+            34
+          ],
+          "ego_next": [
+            31,
+            33
+          ],
+          "actor": [
+            51,
+            23
+          ],
+          "actor_next": [
+            50,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 21,
+          "ego": [
+            31,
+            33
+          ],
+          "ego_next": [
+            32,
+            32
+          ],
+          "actor": [
+            50,
+            23
+          ],
+          "actor_next": [
+            49,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 22,
+          "ego": [
+            32,
+            32
+          ],
+          "ego_next": [
+            33,
+            31
+          ],
+          "actor": [
+            49,
+            23
+          ],
+          "actor_next": [
+            48,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 23,
+          "ego": [
+            33,
+            31
+          ],
+          "ego_next": [
+            34,
+            30
+          ],
+          "actor": [
+            48,
+            23
+          ],
+          "actor_next": [
+            47,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 24,
+          "ego": [
+            34,
+            30
+          ],
+          "ego_next": [
+            35,
+            29
+          ],
+          "actor": [
+            47,
+            23
+          ],
+          "actor_next": [
+            46,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 25,
+          "ego": [
+            35,
+            29
+          ],
+          "ego_next": [
+            36,
+            28
+          ],
+          "actor": [
+            46,
+            23
+          ],
+          "actor_next": [
+            45,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 26,
+          "ego": [
+            36,
+            28
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            45,
+            23
+          ],
+          "actor_next": [
+            44,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 27,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            38,
+            26
+          ],
+          "actor": [
+            44,
+            23
+          ],
+          "actor_next": [
+            43,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 28,
+          "ego": [
+            38,
+            26
+          ],
+          "ego_next": [
+            39,
+            25
+          ],
+          "actor": [
+            43,
+            23
+          ],
+          "actor_next": [
+            42,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 29,
+          "ego": [
+            39,
+            25
+          ],
+          "ego_next": [
+            40,
+            24
+          ],
+          "actor": [
+            42,
+            23
+          ],
+          "actor_next": [
+            41,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 30,
+          "ego": [
+            40,
+            24
+          ],
+          "ego_next": [
+            40,
+            25
+          ],
+          "actor": [
+            41,
+            23
+          ],
+          "actor_next": [
+            40,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 31,
+          "ego": [
+            40,
+            25
+          ],
+          "ego_next": [
+            41,
+            25
+          ],
+          "actor": [
+            40,
+            23
+          ],
+          "actor_next": [
+            39,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 32,
+          "ego": [
+            41,
+            25
+          ],
+          "ego_next": [
+            42,
+            24
+          ],
+          "actor": [
+            39,
+            23
+          ],
+          "actor_next": [
+            38,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 33,
+          "ego": [
+            42,
+            24
+          ],
+          "ego_next": [
+            43,
+            23
+          ],
+          "actor": [
+            38,
+            23
+          ],
+          "actor_next": [
+            37,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 34,
+          "ego": [
+            43,
+            23
+          ],
+          "ego_next": [
+            44,
+            22
+          ],
+          "actor": [
+            37,
+            23
+          ],
+          "actor_next": [
+            36,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 35,
+          "ego": [
+            44,
+            22
+          ],
+          "ego_next": [
+            45,
+            21
+          ],
+          "actor": [
+            36,
+            23
+          ],
+          "actor_next": [
+            35,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 36,
+          "ego": [
+            45,
+            21
+          ],
+          "ego_next": [
+            46,
+            20
+          ],
+          "actor": [
+            35,
+            23
+          ],
+          "actor_next": [
+            34,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 37,
+          "ego": [
+            46,
+            20
+          ],
+          "ego_next": [
+            47,
+            19
+          ],
+          "actor": [
+            34,
+            23
+          ],
+          "actor_next": [
+            33,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 38,
+          "ego": [
+            47,
+            19
+          ],
+          "ego_next": [
+            48,
+            18
+          ],
+          "actor": [
+            33,
+            23
+          ],
+          "actor_next": [
+            32,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 39,
+          "ego": [
+            48,
+            18
+          ],
+          "ego_next": [
+            49,
+            17
+          ],
+          "actor": [
+            32,
+            23
+          ],
+          "actor_next": [
+            31,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 40,
+          "ego": [
+            49,
+            17
+          ],
+          "ego_next": [
+            50,
+            16
+          ],
+          "actor": [
+            31,
+            23
+          ],
+          "actor_next": [
+            30,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 41,
+          "ego": [
+            50,
+            16
+          ],
+          "ego_next": [
+            51,
+            15
+          ],
+          "actor": [
+            30,
+            23
+          ],
+          "actor_next": [
+            29,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 42,
+          "ego": [
+            51,
+            15
+          ],
+          "ego_next": [
+            52,
+            14
+          ],
+          "actor": [
+            29,
+            23
+          ],
+          "actor_next": [
+            28,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 43,
+          "ego": [
+            52,
+            14
+          ],
+          "ego_next": [
+            53,
+            13
+          ],
+          "actor": [
+            28,
+            23
+          ],
+          "actor_next": [
+            27,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 44,
+          "ego": [
+            53,
+            13
+          ],
+          "ego_next": [
+            54,
+            12
+          ],
+          "actor": [
+            27,
+            23
+          ],
+          "actor_next": [
+            26,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 45,
+          "ego": [
+            54,
+            12
+          ],
+          "ego_next": [
+            55,
+            11
+          ],
+          "actor": [
+            26,
+            23
+          ],
+          "actor_next": [
+            25,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 46,
+          "ego": [
+            55,
+            11
+          ],
+          "ego_next": [
+            56,
+            10
+          ],
+          "actor": [
+            25,
+            23
+          ],
+          "actor_next": [
+            24,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 47,
+          "ego": [
+            56,
+            10
+          ],
+          "ego_next": [
+            57,
+            9
+          ],
+          "actor": [
+            24,
+            23
+          ],
+          "actor_next": [
+            23,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 48,
+          "ego": [
+            57,
+            9
+          ],
+          "ego_next": [
+            58,
+            8
+          ],
+          "actor": [
+            23,
+            23
+          ],
+          "actor_next": [
+            22,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 49,
+          "ego": [
+            58,
+            8
+          ],
+          "ego_next": [
+            59,
+            7
+          ],
+          "actor": [
+            22,
+            23
+          ],
+          "actor_next": [
+            21,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 50,
+          "ego": [
+            59,
+            7
+          ],
+          "ego_next": [
+            60,
+            6
+          ],
+          "actor": [
+            21,
+            23
+          ],
+          "actor_next": [
+            20,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 51,
+          "ego": [
+            60,
+            6
+          ],
+          "ego_next": [
+            61,
+            5
+          ],
+          "actor": [
+            20,
+            23
+          ],
+          "actor_next": [
+            19,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 52,
+          "ego": [
+            61,
+            5
+          ],
+          "ego_next": [
+            62,
+            4
+          ],
+          "actor": [
+            19,
+            23
+          ],
+          "actor_next": [
+            18,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 53,
+          "ego": [
+            62,
+            4
+          ],
+          "ego_next": [
+            63,
+            3
+          ],
+          "actor": [
+            18,
+            23
+          ],
+          "actor_next": [
+            17,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 54,
+          "ego": [
+            63,
+            3
+          ],
+          "ego_next": [
+            63,
+            2
+          ],
+          "actor": [
+            17,
+            23
+          ],
+          "actor_next": [
+            16,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 55,
+          "ego": [
+            63,
+            2
+          ],
+          "ego_next": [
+            63,
+            1
+          ],
+          "actor": [
+            16,
+            23
+          ],
+          "actor_next": [
+            15,
+            23
+          ],
+          "held": false
+        }
+      ],
+      "discovery_events": [],
+      "discovered_cells": [],
+      "checker": {
+        "steps": 56,
+        "waits": 0,
+        "collisions": 0,
+        "static_blocked_hits": 0,
+        "snowbank_hits": 0,
+        "min_ego_actor_m": 1.41,
+        "discovered_cells": 0,
+        "discovery_audit_ok": true
+      }
+    },
+    "snowbank_only": {
+      "reached": true,
+      "waits": 0,
+      "replans": 57,
+      "trace": [
+        {
+          "t": 0,
+          "ego": [
+            10,
+            35
+          ],
+          "ego_next": [
+            11,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 1,
+          "ego": [
+            11,
+            35
+          ],
+          "ego_next": [
+            12,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 2,
+          "ego": [
+            12,
+            35
+          ],
+          "ego_next": [
+            13,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 3,
+          "ego": [
+            13,
+            35
+          ],
+          "ego_next": [
+            14,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 4,
+          "ego": [
+            14,
+            35
+          ],
+          "ego_next": [
+            15,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 5,
+          "ego": [
+            15,
+            35
+          ],
+          "ego_next": [
+            16,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 6,
+          "ego": [
+            16,
+            35
+          ],
+          "ego_next": [
+            17,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 7,
+          "ego": [
+            17,
+            35
+          ],
+          "ego_next": [
+            18,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 8,
+          "ego": [
+            18,
+            35
+          ],
+          "ego_next": [
+            19,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 9,
+          "ego": [
+            19,
+            35
+          ],
+          "ego_next": [
+            20,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 10,
+          "ego": [
+            20,
+            35
+          ],
+          "ego_next": [
+            21,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 11,
+          "ego": [
+            21,
+            35
+          ],
+          "ego_next": [
+            22,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 12,
+          "ego": [
+            22,
+            35
+          ],
+          "ego_next": [
+            23,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 13,
+          "ego": [
+            23,
+            35
+          ],
+          "ego_next": [
+            24,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 14,
+          "ego": [
+            24,
+            35
+          ],
+          "ego_next": [
+            25,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 15,
+          "ego": [
+            25,
+            35
+          ],
+          "ego_next": [
+            26,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 16,
+          "ego": [
+            26,
+            35
+          ],
+          "ego_next": [
+            27,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 17,
+          "ego": [
+            27,
+            35
+          ],
+          "ego_next": [
+            28,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 18,
+          "ego": [
+            28,
+            35
+          ],
+          "ego_next": [
+            29,
+            35
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 19,
+          "ego": [
+            29,
+            35
+          ],
+          "ego_next": [
+            30,
+            34
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 20,
+          "ego": [
+            30,
+            34
+          ],
+          "ego_next": [
+            31,
+            33
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 21,
+          "ego": [
+            31,
+            33
+          ],
+          "ego_next": [
+            32,
+            32
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 22,
+          "ego": [
+            32,
+            32
+          ],
+          "ego_next": [
+            33,
+            31
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 23,
+          "ego": [
+            33,
+            31
+          ],
+          "ego_next": [
+            34,
+            30
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 24,
+          "ego": [
+            34,
+            30
+          ],
+          "ego_next": [
+            35,
+            29
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 25,
+          "ego": [
+            35,
+            29
+          ],
+          "ego_next": [
+            36,
+            28
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 26,
+          "ego": [
+            36,
+            28
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 27,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            38,
+            26
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 28,
+          "ego": [
+            38,
+            26
+          ],
+          "ego_next": [
+            38,
+            25
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 29,
+          "ego": [
+            38,
+            25
+          ],
+          "ego_next": [
+            38,
+            24
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 30,
+          "ego": [
+            38,
+            24
+          ],
+          "ego_next": [
+            38,
+            23
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 31,
+          "ego": [
+            38,
+            23
+          ],
+          "ego_next": [
+            39,
+            23
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 32,
+          "ego": [
+            39,
+            23
+          ],
+          "ego_next": [
+            40,
+            23
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 33,
+          "ego": [
+            40,
+            23
+          ],
+          "ego_next": [
+            41,
+            23
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 34,
+          "ego": [
+            41,
+            23
+          ],
+          "ego_next": [
+            42,
+            23
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 35,
+          "ego": [
+            42,
+            23
+          ],
+          "ego_next": [
+            43,
+            22
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 36,
+          "ego": [
+            43,
+            22
+          ],
+          "ego_next": [
+            44,
+            21
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 37,
+          "ego": [
+            44,
+            21
+          ],
+          "ego_next": [
+            45,
+            20
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 38,
+          "ego": [
+            45,
+            20
+          ],
+          "ego_next": [
+            46,
+            19
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 39,
+          "ego": [
+            46,
+            19
+          ],
+          "ego_next": [
+            47,
+            18
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 40,
+          "ego": [
+            47,
+            18
+          ],
+          "ego_next": [
+            48,
+            17
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 41,
+          "ego": [
+            48,
+            17
+          ],
+          "ego_next": [
+            49,
+            16
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 42,
+          "ego": [
+            49,
+            16
+          ],
+          "ego_next": [
+            50,
+            15
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 43,
+          "ego": [
+            50,
+            15
+          ],
+          "ego_next": [
+            51,
+            14
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 44,
+          "ego": [
+            51,
+            14
+          ],
+          "ego_next": [
+            52,
+            13
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 45,
+          "ego": [
+            52,
+            13
+          ],
+          "ego_next": [
+            53,
+            12
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 46,
+          "ego": [
+            53,
+            12
+          ],
+          "ego_next": [
+            54,
+            11
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 47,
+          "ego": [
+            54,
+            11
+          ],
+          "ego_next": [
+            55,
+            10
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 48,
+          "ego": [
+            55,
+            10
+          ],
+          "ego_next": [
+            56,
+            9
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 49,
+          "ego": [
+            56,
+            9
+          ],
+          "ego_next": [
+            57,
+            8
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 50,
+          "ego": [
+            57,
+            8
+          ],
+          "ego_next": [
+            58,
+            7
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 51,
+          "ego": [
+            58,
+            7
+          ],
+          "ego_next": [
+            59,
+            6
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 52,
+          "ego": [
+            59,
+            6
+          ],
+          "ego_next": [
+            60,
+            5
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 53,
+          "ego": [
+            60,
+            5
+          ],
+          "ego_next": [
+            61,
+            4
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 54,
+          "ego": [
+            61,
+            4
+          ],
+          "ego_next": [
+            62,
+            3
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 55,
+          "ego": [
+            62,
+            3
+          ],
+          "ego_next": [
+            63,
+            2
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        },
+        {
+          "t": 56,
+          "ego": [
+            63,
+            2
+          ],
+          "ego_next": [
+            63,
+            1
+          ],
+          "actor": null,
+          "actor_next": null,
+          "held": false
+        }
+      ],
+      "discovery_events": [
+        {
+          "t": 27,
+          "cell": [
+            40,
+            27
+          ],
+          "ego": [
+            37,
+            27
+          ]
+        },
+        {
+          "t": 28,
+          "cell": [
+            40,
+            25
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 28,
+          "cell": [
+            40,
+            26
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 28,
+          "cell": [
+            40,
+            28
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 31,
+          "cell": [
+            40,
+            21
+          ],
+          "ego": [
+            38,
+            23
+          ]
+        },
+        {
+          "t": 33,
+          "cell": [
+            40,
+            20
+          ],
+          "ego": [
+            40,
+            23
+          ]
+        }
+      ],
+      "discovered_cells": [
+        [
+          40,
+          20
+        ],
+        [
+          40,
+          21
+        ],
+        [
+          40,
+          25
+        ],
+        [
+          40,
+          26
+        ],
+        [
+          40,
+          27
+        ],
+        [
+          40,
+          28
+        ]
+      ],
+      "checker": {
+        "steps": 57,
+        "waits": 0,
+        "collisions": 0,
+        "static_blocked_hits": 0,
+        "snowbank_hits": 0,
+        "min_ego_actor_m": null,
+        "discovered_cells": 6,
+        "discovery_audit_ok": true
+      }
+    },
+    "mixed_greedy": {
+      "reached": true,
+      "waits": 0,
+      "replans": 74,
+      "trace": [
+        {
+          "t": 0,
+          "ego": [
+            10,
+            35
+          ],
+          "ego_next": [
+            11,
+            35
+          ],
+          "actor": [
+            71,
+            23
+          ],
+          "actor_next": [
+            70,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 1,
+          "ego": [
+            11,
+            35
+          ],
+          "ego_next": [
+            12,
+            35
+          ],
+          "actor": [
+            70,
+            23
+          ],
+          "actor_next": [
+            69,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 2,
+          "ego": [
+            12,
+            35
+          ],
+          "ego_next": [
+            13,
+            35
+          ],
+          "actor": [
+            69,
+            23
+          ],
+          "actor_next": [
+            68,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 3,
+          "ego": [
+            13,
+            35
+          ],
+          "ego_next": [
+            14,
+            35
+          ],
+          "actor": [
+            68,
+            23
+          ],
+          "actor_next": [
+            67,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 4,
+          "ego": [
+            14,
+            35
+          ],
+          "ego_next": [
+            15,
+            35
+          ],
+          "actor": [
+            67,
+            23
+          ],
+          "actor_next": [
+            66,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 5,
+          "ego": [
+            15,
+            35
+          ],
+          "ego_next": [
+            16,
+            35
+          ],
+          "actor": [
+            66,
+            23
+          ],
+          "actor_next": [
+            65,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 6,
+          "ego": [
+            16,
+            35
+          ],
+          "ego_next": [
+            17,
+            35
+          ],
+          "actor": [
+            65,
+            23
+          ],
+          "actor_next": [
+            64,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 7,
+          "ego": [
+            17,
+            35
+          ],
+          "ego_next": [
+            18,
+            35
+          ],
+          "actor": [
+            64,
+            23
+          ],
+          "actor_next": [
+            63,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 8,
+          "ego": [
+            18,
+            35
+          ],
+          "ego_next": [
+            19,
+            35
+          ],
+          "actor": [
+            63,
+            23
+          ],
+          "actor_next": [
+            62,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 9,
+          "ego": [
+            19,
+            35
+          ],
+          "ego_next": [
+            20,
+            35
+          ],
+          "actor": [
+            62,
+            23
+          ],
+          "actor_next": [
+            61,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 10,
+          "ego": [
+            20,
+            35
+          ],
+          "ego_next": [
+            21,
+            35
+          ],
+          "actor": [
+            61,
+            23
+          ],
+          "actor_next": [
+            60,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 11,
+          "ego": [
+            21,
+            35
+          ],
+          "ego_next": [
+            22,
+            35
+          ],
+          "actor": [
+            60,
+            23
+          ],
+          "actor_next": [
+            59,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 12,
+          "ego": [
+            22,
+            35
+          ],
+          "ego_next": [
+            23,
+            35
+          ],
+          "actor": [
+            59,
+            23
+          ],
+          "actor_next": [
+            58,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 13,
+          "ego": [
+            23,
+            35
+          ],
+          "ego_next": [
+            24,
+            35
+          ],
+          "actor": [
+            58,
+            23
+          ],
+          "actor_next": [
+            57,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 14,
+          "ego": [
+            24,
+            35
+          ],
+          "ego_next": [
+            25,
+            35
+          ],
+          "actor": [
+            57,
+            23
+          ],
+          "actor_next": [
+            56,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 15,
+          "ego": [
+            25,
+            35
+          ],
+          "ego_next": [
+            26,
+            35
+          ],
+          "actor": [
+            56,
+            23
+          ],
+          "actor_next": [
+            55,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 16,
+          "ego": [
+            26,
+            35
+          ],
+          "ego_next": [
+            27,
+            35
+          ],
+          "actor": [
+            55,
+            23
+          ],
+          "actor_next": [
+            54,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 17,
+          "ego": [
+            27,
+            35
+          ],
+          "ego_next": [
+            28,
+            35
+          ],
+          "actor": [
+            54,
+            23
+          ],
+          "actor_next": [
+            53,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 18,
+          "ego": [
+            28,
+            35
+          ],
+          "ego_next": [
+            29,
+            35
+          ],
+          "actor": [
+            53,
+            23
+          ],
+          "actor_next": [
+            52,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 19,
+          "ego": [
+            29,
+            35
+          ],
+          "ego_next": [
+            30,
+            34
+          ],
+          "actor": [
+            52,
+            23
+          ],
+          "actor_next": [
+            51,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 20,
+          "ego": [
+            30,
+            34
+          ],
+          "ego_next": [
+            31,
+            33
+          ],
+          "actor": [
+            51,
+            23
+          ],
+          "actor_next": [
+            50,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 21,
+          "ego": [
+            31,
+            33
+          ],
+          "ego_next": [
+            32,
+            32
+          ],
+          "actor": [
+            50,
+            23
+          ],
+          "actor_next": [
+            49,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 22,
+          "ego": [
+            32,
+            32
+          ],
+          "ego_next": [
+            33,
+            31
+          ],
+          "actor": [
+            49,
+            23
+          ],
+          "actor_next": [
+            48,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 23,
+          "ego": [
+            33,
+            31
+          ],
+          "ego_next": [
+            34,
+            30
+          ],
+          "actor": [
+            48,
+            23
+          ],
+          "actor_next": [
+            47,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 24,
+          "ego": [
+            34,
+            30
+          ],
+          "ego_next": [
+            35,
+            29
+          ],
+          "actor": [
+            47,
+            23
+          ],
+          "actor_next": [
+            46,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 25,
+          "ego": [
+            35,
+            29
+          ],
+          "ego_next": [
+            36,
+            28
+          ],
+          "actor": [
+            46,
+            23
+          ],
+          "actor_next": [
+            45,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 26,
+          "ego": [
+            36,
+            28
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            45,
+            23
+          ],
+          "actor_next": [
+            44,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 27,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            38,
+            26
+          ],
+          "actor": [
+            44,
+            23
+          ],
+          "actor_next": [
+            43,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 28,
+          "ego": [
+            38,
+            26
+          ],
+          "ego_next": [
+            38,
+            25
+          ],
+          "actor": [
+            43,
+            23
+          ],
+          "actor_next": [
+            42,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 29,
+          "ego": [
+            38,
+            25
+          ],
+          "ego_next": [
+            38,
+            24
+          ],
+          "actor": [
+            42,
+            23
+          ],
+          "actor_next": [
+            41,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 30,
+          "ego": [
+            38,
+            24
+          ],
+          "ego_next": [
+            38,
+            23
+          ],
+          "actor": [
+            41,
+            23
+          ],
+          "actor_next": [
+            40,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 31,
+          "ego": [
+            38,
+            23
+          ],
+          "ego_next": [
+            38,
+            22
+          ],
+          "actor": [
+            40,
+            23
+          ],
+          "actor_next": [
+            39,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 32,
+          "ego": [
+            38,
+            22
+          ],
+          "ego_next": [
+            38,
+            21
+          ],
+          "actor": [
+            39,
+            23
+          ],
+          "actor_next": [
+            38,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 33,
+          "ego": [
+            38,
+            21
+          ],
+          "ego_next": [
+            38,
+            20
+          ],
+          "actor": [
+            38,
+            23
+          ],
+          "actor_next": [
+            37,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 34,
+          "ego": [
+            38,
+            20
+          ],
+          "ego_next": [
+            38,
+            19
+          ],
+          "actor": [
+            37,
+            23
+          ],
+          "actor_next": [
+            36,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 35,
+          "ego": [
+            38,
+            19
+          ],
+          "ego_next": [
+            38,
+            18
+          ],
+          "actor": [
+            36,
+            23
+          ],
+          "actor_next": [
+            35,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 36,
+          "ego": [
+            38,
+            18
+          ],
+          "ego_next": [
+            38,
+            17
+          ],
+          "actor": [
+            35,
+            23
+          ],
+          "actor_next": [
+            34,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 37,
+          "ego": [
+            38,
+            17
+          ],
+          "ego_next": [
+            38,
+            16
+          ],
+          "actor": [
+            34,
+            23
+          ],
+          "actor_next": [
+            33,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 38,
+          "ego": [
+            38,
+            16
+          ],
+          "ego_next": [
+            38,
+            15
+          ],
+          "actor": [
+            33,
+            23
+          ],
+          "actor_next": [
+            32,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 39,
+          "ego": [
+            38,
+            15
+          ],
+          "ego_next": [
+            38,
+            14
+          ],
+          "actor": [
+            32,
+            23
+          ],
+          "actor_next": [
+            31,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 40,
+          "ego": [
+            38,
+            14
+          ],
+          "ego_next": [
+            38,
+            13
+          ],
+          "actor": [
+            31,
+            23
+          ],
+          "actor_next": [
+            30,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 41,
+          "ego": [
+            38,
+            13
+          ],
+          "ego_next": [
+            38,
+            12
+          ],
+          "actor": [
+            30,
+            23
+          ],
+          "actor_next": [
+            29,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 42,
+          "ego": [
+            38,
+            12
+          ],
+          "ego_next": [
+            38,
+            11
+          ],
+          "actor": [
+            29,
+            23
+          ],
+          "actor_next": [
+            28,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 43,
+          "ego": [
+            38,
+            11
+          ],
+          "ego_next": [
+            38,
+            10
+          ],
+          "actor": [
+            28,
+            23
+          ],
+          "actor_next": [
+            27,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 44,
+          "ego": [
+            38,
+            10
+          ],
+          "ego_next": [
+            38,
+            9
+          ],
+          "actor": [
+            27,
+            23
+          ],
+          "actor_next": [
+            26,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 45,
+          "ego": [
+            38,
+            9
+          ],
+          "ego_next": [
+            38,
+            8
+          ],
+          "actor": [
+            26,
+            23
+          ],
+          "actor_next": [
+            25,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 46,
+          "ego": [
+            38,
+            8
+          ],
+          "ego_next": [
+            38,
+            7
+          ],
+          "actor": [
+            25,
+            23
+          ],
+          "actor_next": [
+            24,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 47,
+          "ego": [
+            38,
+            7
+          ],
+          "ego_next": [
+            38,
+            6
+          ],
+          "actor": [
+            24,
+            23
+          ],
+          "actor_next": [
+            23,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 48,
+          "ego": [
+            38,
+            6
+          ],
+          "ego_next": [
+            39,
+            6
+          ],
+          "actor": [
+            23,
+            23
+          ],
+          "actor_next": [
+            22,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 49,
+          "ego": [
+            39,
+            6
+          ],
+          "ego_next": [
+            40,
+            6
+          ],
+          "actor": [
+            22,
+            23
+          ],
+          "actor_next": [
+            21,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 50,
+          "ego": [
+            40,
+            6
+          ],
+          "ego_next": [
+            41,
+            6
+          ],
+          "actor": [
+            21,
+            23
+          ],
+          "actor_next": [
+            20,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 51,
+          "ego": [
+            41,
+            6
+          ],
+          "ego_next": [
+            42,
+            6
+          ],
+          "actor": [
+            20,
+            23
+          ],
+          "actor_next": [
+            19,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 52,
+          "ego": [
+            42,
+            6
+          ],
+          "ego_next": [
+            43,
+            6
+          ],
+          "actor": [
+            19,
+            23
+          ],
+          "actor_next": [
+            18,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 53,
+          "ego": [
+            43,
+            6
+          ],
+          "ego_next": [
+            44,
+            6
+          ],
+          "actor": [
+            18,
+            23
+          ],
+          "actor_next": [
+            17,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 54,
+          "ego": [
+            44,
+            6
+          ],
+          "ego_next": [
+            45,
+            6
+          ],
+          "actor": [
+            17,
+            23
+          ],
+          "actor_next": [
+            16,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 55,
+          "ego": [
+            45,
+            6
+          ],
+          "ego_next": [
+            46,
+            6
+          ],
+          "actor": [
+            16,
+            23
+          ],
+          "actor_next": [
+            15,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 56,
+          "ego": [
+            46,
+            6
+          ],
+          "ego_next": [
+            47,
+            6
+          ],
+          "actor": [
+            15,
+            23
+          ],
+          "actor_next": [
+            14,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 57,
+          "ego": [
+            47,
+            6
+          ],
+          "ego_next": [
+            48,
+            6
+          ],
+          "actor": [
+            14,
+            23
+          ],
+          "actor_next": [
+            13,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 58,
+          "ego": [
+            48,
+            6
+          ],
+          "ego_next": [
+            49,
+            6
+          ],
+          "actor": [
+            13,
+            23
+          ],
+          "actor_next": [
+            12,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 59,
+          "ego": [
+            49,
+            6
+          ],
+          "ego_next": [
+            50,
+            6
+          ],
+          "actor": [
+            12,
+            23
+          ],
+          "actor_next": [
+            11,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 60,
+          "ego": [
+            50,
+            6
+          ],
+          "ego_next": [
+            51,
+            6
+          ],
+          "actor": [
+            11,
+            23
+          ],
+          "actor_next": [
+            10,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 61,
+          "ego": [
+            51,
+            6
+          ],
+          "ego_next": [
+            52,
+            6
+          ],
+          "actor": [
+            10,
+            23
+          ],
+          "actor_next": [
+            9,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 62,
+          "ego": [
+            52,
+            6
+          ],
+          "ego_next": [
+            53,
+            6
+          ],
+          "actor": [
+            9,
+            23
+          ],
+          "actor_next": [
+            8,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 63,
+          "ego": [
+            53,
+            6
+          ],
+          "ego_next": [
+            54,
+            6
+          ],
+          "actor": [
+            8,
+            23
+          ],
+          "actor_next": [
+            7,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 64,
+          "ego": [
+            54,
+            6
+          ],
+          "ego_next": [
+            55,
+            6
+          ],
+          "actor": [
+            7,
+            23
+          ],
+          "actor_next": [
+            6,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 65,
+          "ego": [
+            55,
+            6
+          ],
+          "ego_next": [
+            56,
+            6
+          ],
+          "actor": [
+            6,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 66,
+          "ego": [
+            56,
+            6
+          ],
+          "ego_next": [
+            57,
+            6
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 67,
+          "ego": [
+            57,
+            6
+          ],
+          "ego_next": [
+            58,
+            6
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 68,
+          "ego": [
+            58,
+            6
+          ],
+          "ego_next": [
+            59,
+            5
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 69,
+          "ego": [
+            59,
+            5
+          ],
+          "ego_next": [
+            60,
+            4
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 70,
+          "ego": [
+            60,
+            4
+          ],
+          "ego_next": [
+            61,
+            3
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 71,
+          "ego": [
+            61,
+            3
+          ],
+          "ego_next": [
+            62,
+            2
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 72,
+          "ego": [
+            62,
+            2
+          ],
+          "ego_next": [
+            63,
+            2
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 73,
+          "ego": [
+            63,
+            2
+          ],
+          "ego_next": [
+            63,
+            1
+          ],
+          "actor": [
+            5,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        }
+      ],
+      "discovery_events": [
+        {
+          "t": 27,
+          "cell": [
+            40,
+            27
+          ],
+          "ego": [
+            37,
+            27
+          ]
+        },
+        {
+          "t": 28,
+          "cell": [
+            40,
+            25
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 28,
+          "cell": [
+            40,
+            26
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 28,
+          "cell": [
+            40,
+            28
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 31,
+          "cell": [
+            40,
+            21
+          ],
+          "ego": [
+            38,
+            23
+          ]
+        },
+        {
+          "t": 32,
+          "cell": [
+            40,
+            20
+          ],
+          "ego": [
+            38,
+            22
+          ]
+        },
+        {
+          "t": 33,
+          "cell": [
+            40,
+            19
+          ],
+          "ego": [
+            38,
+            21
+          ]
+        },
+        {
+          "t": 34,
+          "cell": [
+            40,
+            18
+          ],
+          "ego": [
+            38,
+            20
+          ]
+        },
+        {
+          "t": 35,
+          "cell": [
+            40,
+            17
+          ],
+          "ego": [
+            38,
+            19
+          ]
+        },
+        {
+          "t": 36,
+          "cell": [
+            40,
+            16
+          ],
+          "ego": [
+            38,
+            18
+          ]
+        },
+        {
+          "t": 37,
+          "cell": [
+            40,
+            15
+          ],
+          "ego": [
+            38,
+            17
+          ]
+        },
+        {
+          "t": 38,
+          "cell": [
+            40,
+            14
+          ],
+          "ego": [
+            38,
+            16
+          ]
+        },
+        {
+          "t": 39,
+          "cell": [
+            40,
+            13
+          ],
+          "ego": [
+            38,
+            15
+          ]
+        },
+        {
+          "t": 40,
+          "cell": [
+            40,
+            12
+          ],
+          "ego": [
+            38,
+            14
+          ]
+        },
+        {
+          "t": 41,
+          "cell": [
+            40,
+            11
+          ],
+          "ego": [
+            38,
+            13
+          ]
+        },
+        {
+          "t": 42,
+          "cell": [
+            40,
+            10
+          ],
+          "ego": [
+            38,
+            12
+          ]
+        },
+        {
+          "t": 43,
+          "cell": [
+            40,
+            9
+          ],
+          "ego": [
+            38,
+            11
+          ]
+        },
+        {
+          "t": 44,
+          "cell": [
+            40,
+            8
+          ],
+          "ego": [
+            38,
+            10
+          ]
+        }
+      ],
+      "discovered_cells": [
+        [
+          40,
+          8
+        ],
+        [
+          40,
+          9
+        ],
+        [
+          40,
+          10
+        ],
+        [
+          40,
+          11
+        ],
+        [
+          40,
+          12
+        ],
+        [
+          40,
+          13
+        ],
+        [
+          40,
+          14
+        ],
+        [
+          40,
+          15
+        ],
+        [
+          40,
+          16
+        ],
+        [
+          40,
+          17
+        ],
+        [
+          40,
+          18
+        ],
+        [
+          40,
+          19
+        ],
+        [
+          40,
+          20
+        ],
+        [
+          40,
+          21
+        ],
+        [
+          40,
+          25
+        ],
+        [
+          40,
+          26
+        ],
+        [
+          40,
+          27
+        ],
+        [
+          40,
+          28
+        ]
+      ],
+      "checker": {
+        "steps": 74,
+        "waits": 0,
+        "collisions": 0,
+        "static_blocked_hits": 0,
+        "snowbank_hits": 0,
+        "min_ego_actor_m": 1.41,
+        "discovered_cells": 18,
+        "discovery_audit_ok": true
+      }
+    },
+    "mixed_wait": {
+      "reached": true,
+      "waits": 9,
+      "replans": 66,
+      "trace": [
+        {
+          "t": 0,
+          "ego": [
+            10,
+            35
+          ],
+          "ego_next": [
+            11,
+            35
+          ],
+          "actor": [
+            71,
+            23
+          ],
+          "actor_next": [
+            70,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 1,
+          "ego": [
+            11,
+            35
+          ],
+          "ego_next": [
+            12,
+            35
+          ],
+          "actor": [
+            70,
+            23
+          ],
+          "actor_next": [
+            69,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 2,
+          "ego": [
+            12,
+            35
+          ],
+          "ego_next": [
+            13,
+            35
+          ],
+          "actor": [
+            69,
+            23
+          ],
+          "actor_next": [
+            68,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 3,
+          "ego": [
+            13,
+            35
+          ],
+          "ego_next": [
+            14,
+            35
+          ],
+          "actor": [
+            68,
+            23
+          ],
+          "actor_next": [
+            67,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 4,
+          "ego": [
+            14,
+            35
+          ],
+          "ego_next": [
+            15,
+            35
+          ],
+          "actor": [
+            67,
+            23
+          ],
+          "actor_next": [
+            66,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 5,
+          "ego": [
+            15,
+            35
+          ],
+          "ego_next": [
+            16,
+            35
+          ],
+          "actor": [
+            66,
+            23
+          ],
+          "actor_next": [
+            65,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 6,
+          "ego": [
+            16,
+            35
+          ],
+          "ego_next": [
+            17,
+            35
+          ],
+          "actor": [
+            65,
+            23
+          ],
+          "actor_next": [
+            64,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 7,
+          "ego": [
+            17,
+            35
+          ],
+          "ego_next": [
+            18,
+            35
+          ],
+          "actor": [
+            64,
+            23
+          ],
+          "actor_next": [
+            63,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 8,
+          "ego": [
+            18,
+            35
+          ],
+          "ego_next": [
+            19,
+            35
+          ],
+          "actor": [
+            63,
+            23
+          ],
+          "actor_next": [
+            62,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 9,
+          "ego": [
+            19,
+            35
+          ],
+          "ego_next": [
+            20,
+            35
+          ],
+          "actor": [
+            62,
+            23
+          ],
+          "actor_next": [
+            61,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 10,
+          "ego": [
+            20,
+            35
+          ],
+          "ego_next": [
+            21,
+            35
+          ],
+          "actor": [
+            61,
+            23
+          ],
+          "actor_next": [
+            60,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 11,
+          "ego": [
+            21,
+            35
+          ],
+          "ego_next": [
+            22,
+            35
+          ],
+          "actor": [
+            60,
+            23
+          ],
+          "actor_next": [
+            59,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 12,
+          "ego": [
+            22,
+            35
+          ],
+          "ego_next": [
+            23,
+            35
+          ],
+          "actor": [
+            59,
+            23
+          ],
+          "actor_next": [
+            58,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 13,
+          "ego": [
+            23,
+            35
+          ],
+          "ego_next": [
+            24,
+            35
+          ],
+          "actor": [
+            58,
+            23
+          ],
+          "actor_next": [
+            57,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 14,
+          "ego": [
+            24,
+            35
+          ],
+          "ego_next": [
+            25,
+            35
+          ],
+          "actor": [
+            57,
+            23
+          ],
+          "actor_next": [
+            56,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 15,
+          "ego": [
+            25,
+            35
+          ],
+          "ego_next": [
+            26,
+            35
+          ],
+          "actor": [
+            56,
+            23
+          ],
+          "actor_next": [
+            55,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 16,
+          "ego": [
+            26,
+            35
+          ],
+          "ego_next": [
+            27,
+            35
+          ],
+          "actor": [
+            55,
+            23
+          ],
+          "actor_next": [
+            54,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 17,
+          "ego": [
+            27,
+            35
+          ],
+          "ego_next": [
+            28,
+            35
+          ],
+          "actor": [
+            54,
+            23
+          ],
+          "actor_next": [
+            53,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 18,
+          "ego": [
+            28,
+            35
+          ],
+          "ego_next": [
+            29,
+            35
+          ],
+          "actor": [
+            53,
+            23
+          ],
+          "actor_next": [
+            52,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 19,
+          "ego": [
+            29,
+            35
+          ],
+          "ego_next": [
+            30,
+            34
+          ],
+          "actor": [
+            52,
+            23
+          ],
+          "actor_next": [
+            51,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 20,
+          "ego": [
+            30,
+            34
+          ],
+          "ego_next": [
+            31,
+            33
+          ],
+          "actor": [
+            51,
+            23
+          ],
+          "actor_next": [
+            50,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 21,
+          "ego": [
+            31,
+            33
+          ],
+          "ego_next": [
+            32,
+            32
+          ],
+          "actor": [
+            50,
+            23
+          ],
+          "actor_next": [
+            49,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 22,
+          "ego": [
+            32,
+            32
+          ],
+          "ego_next": [
+            33,
+            31
+          ],
+          "actor": [
+            49,
+            23
+          ],
+          "actor_next": [
+            48,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 23,
+          "ego": [
+            33,
+            31
+          ],
+          "ego_next": [
+            34,
+            30
+          ],
+          "actor": [
+            48,
+            23
+          ],
+          "actor_next": [
+            47,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 24,
+          "ego": [
+            34,
+            30
+          ],
+          "ego_next": [
+            35,
+            29
+          ],
+          "actor": [
+            47,
+            23
+          ],
+          "actor_next": [
+            46,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 25,
+          "ego": [
+            35,
+            29
+          ],
+          "ego_next": [
+            36,
+            28
+          ],
+          "actor": [
+            46,
+            23
+          ],
+          "actor_next": [
+            45,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 26,
+          "ego": [
+            36,
+            28
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            45,
+            23
+          ],
+          "actor_next": [
+            44,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 27,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            44,
+            23
+          ],
+          "actor_next": [
+            43,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 28,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            43,
+            23
+          ],
+          "actor_next": [
+            42,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 29,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            42,
+            23
+          ],
+          "actor_next": [
+            41,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 30,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            41,
+            23
+          ],
+          "actor_next": [
+            40,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 31,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            40,
+            23
+          ],
+          "actor_next": [
+            39,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 32,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            39,
+            23
+          ],
+          "actor_next": [
+            38,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 33,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            38,
+            23
+          ],
+          "actor_next": [
+            37,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 34,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            37,
+            23
+          ],
+          "actor_next": [
+            36,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 35,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            36,
+            23
+          ],
+          "actor_next": [
+            35,
+            23
+          ],
+          "held": true
+        },
+        {
+          "t": 36,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            38,
+            26
+          ],
+          "actor": [
+            35,
+            23
+          ],
+          "actor_next": [
+            34,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 37,
+          "ego": [
+            38,
+            26
+          ],
+          "ego_next": [
+            38,
+            25
+          ],
+          "actor": [
+            34,
+            23
+          ],
+          "actor_next": [
+            33,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 38,
+          "ego": [
+            38,
+            25
+          ],
+          "ego_next": [
+            38,
+            24
+          ],
+          "actor": [
+            33,
+            23
+          ],
+          "actor_next": [
+            32,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 39,
+          "ego": [
+            38,
+            24
+          ],
+          "ego_next": [
+            38,
+            23
+          ],
+          "actor": [
+            32,
+            23
+          ],
+          "actor_next": [
+            31,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 40,
+          "ego": [
+            38,
+            23
+          ],
+          "ego_next": [
+            39,
+            23
+          ],
+          "actor": [
+            31,
+            23
+          ],
+          "actor_next": [
+            30,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 41,
+          "ego": [
+            39,
+            23
+          ],
+          "ego_next": [
+            40,
+            23
+          ],
+          "actor": [
+            30,
+            23
+          ],
+          "actor_next": [
+            29,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 42,
+          "ego": [
+            40,
+            23
+          ],
+          "ego_next": [
+            41,
+            23
+          ],
+          "actor": [
+            29,
+            23
+          ],
+          "actor_next": [
+            28,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 43,
+          "ego": [
+            41,
+            23
+          ],
+          "ego_next": [
+            42,
+            23
+          ],
+          "actor": [
+            28,
+            23
+          ],
+          "actor_next": [
+            27,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 44,
+          "ego": [
+            42,
+            23
+          ],
+          "ego_next": [
+            43,
+            22
+          ],
+          "actor": [
+            27,
+            23
+          ],
+          "actor_next": [
+            26,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 45,
+          "ego": [
+            43,
+            22
+          ],
+          "ego_next": [
+            44,
+            21
+          ],
+          "actor": [
+            26,
+            23
+          ],
+          "actor_next": [
+            25,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 46,
+          "ego": [
+            44,
+            21
+          ],
+          "ego_next": [
+            45,
+            20
+          ],
+          "actor": [
+            25,
+            23
+          ],
+          "actor_next": [
+            24,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 47,
+          "ego": [
+            45,
+            20
+          ],
+          "ego_next": [
+            46,
+            19
+          ],
+          "actor": [
+            24,
+            23
+          ],
+          "actor_next": [
+            23,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 48,
+          "ego": [
+            46,
+            19
+          ],
+          "ego_next": [
+            47,
+            18
+          ],
+          "actor": [
+            23,
+            23
+          ],
+          "actor_next": [
+            22,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 49,
+          "ego": [
+            47,
+            18
+          ],
+          "ego_next": [
+            48,
+            17
+          ],
+          "actor": [
+            22,
+            23
+          ],
+          "actor_next": [
+            21,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 50,
+          "ego": [
+            48,
+            17
+          ],
+          "ego_next": [
+            49,
+            16
+          ],
+          "actor": [
+            21,
+            23
+          ],
+          "actor_next": [
+            20,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 51,
+          "ego": [
+            49,
+            16
+          ],
+          "ego_next": [
+            50,
+            15
+          ],
+          "actor": [
+            20,
+            23
+          ],
+          "actor_next": [
+            19,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 52,
+          "ego": [
+            50,
+            15
+          ],
+          "ego_next": [
+            51,
+            14
+          ],
+          "actor": [
+            19,
+            23
+          ],
+          "actor_next": [
+            18,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 53,
+          "ego": [
+            51,
+            14
+          ],
+          "ego_next": [
+            52,
+            13
+          ],
+          "actor": [
+            18,
+            23
+          ],
+          "actor_next": [
+            17,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 54,
+          "ego": [
+            52,
+            13
+          ],
+          "ego_next": [
+            53,
+            12
+          ],
+          "actor": [
+            17,
+            23
+          ],
+          "actor_next": [
+            16,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 55,
+          "ego": [
+            53,
+            12
+          ],
+          "ego_next": [
+            54,
+            11
+          ],
+          "actor": [
+            16,
+            23
+          ],
+          "actor_next": [
+            15,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 56,
+          "ego": [
+            54,
+            11
+          ],
+          "ego_next": [
+            55,
+            10
+          ],
+          "actor": [
+            15,
+            23
+          ],
+          "actor_next": [
+            14,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 57,
+          "ego": [
+            55,
+            10
+          ],
+          "ego_next": [
+            56,
+            9
+          ],
+          "actor": [
+            14,
+            23
+          ],
+          "actor_next": [
+            13,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 58,
+          "ego": [
+            56,
+            9
+          ],
+          "ego_next": [
+            57,
+            8
+          ],
+          "actor": [
+            13,
+            23
+          ],
+          "actor_next": [
+            12,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 59,
+          "ego": [
+            57,
+            8
+          ],
+          "ego_next": [
+            58,
+            7
+          ],
+          "actor": [
+            12,
+            23
+          ],
+          "actor_next": [
+            11,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 60,
+          "ego": [
+            58,
+            7
+          ],
+          "ego_next": [
+            59,
+            6
+          ],
+          "actor": [
+            11,
+            23
+          ],
+          "actor_next": [
+            10,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 61,
+          "ego": [
+            59,
+            6
+          ],
+          "ego_next": [
+            60,
+            5
+          ],
+          "actor": [
+            10,
+            23
+          ],
+          "actor_next": [
+            9,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 62,
+          "ego": [
+            60,
+            5
+          ],
+          "ego_next": [
+            61,
+            4
+          ],
+          "actor": [
+            9,
+            23
+          ],
+          "actor_next": [
+            8,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 63,
+          "ego": [
+            61,
+            4
+          ],
+          "ego_next": [
+            62,
+            3
+          ],
+          "actor": [
+            8,
+            23
+          ],
+          "actor_next": [
+            7,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 64,
+          "ego": [
+            62,
+            3
+          ],
+          "ego_next": [
+            63,
+            2
+          ],
+          "actor": [
+            7,
+            23
+          ],
+          "actor_next": [
+            6,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 65,
+          "ego": [
+            63,
+            2
+          ],
+          "ego_next": [
+            63,
+            1
+          ],
+          "actor": [
+            6,
+            23
+          ],
+          "actor_next": [
+            5,
+            23
+          ],
+          "held": false
+        }
+      ],
+      "discovery_events": [
+        {
+          "t": 27,
+          "cell": [
+            40,
+            27
+          ],
+          "ego": [
+            37,
+            27
+          ]
+        },
+        {
+          "t": 37,
+          "cell": [
+            40,
+            25
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 37,
+          "cell": [
+            40,
+            26
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 37,
+          "cell": [
+            40,
+            28
+          ],
+          "ego": [
+            38,
+            26
+          ]
+        },
+        {
+          "t": 40,
+          "cell": [
+            40,
+            21
+          ],
+          "ego": [
+            38,
+            23
+          ]
+        },
+        {
+          "t": 42,
+          "cell": [
+            40,
+            20
+          ],
+          "ego": [
+            40,
+            23
+          ]
+        }
+      ],
+      "discovered_cells": [
+        [
+          40,
+          20
+        ],
+        [
+          40,
+          21
+        ],
+        [
+          40,
+          25
+        ],
+        [
+          40,
+          26
+        ],
+        [
+          40,
+          27
+        ],
+        [
+          40,
+          28
+        ]
+      ],
+      "checker": {
+        "steps": 66,
+        "waits": 9,
+        "collisions": 0,
+        "static_blocked_hits": 0,
+        "snowbank_hits": 0,
+        "min_ego_actor_m": 4.0,
+        "discovered_cells": 6,
+        "discovery_audit_ok": true
+      }
+    },
+    "mixed_naive": {
+      "reached": true,
+      "waits": 0,
+      "replans": 54,
+      "trace": [
+        {
+          "t": 0,
+          "ego": [
+            10,
+            35
+          ],
+          "ego_next": [
+            11,
+            35
+          ],
+          "actor": [
+            71,
+            23
+          ],
+          "actor_next": [
+            70,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 1,
+          "ego": [
+            11,
+            35
+          ],
+          "ego_next": [
+            12,
+            35
+          ],
+          "actor": [
+            70,
+            23
+          ],
+          "actor_next": [
+            69,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 2,
+          "ego": [
+            12,
+            35
+          ],
+          "ego_next": [
+            13,
+            35
+          ],
+          "actor": [
+            69,
+            23
+          ],
+          "actor_next": [
+            68,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 3,
+          "ego": [
+            13,
+            35
+          ],
+          "ego_next": [
+            14,
+            35
+          ],
+          "actor": [
+            68,
+            23
+          ],
+          "actor_next": [
+            67,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 4,
+          "ego": [
+            14,
+            35
+          ],
+          "ego_next": [
+            15,
+            35
+          ],
+          "actor": [
+            67,
+            23
+          ],
+          "actor_next": [
+            66,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 5,
+          "ego": [
+            15,
+            35
+          ],
+          "ego_next": [
+            16,
+            35
+          ],
+          "actor": [
+            66,
+            23
+          ],
+          "actor_next": [
+            65,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 6,
+          "ego": [
+            16,
+            35
+          ],
+          "ego_next": [
+            17,
+            35
+          ],
+          "actor": [
+            65,
+            23
+          ],
+          "actor_next": [
+            64,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 7,
+          "ego": [
+            17,
+            35
+          ],
+          "ego_next": [
+            18,
+            35
+          ],
+          "actor": [
+            64,
+            23
+          ],
+          "actor_next": [
+            63,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 8,
+          "ego": [
+            18,
+            35
+          ],
+          "ego_next": [
+            19,
+            35
+          ],
+          "actor": [
+            63,
+            23
+          ],
+          "actor_next": [
+            62,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 9,
+          "ego": [
+            19,
+            35
+          ],
+          "ego_next": [
+            20,
+            35
+          ],
+          "actor": [
+            62,
+            23
+          ],
+          "actor_next": [
+            61,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 10,
+          "ego": [
+            20,
+            35
+          ],
+          "ego_next": [
+            21,
+            35
+          ],
+          "actor": [
+            61,
+            23
+          ],
+          "actor_next": [
+            60,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 11,
+          "ego": [
+            21,
+            35
+          ],
+          "ego_next": [
+            22,
+            35
+          ],
+          "actor": [
+            60,
+            23
+          ],
+          "actor_next": [
+            59,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 12,
+          "ego": [
+            22,
+            35
+          ],
+          "ego_next": [
+            23,
+            35
+          ],
+          "actor": [
+            59,
+            23
+          ],
+          "actor_next": [
+            58,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 13,
+          "ego": [
+            23,
+            35
+          ],
+          "ego_next": [
+            24,
+            35
+          ],
+          "actor": [
+            58,
+            23
+          ],
+          "actor_next": [
+            57,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 14,
+          "ego": [
+            24,
+            35
+          ],
+          "ego_next": [
+            25,
+            35
+          ],
+          "actor": [
+            57,
+            23
+          ],
+          "actor_next": [
+            56,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 15,
+          "ego": [
+            25,
+            35
+          ],
+          "ego_next": [
+            26,
+            35
+          ],
+          "actor": [
+            56,
+            23
+          ],
+          "actor_next": [
+            55,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 16,
+          "ego": [
+            26,
+            35
+          ],
+          "ego_next": [
+            27,
+            35
+          ],
+          "actor": [
+            55,
+            23
+          ],
+          "actor_next": [
+            54,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 17,
+          "ego": [
+            27,
+            35
+          ],
+          "ego_next": [
+            28,
+            35
+          ],
+          "actor": [
+            54,
+            23
+          ],
+          "actor_next": [
+            53,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 18,
+          "ego": [
+            28,
+            35
+          ],
+          "ego_next": [
+            29,
+            35
+          ],
+          "actor": [
+            53,
+            23
+          ],
+          "actor_next": [
+            52,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 19,
+          "ego": [
+            29,
+            35
+          ],
+          "ego_next": [
+            30,
+            34
+          ],
+          "actor": [
+            52,
+            23
+          ],
+          "actor_next": [
+            51,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 20,
+          "ego": [
+            30,
+            34
+          ],
+          "ego_next": [
+            31,
+            33
+          ],
+          "actor": [
+            51,
+            23
+          ],
+          "actor_next": [
+            50,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 21,
+          "ego": [
+            31,
+            33
+          ],
+          "ego_next": [
+            32,
+            32
+          ],
+          "actor": [
+            50,
+            23
+          ],
+          "actor_next": [
+            49,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 22,
+          "ego": [
+            32,
+            32
+          ],
+          "ego_next": [
+            33,
+            31
+          ],
+          "actor": [
+            49,
+            23
+          ],
+          "actor_next": [
+            48,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 23,
+          "ego": [
+            33,
+            31
+          ],
+          "ego_next": [
+            34,
+            30
+          ],
+          "actor": [
+            48,
+            23
+          ],
+          "actor_next": [
+            47,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 24,
+          "ego": [
+            34,
+            30
+          ],
+          "ego_next": [
+            35,
+            29
+          ],
+          "actor": [
+            47,
+            23
+          ],
+          "actor_next": [
+            46,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 25,
+          "ego": [
+            35,
+            29
+          ],
+          "ego_next": [
+            36,
+            28
+          ],
+          "actor": [
+            46,
+            23
+          ],
+          "actor_next": [
+            45,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 26,
+          "ego": [
+            36,
+            28
+          ],
+          "ego_next": [
+            37,
+            27
+          ],
+          "actor": [
+            45,
+            23
+          ],
+          "actor_next": [
+            44,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 27,
+          "ego": [
+            37,
+            27
+          ],
+          "ego_next": [
+            38,
+            26
+          ],
+          "actor": [
+            44,
+            23
+          ],
+          "actor_next": [
+            43,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 28,
+          "ego": [
+            38,
+            26
+          ],
+          "ego_next": [
+            39,
+            25
+          ],
+          "actor": [
+            43,
+            23
+          ],
+          "actor_next": [
+            42,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 29,
+          "ego": [
+            39,
+            25
+          ],
+          "ego_next": [
+            40,
+            24
+          ],
+          "actor": [
+            42,
+            23
+          ],
+          "actor_next": [
+            41,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 30,
+          "ego": [
+            40,
+            24
+          ],
+          "ego_next": [
+            41,
+            23
+          ],
+          "actor": [
+            41,
+            23
+          ],
+          "actor_next": [
+            40,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 31,
+          "ego": [
+            41,
+            23
+          ],
+          "ego_next": [
+            42,
+            22
+          ],
+          "actor": [
+            40,
+            23
+          ],
+          "actor_next": [
+            39,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 32,
+          "ego": [
+            42,
+            22
+          ],
+          "ego_next": [
+            43,
+            21
+          ],
+          "actor": [
+            39,
+            23
+          ],
+          "actor_next": [
+            38,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 33,
+          "ego": [
+            43,
+            21
+          ],
+          "ego_next": [
+            44,
+            20
+          ],
+          "actor": [
+            38,
+            23
+          ],
+          "actor_next": [
+            37,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 34,
+          "ego": [
+            44,
+            20
+          ],
+          "ego_next": [
+            45,
+            19
+          ],
+          "actor": [
+            37,
+            23
+          ],
+          "actor_next": [
+            36,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 35,
+          "ego": [
+            45,
+            19
+          ],
+          "ego_next": [
+            46,
+            18
+          ],
+          "actor": [
+            36,
+            23
+          ],
+          "actor_next": [
+            35,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 36,
+          "ego": [
+            46,
+            18
+          ],
+          "ego_next": [
+            47,
+            17
+          ],
+          "actor": [
+            35,
+            23
+          ],
+          "actor_next": [
+            34,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 37,
+          "ego": [
+            47,
+            17
+          ],
+          "ego_next": [
+            48,
+            16
+          ],
+          "actor": [
+            34,
+            23
+          ],
+          "actor_next": [
+            33,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 38,
+          "ego": [
+            48,
+            16
+          ],
+          "ego_next": [
+            49,
+            15
+          ],
+          "actor": [
+            33,
+            23
+          ],
+          "actor_next": [
+            32,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 39,
+          "ego": [
+            49,
+            15
+          ],
+          "ego_next": [
+            50,
+            14
+          ],
+          "actor": [
+            32,
+            23
+          ],
+          "actor_next": [
+            31,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 40,
+          "ego": [
+            50,
+            14
+          ],
+          "ego_next": [
+            51,
+            13
+          ],
+          "actor": [
+            31,
+            23
+          ],
+          "actor_next": [
+            30,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 41,
+          "ego": [
+            51,
+            13
+          ],
+          "ego_next": [
+            52,
+            12
+          ],
+          "actor": [
+            30,
+            23
+          ],
+          "actor_next": [
+            29,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 42,
+          "ego": [
+            52,
+            12
+          ],
+          "ego_next": [
+            53,
+            11
+          ],
+          "actor": [
+            29,
+            23
+          ],
+          "actor_next": [
+            28,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 43,
+          "ego": [
+            53,
+            11
+          ],
+          "ego_next": [
+            54,
+            10
+          ],
+          "actor": [
+            28,
+            23
+          ],
+          "actor_next": [
+            27,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 44,
+          "ego": [
+            54,
+            10
+          ],
+          "ego_next": [
+            55,
+            9
+          ],
+          "actor": [
+            27,
+            23
+          ],
+          "actor_next": [
+            26,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 45,
+          "ego": [
+            55,
+            9
+          ],
+          "ego_next": [
+            56,
+            8
+          ],
+          "actor": [
+            26,
+            23
+          ],
+          "actor_next": [
+            25,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 46,
+          "ego": [
+            56,
+            8
+          ],
+          "ego_next": [
+            57,
+            7
+          ],
+          "actor": [
+            25,
+            23
+          ],
+          "actor_next": [
+            24,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 47,
+          "ego": [
+            57,
+            7
+          ],
+          "ego_next": [
+            58,
+            6
+          ],
+          "actor": [
+            24,
+            23
+          ],
+          "actor_next": [
+            23,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 48,
+          "ego": [
+            58,
+            6
+          ],
+          "ego_next": [
+            59,
+            5
+          ],
+          "actor": [
+            23,
+            23
+          ],
+          "actor_next": [
+            22,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 49,
+          "ego": [
+            59,
+            5
+          ],
+          "ego_next": [
+            60,
+            4
+          ],
+          "actor": [
+            22,
+            23
+          ],
+          "actor_next": [
+            21,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 50,
+          "ego": [
+            60,
+            4
+          ],
+          "ego_next": [
+            61,
+            3
+          ],
+          "actor": [
+            21,
+            23
+          ],
+          "actor_next": [
+            20,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 51,
+          "ego": [
+            61,
+            3
+          ],
+          "ego_next": [
+            62,
+            2
+          ],
+          "actor": [
+            20,
+            23
+          ],
+          "actor_next": [
+            19,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 52,
+          "ego": [
+            62,
+            2
+          ],
+          "ego_next": [
+            63,
+            2
+          ],
+          "actor": [
+            19,
+            23
+          ],
+          "actor_next": [
+            18,
+            23
+          ],
+          "held": false
+        },
+        {
+          "t": 53,
+          "ego": [
+            63,
+            2
+          ],
+          "ego_next": [
+            63,
+            1
+          ],
+          "actor": [
+            18,
+            23
+          ],
+          "actor_next": [
+            17,
+            23
+          ],
+          "held": false
+        }
+      ],
+      "discovery_events": [],
+      "discovered_cells": [],
+      "checker": {
+        "steps": 54,
+        "waits": 0,
+        "collisions": 1,
+        "static_blocked_hits": 0,
+        "snowbank_hits": 0,
+        "min_ego_actor_m": 0.0,
+        "discovered_cells": 0,
+        "discovery_audit_ok": true
+      }
+    }
+  }
+}
