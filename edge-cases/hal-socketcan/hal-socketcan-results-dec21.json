@@ -1,0 +1,132 @@
+{
+  "build": "hal-socketcan synthetic mock dec21",
+  "fence": "synthetic mock, no kernel SocketCAN/hardware/vehicle claim",
+  "contract": {
+    "cmd_id": "0x180",
+    "status_id": "0x280",
+    "rate_hz": 50,
+    "watchdog_s": 0.1,
+    "steer_limit_rad": 0.6,
+    "accel_range_mps2": [
+      -3.0,
+      2.0
+    ]
+  },
+  "arms": [
+    {
+      "arm": "nominal",
+      "sent": 1250,
+      "dropped": 0,
+      "corrupted": 0,
+      "accepted": 1250,
+      "rejected": {},
+      "final_x_m": 61.579,
+      "final_y_m": 9.359,
+      "final_v_mps": 0.0,
+      "max_abs_steer_cmd_rad": 0.04,
+      "max_abs_accel_cmd_mps2": 2.0,
+      "failsafe_events": [],
+      "failsafe_total_s": 0
+    },
+    {
+      "arm": "drop_burst",
+      "sent": 1250,
+      "dropped": 20,
+      "corrupted": 0,
+      "accepted": 1230,
+      "rejected": {},
+      "final_x_m": 61.579,
+      "final_y_m": 8.442,
+      "final_v_mps": 0.0,
+      "max_abs_steer_cmd_rad": 0.04,
+      "max_abs_accel_cmd_mps2": 2.0,
+      "failsafe_events": [
+        [
+          5.1,
+          5.42
+        ]
+      ],
+      "failsafe_total_s": 0.32
+    },
+    {
+      "arm": "corrupt",
+      "sent": 1250,
+      "dropped": 0,
+      "corrupted": 125,
+      "accepted": 1125,
+      "rejected": {
+        "bad_crc": 125
+      },
+      "final_x_m": 61.577,
+      "final_y_m": 9.357,
+      "final_v_mps": 0.0,
+      "max_abs_steer_cmd_rad": 0.04,
+      "max_abs_accel_cmd_mps2": 2.0,
+      "failsafe_events": [],
+      "failsafe_total_s": 0
+    },
+    {
+      "arm": "stale_counter",
+      "sent": 1250,
+      "dropped": 0,
+      "corrupted": 0,
+      "accepted": 1231,
+      "rejected": {
+        "stale_counter": 19
+      },
+      "final_x_m": 61.579,
+      "final_y_m": 9.43,
+      "final_v_mps": 0.0,
+      "max_abs_steer_cmd_rad": 0.04,
+      "max_abs_accel_cmd_mps2": 2.0,
+      "failsafe_events": [
+        [
+          8.12,
+          8.42
+        ]
+      ],
+      "failsafe_total_s": 0.3
+    },
+    {
+      "arm": "estop",
+      "sent": 1250,
+      "dropped": 0,
+      "corrupted": 0,
+      "accepted": 1250,
+      "rejected": {},
+      "final_x_m": 36.6,
+      "final_y_m": 6.017,
+      "final_v_mps": 0.0,
+      "max_abs_steer_cmd_rad": 0.04,
+      "max_abs_accel_cmd_mps2": 2.0,
+      "failsafe_events": [
+        [
+          8.02,
+          25.0
+        ]
+      ],
+      "failsafe_total_s": 16.98
+    }
+  ],
+  "bars": {
+    "nominal_reaches_target": true,
+    "nominal_stopped": true,
+    "nominal_no_failsafe": true,
+    "nominal_all_accepted": true,
+    "drop_burst_failsafe_fires": true,
+    "drop_burst_recovers_and_reaches": true,
+    "corrupt_all_rejected_crc": true,
+    "corrupt_no_failsafe": true,
+    "corrupt_still_reaches": true,
+    "stale_counter_rejected": true,
+    "stale_failsafe_fires": true,
+    "stale_recovers_and_reaches": true,
+    "estop_stops_short": true,
+    "estop_failsafe_held": true,
+    "commands_within_contract": true,
+    "traces_monotonic": true,
+    "codec_roundtrip_and_rejects": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}
