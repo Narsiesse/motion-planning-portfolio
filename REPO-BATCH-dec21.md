@@ -57,3 +57,12 @@ Research count 36/50 unchanged; misses stand, listed below.
 ## Fence
 Each item: prediction registered first, independent checker, seat run is the claim.
 Desk grade for this batch pack: (a) generator/checker ran; seat copy/commit still owed.
+
+<!-- DEC21-CORRECTED-MANIFEST-START -->
+## Dec 21 corrected counts
+- 43 items: 37 PASS, 5 MISS_STANDS, 1 BLOCKED.
+- NightOwls stage 2 PASS: fine-tuned beat pretrained recall at 0.1 FP/image, checker PASS; 36/50 unchanged.
+- Calibration ECE gate BAR_MISS stands; calibration bootstrap BLOCKED.
+- Claim gate BLOCKED, 9987.4 m unchanged, 8 m declared gaps not driven, no hardware claim.
+- Named seat PASS builds kept: one-loop integration, probabilistic prediction, MPC vs PID, degraded ROS, own plugin vs Smac-like, DWB vs MPPI, Patch13 instrument, safety shield, trajectory smoothing, speed profile, RRT planner, Stanley vs pure pursuit, costmap inflation, EKF localization, occupancy grid, behaviour tree, state lattice, Dubins path, dynamic replanning, particle filter, Frenet planner, HAL, log-replay, latency-jitter, dynamics traction, SITL transfer.
+<!-- DEC21-CORRECTED-MANIFEST-END -->
