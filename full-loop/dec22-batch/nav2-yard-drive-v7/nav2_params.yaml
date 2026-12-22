@@ -1,0 +1,194 @@
+# Nav2 drive params, Dec 22 pack. Registered choices (PREDICTION.md):
+# planner SmacPlanner2D + global costmap IDENTICAL to Phase 2 seat PASS
+# (inflation 0.55 m, robot_radius 0.35 m, 1.0 m grid, double-colon
+# plugin types). One variable vs Dec 21 drive: controller = DWB via
+# controller_server/bt_navigator instead of our own follower.
+# Local costmap: same footprint/inflation, 0.5 m resolution, static +
+# inflation layers only (no sensors in this sim), frame odom.
+# DWB: max_vel_x 1.0 m/s (67 m route, 300 s bar), diff-drive limits
+# (vel_y 0), goal checker xy 0.5 m / yaw ignored (endpoint bar 1.0 m).
+# use_sim_time false everywhere: wall time, no /clock bridge (v7 fence).
+# v2 fix (Dec 22): FollowPath plugin used the package name
+# nav2_dwb_controller as namespace (not the class) -> controller
+# configure failed. Jazzy DWB class is dwb_core::DWBLocalPlanner
+# (docs.nav2.org Jazzy DWB example; package stays nav2_dwb_controller
+# in census). All other plugin names audited vs Jazzy and unchanged:
+# nav2_smac_planner::SmacPlanner2D, nav2_costmap_2d::StaticLayer /
+# InflationLayer, nav2_controller::SimpleProgressChecker /
+# SimpleGoalChecker, nav2_smoother::SimpleSmoother,
+# nav2_behaviors::Spin/BackUp/DriveOnHeading/Wait/AssistedTeleop,
+# nav2_bt_navigator::NavigateToPoseNavigator.
+planner_server:
+  ros__parameters:
+    expected_planner_frequency: 5.0
+    use_sim_time: false
+    planner_plugins: ["GridBased"]
+    GridBased:
+      plugin: "nav2_smac_planner::SmacPlanner2D"
+      tolerance: 0.5
+      downsample_costmap: false
+      downsampling_factor: 1
+      allow_unknown: false
+      max_iterations: 1000000
+      max_on_approach_iterations: 1000
+      max_planning_time: 5.0
+      cost_travel_multiplier: 2.0
+      use_final_approach_orientation: false
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      update_frequency: 1.0
+      publish_frequency: 1.0
+      global_frame: map
+      robot_base_frame: base_link
+      transform_tolerance: 0.5
+      resolution: 1.0
+      track_unknown_space: false
+      always_send_full_costmap: true
+      plugins: ["static_layer", "inflation_layer"]
+      static_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+        map_subscribe_transient_local: true
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        cost_scaling_factor: 3.0
+        inflation_radius: 0.55
+      robot_radius: 0.35
+controller_server:
+  ros__parameters:
+    use_sim_time: false
+    controller_frequency: 5.0
+    enable_stamped_cmd_vel: false
+    min_x_velocity_threshold: 0.001
+    min_y_velocity_threshold: 0.5
+    min_theta_velocity_threshold: 0.001
+    failure_tolerance: 0.3
+    progress_checker_plugins: ["progress_checker"]
+    progress_checker:
+      plugin: "nav2_controller::SimpleProgressChecker"
+      required_movement_radius: 0.5
+      movement_time_allowance: 15.0
+    goal_checker_plugins: ["general_goal_checker"]
+    general_goal_checker:
+      stateful: false
+      plugin: "nav2_controller::SimpleGoalChecker"
+      xy_goal_tolerance: 0.5
+      yaw_goal_tolerance: 3.14
+    controller_plugins: ["FollowPath"]
+    # v6: Regulated Pure Pursuit, Nav2 Jazzy docs example params
+    # scaled to this yard (1.0 m/s, lookahead 1.5 m for 1.41 m plan
+    # spacing). DWB v5 spun in place 300 s; RPP is deterministic
+    # path tracking, rotate-to-heading before driving.
+    FollowPath:
+      plugin: "nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController"
+      desired_linear_vel: 1.0
+      lookahead_dist: 1.5
+      min_lookahead_dist: 0.9
+      max_lookahead_dist: 2.5
+      lookahead_time: 1.5
+      rotate_to_heading_angular_vel: 1.0
+      transform_tolerance: 0.5
+      use_velocity_scaled_lookahead_dist: true
+      min_approach_linear_velocity: 0.05
+      approach_velocity_scaling_dist: 2.0
+      use_collision_detection: true
+      max_allowed_time_to_collision_up_to_carrot: 1.0
+      use_regulated_linear_velocity_scaling: true
+      use_cost_regulated_linear_velocity_scaling: false
+      regulated_linear_scaling_min_radius: 0.9
+      regulated_linear_scaling_min_speed: 0.25
+      use_fixed_curvature_lookahead: false
+      curvature_lookahead_dist: 1.0
+      use_rotate_to_heading: true
+      rotate_to_heading_min_angle: 0.785
+      max_angular_accel: 3.2
+      max_robot_pose_search_dist: 10.0
+      interpolate_curvature_after_goal: false
+      allow_reversing: false
+      stateful: true
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      update_frequency: 5.0
+      publish_frequency: 2.0
+      global_frame: odom
+      robot_base_frame: base_link
+      transform_tolerance: 0.5
+      rolling_window: true
+      width: 12
+      height: 12
+      resolution: 0.5
+      track_unknown_space: false
+      always_send_full_costmap: true
+      plugins: ["static_layer", "inflation_layer"]
+      static_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+        map_subscribe_transient_local: true
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        cost_scaling_factor: 3.0
+        inflation_radius: 0.55
+      robot_radius: 0.35
+smoother_server:
+  ros__parameters:
+    use_sim_time: false
+    costmap_topic: global_costmap/costmap_raw
+    footprint_topic: global_costmap/published_footprint
+    robot_base_frame: base_link
+    transform_tolerance: 0.1
+    smoother_plugins: ["simple_smoother"]
+    simple_smoother:
+      plugin: "nav2_smoother::SimpleSmoother"
+      tolerance: 1.0e-10
+      max_its: 1000
+      do_refinement: true
+behavior_server:
+  ros__parameters:
+    use_sim_time: false
+    local_costmap_topic: local_costmap/costmap_raw
+    global_costmap_topic: global_costmap/costmap_raw
+    local_footprint_topic: local_costmap/published_footprint
+    global_footprint_topic: global_costmap/published_footprint
+    cycle_frequency: 10.0
+    enable_stamped_cmd_vel: false
+    behavior_plugins: ["spin", "backup", "drive_on_heading", "wait", "assisted_teleop"]
+    spin:
+      plugin: "nav2_behaviors::Spin"
+    backup:
+      plugin: "nav2_behaviors::BackUp"
+    drive_on_heading:
+      plugin: "nav2_behaviors::DriveOnHeading"
+    wait:
+      plugin: "nav2_behaviors::Wait"
+    assisted_teleop:
+      plugin: "nav2_behaviors::AssistedTeleop"
+    local_frame: odom
+    global_frame: map
+    robot_base_frame: base_link
+    transform_tolerance: 0.1
+    simulate_ahead_time: 2.0
+    max_rotational_vel: 1.0
+    min_rotational_vel: 0.4
+    rotational_acc_lim: 3.2
+bt_navigator:
+  ros__parameters:
+    use_sim_time: false
+    global_frame: map
+    robot_base_frame: base_link
+    odom_topic: /odom
+    bt_loop_duration: 50
+    # v5: timeouts are MILLISECONDS (Nav2 Jazzy docs). v4 seat:
+    # 1 Hz replanning hit the 20 ms default ack timeout and
+    # PipelineSequence halted FollowPath. Static yard: plain
+    # Sequence in the BT, 5 s ack, 1 s cancel, 10 s service wait.
+    default_server_timeout: 5000
+    default_cancel_timeout: 1000
+    wait_for_service_timeout: 10000
+    navigators: ["navigate_to_pose"]
+    navigate_to_pose:
+      plugin: "nav2_bt_navigator::NavigateToPoseNavigator"
+map_server:
+  ros__parameters:
+    use_sim_time: false
+    # yaml_filename passed absolute via -p by the runner (proven
+    # Phase 2 pattern), so no relative-path ambiguity.

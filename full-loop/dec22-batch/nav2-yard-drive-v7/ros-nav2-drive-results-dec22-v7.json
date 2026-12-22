@@ -1,0 +1,844 @@
+{
+  "bars": {
+    "drive_within_300s": true,
+    "endpoint_within_1m": true,
+    "path_cells_free": true,
+    "zero_blocked_hits": true
+  },
+  "bridge_advertise_error": false,
+  "build": "ros-nav2-drive dec22 v7 (plan gate: segment/clearance/endpoint gate on Smac plan, centre-shift + straight approach correction, gated path via FollowPath)",
+  "census": {
+    "controller_server_executable": true,
+    "gz_cli": "/opt/ros/jazzy/opt/gz_tools_vendor/bin/gz",
+    "gz_version": [
+      "Gazebo Sim, version 8.15.0",
+      "Copyright (C) 2018 Open Source Robotics Foundation."
+    ],
+    "jazzy_setup": true,
+    "nav2_behaviors": "/opt/ros/jazzy",
+    "nav2_bringup": "/opt/ros/jazzy",
+    "nav2_bt_navigator": "/opt/ros/jazzy",
+    "nav2_controller": "/opt/ros/jazzy",
+    "nav2_map_server": "/opt/ros/jazzy",
+    "nav2_planner": "/opt/ros/jazzy",
+    "nav2_regulated_pure_pursuit_controller": "/opt/ros/jazzy",
+    "nav2_smoother": "/opt/ros/jazzy",
+    "ros2_cli": "/opt/ros/jazzy/bin/ros2",
+    "ros2_ws_setup": true,
+    "ros_gz_bridge": "/opt/ros/jazzy"
+  },
+  "checker": {
+    "blocked_hit_cells": [],
+    "blocked_hits": 0,
+    "endpoint_err_m": 0.936,
+    "max_crosstrack_m": 0.708,
+    "samples": 12760,
+    "travelled_m": 64.45
+  },
+  "checker_pass": true,
+  "cmd_vel_stats": {
+    "max_abs_angular_z": 0.4157,
+    "max_abs_linear_x": 1.0,
+    "max_vx": 1.0,
+    "max_wz": 0.3746,
+    "mean_vx": 0.9872,
+    "mean_wz": 0.0002,
+    "min_vx": 0.0,
+    "min_wz": -0.4157,
+    "n": 329,
+    "nonzero": 326,
+    "sat_wz": 0,
+    "sum_vx": 324.8028,
+    "sum_wz": 0.0674
+  },
+  "controller": "nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController (controller_server FollowPath, gated plan)",
+  "cum_yaw_rad": 4.78,
+  "drive_displacement_m": 62.162,
+  "drive_s": 65.5,
+  "drive_timed_out": false,
+  "feedback_samples": 327,
+  "fence": "Simulation only. Kinematic diff-drive-shaped robot in Gazebo (VelocityControl, no traction/contact claim), ground-truth spawn alignment + odometry relay, no AMCL/sensors, no hardware claim. Research count 36/50 unchanged; graded loop 9,987.4 m unchanged.",
+  "final_distance_remaining_m": 1.0,
+  "follow_path_goal_fields": [
+    "controller_id",
+    "goal_checker_id",
+    "progress_checker_id"
+  ],
+  "footprint_robot_radius_m": 0.35,
+  "inflation_radius_m": 0.55,
+  "lifecycle_log": [
+    "[lap 1/7] census gate (installs nothing)",
+    "[lap 2/7] Gazebo headless + bridge; wait odometry + true pose",
+    "topic /odom present (attempt 2)",
+    "preflight: bridge log clean, no advertise error",
+    "[lap 3/7] Nav2 lifecycle bring-up (map, planner, controller DWB, smoother, behaviors, bt_navigator)",
+    "map_server: discovery attempt 1, not found yet, retrying",
+    "map_server configure rc=0: Transitioning successful",
+    "map_server: inactive verified",
+    "map_server activate rc=0: Transitioning successful",
+    "map_server: active verified",
+    "topic /map present (attempt 1)",
+    "planner_server configure rc=0: Transitioning successful",
+    "planner_server: inactive verified",
+    "planner_server activate rc=0: Transitioning successful",
+    "planner_server: active verified",
+    "controller_server configure rc=0: Transitioning successful",
+    "controller_server: inactive verified",
+    "controller_server activate rc=0: Transitioning successful",
+    "controller_server: active verified",
+    "behavior_server configure rc=0: Transitioning successful",
+    "behavior_server: inactive verified",
+    "behavior_server activate rc=0: Transitioning successful",
+    "behavior_server: active verified",
+    "smoother_server configure rc=0: Transitioning successful",
+    "smoother_server: inactive verified",
+    "smoother_server activate rc=0: Transitioning successful",
+    "smoother_server: active verified",
+    "bt_navigator: discovery attempt 1, not found yet, retrying",
+    "bt_navigator configure rc=0: Transitioning successful",
+    "bt_navigator: inactive verified",
+    "bt_navigator activate rc=0: Transitioning successful",
+    "bt_navigator: active verified",
+    "[lap 4/7] readiness: action servers answer (retry + log each)",
+    "compute_path_to_pose action server ready (attempt 1)",
+    "navigate_to_pose action server ready (attempt 1)",
+    "follow_path action server ready (attempt 1)",
+    "[lap 5/7] plan pre-check ComputePathToPose gate->B7 (path bar)",
+    "[lap 6/7] preflight: sign probe + local costmap robot cell (fail in seconds, not 300 s)",
+    "[lap 7/7] FollowPath gated plan to B7: Nav2 RPP drives; checker watches true pose (timeout 300 s)",
+    "watchdog 10s: OK_MOVING cmd_nonzero=51 moved=10.000 m"
+  ],
+  "local_costmap": {
+    "frame": "odom",
+    "height": 24,
+    "origin": [
+      4.5,
+      29.5
+    ],
+    "resolution": 0.5,
+    "robot_cell": [
+      12,
+      12
+    ],
+    "robot_cell_cost": 0,
+    "robot_inside": true,
+    "width": 24
+  },
+  "map_odom_alignment": {
+    "from": "known spawn pose + first odometry reading",
+    "x": 0.0,
+    "y": 0.0,
+    "yaw": 0.0
+  },
+  "map_server_state": "active",
+  "navigate_error_code": 104,
+  "navigate_status_code": 6,
+  "plan": {
+    "blocked_hits": 0,
+    "goal_err_m": 0.0,
+    "hit_cells_sample": [],
+    "length_m": 67.669,
+    "poses": 55,
+    "start_err_m": 0.0
+  },
+  "plan_gate": {
+    "corrected": {
+      "goal_err_m": 0.0,
+      "min_clearance_m": 0.5,
+      "pass": true,
+      "reasons": [],
+      "segment_blocked_hits": 0,
+      "segment_hit_cells": [],
+      "start_err_m": 0.0
+    },
+    "correction_notes": [
+      "all poses integer cell-corner coords; shifted +0.5/+0.5 to cell centres",
+      "final segment diagonal into goal; inserted straight approach (63.5, 2.5)"
+    ],
+    "raw": {
+      "goal_err_m": 0.707,
+      "min_clearance_m": 0.0,
+      "pass": false,
+      "reasons": [
+        "segment crosses blocked cells [(62, 1)]",
+        "min clearance 0.000 m < robot radius 0.35 m",
+        "start err 0.707 m > 0.25 m",
+        "goal err 0.707 m > 0.25 m"
+      ],
+      "segment_blocked_hits": 1,
+      "segment_hit_cells": [
+        [
+          62,
+          1
+        ]
+      ],
+      "start_err_m": 0.707
+    }
+  },
+  "plan_ms": 105.5,
+  "plan_points": [
+    [
+      10.5,
+      35.5
+    ],
+    [
+      11.5,
+      34.5
+    ],
+    [
+      12.5,
+      33.5
+    ],
+    [
+      13.5,
+      32.5
+    ],
+    [
+      14.5,
+      31.5
+    ],
+    [
+      15.5,
+      30.5
+    ],
+    [
+      16.5,
+      29.5
+    ],
+    [
+      17.5,
+      28.5
+    ],
+    [
+      18.5,
+      27.5
+    ],
+    [
+      19.5,
+      26.5
+    ],
+    [
+      20.5,
+      25.5
+    ],
+    [
+      21.5,
+      24.5
+    ],
+    [
+      22.5,
+      23.5
+    ],
+    [
+      23.5,
+      22.5
+    ],
+    [
+      24.5,
+      21.5
+    ],
+    [
+      25.5,
+      20.5
+    ],
+    [
+      26.5,
+      19.5
+    ],
+    [
+      27.5,
+      18.5
+    ],
+    [
+      28.5,
+      17.5
+    ],
+    [
+      29.5,
+      16.5
+    ],
+    [
+      30.5,
+      15.5
+    ],
+    [
+      31.5,
+      14.5
+    ],
+    [
+      32.5,
+      13.5
+    ],
+    [
+      33.5,
+      12.5
+    ],
+    [
+      34.5,
+      12.5
+    ],
+    [
+      35.5,
+      12.5
+    ],
+    [
+      36.5,
+      12.5
+    ],
+    [
+      37.5,
+      12.5
+    ],
+    [
+      38.5,
+      12.5
+    ],
+    [
+      39.5,
+      12.5
+    ],
+    [
+      40.5,
+      12.5
+    ],
+    [
+      41.5,
+      12.5
+    ],
+    [
+      42.5,
+      11.5
+    ],
+    [
+      43.5,
+      11.5
+    ],
+    [
+      44.5,
+      10.5
+    ],
+    [
+      45.5,
+      10.5
+    ],
+    [
+      46.5,
+      9.5
+    ],
+    [
+      47.5,
+      9.5
+    ],
+    [
+      48.5,
+      9.5
+    ],
+    [
+      49.5,
+      8.5
+    ],
+    [
+      50.5,
+      8.5
+    ],
+    [
+      51.5,
+      7.5
+    ],
+    [
+      52.5,
+      7.5
+    ],
+    [
+      53.5,
+      6.5
+    ],
+    [
+      54.5,
+      6.5
+    ],
+    [
+      55.5,
+      5.5
+    ],
+    [
+      56.5,
+      5.5
+    ],
+    [
+      57.5,
+      4.5
+    ],
+    [
+      58.5,
+      4.5
+    ],
+    [
+      59.5,
+      4.5
+    ],
+    [
+      60.5,
+      3.5
+    ],
+    [
+      61.5,
+      3.5
+    ],
+    [
+      62.5,
+      2.5
+    ],
+    [
+      63.5,
+      2.5
+    ],
+    [
+      63.5,
+      1.5
+    ]
+  ],
+  "planner": "nav2_smac_planner::SmacPlanner2D",
+  "pose_ids_seen": [
+    "/model/yard_robot/pose|yard_robot"
+  ],
+  "prediction_pass": true,
+  "preflight_probe": {
+    "dyaw_odom": 0.912,
+    "dyaw_true": 0.912,
+    "lin_disp_odom": 1.017,
+    "lin_disp_true": 1.018,
+    "lin_dot_heading": 1.0,
+    "return_err_m": 0.005
+  },
+  "raw_plan_points": [
+    [
+      10.0,
+      35.0
+    ],
+    [
+      11.0,
+      34.0
+    ],
+    [
+      12.0,
+      33.0
+    ],
+    [
+      13.0,
+      32.0
+    ],
+    [
+      14.0,
+      31.0
+    ],
+    [
+      15.0,
+      30.0
+    ],
+    [
+      16.0,
+      29.0
+    ],
+    [
+      17.0,
+      28.0
+    ],
+    [
+      18.0,
+      27.0
+    ],
+    [
+      19.0,
+      26.0
+    ],
+    [
+      20.0,
+      25.0
+    ],
+    [
+      21.0,
+      24.0
+    ],
+    [
+      22.0,
+      23.0
+    ],
+    [
+      23.0,
+      22.0
+    ],
+    [
+      24.0,
+      21.0
+    ],
+    [
+      25.0,
+      20.0
+    ],
+    [
+      26.0,
+      19.0
+    ],
+    [
+      27.0,
+      18.0
+    ],
+    [
+      28.0,
+      17.0
+    ],
+    [
+      29.0,
+      16.0
+    ],
+    [
+      30.0,
+      15.0
+    ],
+    [
+      31.0,
+      14.0
+    ],
+    [
+      32.0,
+      13.0
+    ],
+    [
+      33.0,
+      12.0
+    ],
+    [
+      34.0,
+      12.0
+    ],
+    [
+      35.0,
+      12.0
+    ],
+    [
+      36.0,
+      12.0
+    ],
+    [
+      37.0,
+      12.0
+    ],
+    [
+      38.0,
+      12.0
+    ],
+    [
+      39.0,
+      12.0
+    ],
+    [
+      40.0,
+      12.0
+    ],
+    [
+      41.0,
+      12.0
+    ],
+    [
+      42.0,
+      11.0
+    ],
+    [
+      43.0,
+      11.0
+    ],
+    [
+      44.0,
+      10.0
+    ],
+    [
+      45.0,
+      10.0
+    ],
+    [
+      46.0,
+      9.0
+    ],
+    [
+      47.0,
+      9.0
+    ],
+    [
+      48.0,
+      9.0
+    ],
+    [
+      49.0,
+      8.0
+    ],
+    [
+      50.0,
+      8.0
+    ],
+    [
+      51.0,
+      7.0
+    ],
+    [
+      52.0,
+      7.0
+    ],
+    [
+      53.0,
+      6.0
+    ],
+    [
+      54.0,
+      6.0
+    ],
+    [
+      55.0,
+      5.0
+    ],
+    [
+      56.0,
+      5.0
+    ],
+    [
+      57.0,
+      4.0
+    ],
+    [
+      58.0,
+      4.0
+    ],
+    [
+      59.0,
+      4.0
+    ],
+    [
+      60.0,
+      3.0
+    ],
+    [
+      61.0,
+      3.0
+    ],
+    [
+      62.0,
+      2.0
+    ],
+    [
+      63.0,
+      1.0
+    ]
+  ],
+  "route": "gate->B7",
+  "smoother_ok": true,
+  "smoother_state": "active",
+  "status": "OK",
+  "trace_source": "true_pose_checker_only",
+  "true_pose_key": [
+    "/model/yard_robot/pose",
+    "yard_robot"
+  ],
+  "true_trace_sample": [
+    [
+      10.497,
+      35.504
+    ],
+    [
+      11.38,
+      34.612
+    ],
+    [
+      12.29,
+      33.706
+    ],
+    [
+      13.201,
+      32.799
+    ],
+    [
+      14.156,
+      31.844
+    ],
+    [
+      15.064,
+      30.936
+    ],
+    [
+      15.973,
+      30.027
+    ],
+    [
+      16.882,
+      29.118
+    ],
+    [
+      17.797,
+      28.203
+    ],
+    [
+      18.706,
+      27.294
+    ],
+    [
+      19.615,
+      26.385
+    ],
+    [
+      20.672,
+      25.328
+    ],
+    [
+      21.58,
+      24.42
+    ],
+    [
+      22.531,
+      23.469
+    ],
+    [
+      23.762,
+      22.238
+    ],
+    [
+      25.293,
+      20.707
+    ],
+    [
+      26.215,
+      19.785
+    ],
+    [
+      27.124,
+      18.876
+    ],
+    [
+      28.054,
+      17.946
+    ],
+    [
+      28.963,
+      17.037
+    ],
+    [
+      29.871,
+      16.129
+    ],
+    [
+      30.78,
+      15.22
+    ],
+    [
+      31.688,
+      14.312
+    ],
+    [
+      32.597,
+      13.403
+    ],
+    [
+      33.648,
+      12.681
+    ],
+    [
+      34.934,
+      12.435
+    ],
+    [
+      36.219,
+      12.444
+    ],
+    [
+      37.503,
+      12.484
+    ],
+    [
+      38.788,
+      12.501
+    ],
+    [
+      40.073,
+      12.503
+    ],
+    [
+      41.337,
+      12.324
+    ],
+    [
+      42.507,
+      11.793
+    ],
+    [
+      43.664,
+      11.193
+    ],
+    [
+      44.96,
+      10.546
+    ],
+    [
+      46.086,
+      9.928
+    ],
+    [
+      47.304,
+      9.535
+    ],
+    [
+      48.536,
+      9.188
+    ],
+    [
+      49.715,
+      8.676
+    ],
+    [
+      50.849,
+      8.077
+    ],
+    [
+      52.009,
+      7.524
+    ],
+    [
+      53.134,
+      6.905
+    ],
+    [
+      54.345,
+      6.345
+    ],
+    [
+      55.482,
+      5.749
+    ],
+    [
+      56.633,
+      5.181
+    ],
+    [
+      57.798,
+      4.648
+    ],
+    [
+      59.052,
+      4.374
+    ],
+    [
+      60.232,
+      3.868
+    ],
+    [
+      61.403,
+      3.34
+    ],
+    [
+      62.517,
+      2.733
+    ],
+    [
+      63.067,
+      2.33
+    ]
+  ],
+  "watchdog": "OK_MOVING"
+}

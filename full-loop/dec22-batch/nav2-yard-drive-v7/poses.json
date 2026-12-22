@@ -1,0 +1,25 @@
+{
+  "frame": "map",
+  "goal_cell": [
+    63,
+    1
+  ],
+  "goal_xy_m": [
+    63.5,
+    1.5
+  ],
+  "grid_reference": {
+    "length_m_approx": 67.2,
+    "octile_cost": 672,
+    "path_cells": 55
+  },
+  "resolution_m": 1.0,
+  "start_cell": [
+    10,
+    35
+  ],
+  "start_xy_m": [
+    10.5,
+    35.5
+  ]
+}

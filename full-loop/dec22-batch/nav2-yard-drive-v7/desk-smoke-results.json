@@ -1,0 +1,72 @@
+{
+  "build": "ros-nav2-drive dec22 v7 (plan gate: segment/clearance/endpoint gate on Smac plan, centre-shift + straight approach correction, gated path via FollowPath)",
+  "checker_pass": true,
+  "checks": {
+    "astar_reference_672_55": true,
+    "bars_registered": true,
+    "blocked_count_9987": true,
+    "blocked_hit_case_detected": true,
+    "bridge_cmd_vel_and_odom": true,
+    "bridge_single_entry_per_gz_topic": true,
+    "bridge_true_pose_checker_only": true,
+    "bt_ack_timeout_classifier": true,
+    "bt_ack_timeouts_exact": true,
+    "bt_no_smoothpath": true,
+    "bt_plain_sequence_no_replanning": true,
+    "census_gate_present": true,
+    "endpoint_miss_case_detected": true,
+    "local_costmap_explicit_rolling": true,
+    "no_mppi_in_params": true,
+    "pass_case_endpoint_zero": true,
+    "pass_case_zero_hits": true,
+    "plan_gate_catches_v6_segment": true,
+    "plan_gate_corrected_passes": true,
+    "plan_gate_no_shift_noninteger": true,
+    "plugin_names_jazzy_audit": true,
+    "preflight_bridge_advertise_check": true,
+    "preflight_cmd_watchdog": true,
+    "preflight_probe_gate": true,
+    "progress_watchdog_gate": true,
+    "results_json_name": true,
+    "robot_spawn_gate": true,
+    "rpp_plugin_jazzy": true,
+    "signed_cmd_stats": true,
+    "smac_double_colon": true,
+    "smoother_explicit_topics": true,
+    "smoother_nonfatal": true,
+    "true_pose_exact_id": true
+  },
+  "fence": "Simulation only. Kinematic diff-drive-shaped robot in Gazebo (VelocityControl, no traction/contact claim), ground-truth spawn alignment + odometry relay, no AMCL/sensors, no hardware claim. Research count 36/50 unchanged; graded loop 9,987.4 m unchanged.",
+  "lifecycle_log": [],
+  "note": "Desk grade (a) checker self-test ran; (b) live Nav2/Gazebo seam untested at desk. Seat JSON is the claim.",
+  "status": "DESK_SELF_TEST_ONLY",
+  "synthetic_blocked_hit_case": {
+    "blocked_hit_cells": [
+      [
+        0,
+        0
+      ]
+    ],
+    "blocked_hits": 1,
+    "endpoint_err_m": 0.0,
+    "max_crosstrack_m": 36.401,
+    "samples": 3,
+    "travelled_m": 99.41
+  },
+  "synthetic_endpoint_miss_case": {
+    "blocked_hit_cells": [],
+    "blocked_hits": 0,
+    "endpoint_err_m": 4.0,
+    "max_crosstrack_m": 2.828,
+    "samples": 2,
+    "travelled_m": 60.9
+  },
+  "synthetic_pass_case": {
+    "blocked_hit_cells": [],
+    "blocked_hits": 0,
+    "endpoint_err_m": 0.0,
+    "max_crosstrack_m": 0.0,
+    "samples": 55,
+    "travelled_m": 67.67
+  }
+}
