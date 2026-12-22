@@ -1,0 +1,98 @@
+{
+ "status": "OK",
+ "arms": {
+  "sine_pid": {
+   "max_crosstrack_m": 0.502,
+   "rms_crosstrack_m": 0.334,
+   "final_e_m": -0.472,
+   "sat_events": 0,
+   "max_cmd_rad": 0.107,
+   "max_steer_rate": 0.058,
+   "smoothness_total_rad": 0.954,
+   "compute_ms_per_step": 0.003
+  },
+  "sine_mpc": {
+   "max_crosstrack_m": 0.041,
+   "rms_crosstrack_m": 0.027,
+   "final_e_m": -0.022,
+   "sat_events": 0,
+   "max_cmd_rad": 0.084,
+   "max_steer_rate": 0.084,
+   "smoothness_total_rad": 0.759,
+   "compute_ms_per_step": 1.659
+  },
+  "tight_pid": {
+   "max_crosstrack_m": 1.763,
+   "rms_crosstrack_m": 0.697,
+   "final_e_m": 0.02,
+   "sat_events": 0,
+   "max_cmd_rad": 0.437,
+   "max_steer_rate": 0.2,
+   "smoothness_total_rad": 1.452,
+   "compute_ms_per_step": 0.003
+  },
+  "tight_mpc": {
+   "max_crosstrack_m": 0.153,
+   "rms_crosstrack_m": 0.046,
+   "final_e_m": -0.0,
+   "sat_events": 0,
+   "max_cmd_rad": 0.254,
+   "max_steer_rate": 0.2,
+   "smoothness_total_rad": 0.548,
+   "compute_ms_per_step": 1.633
+  },
+  "step_pid": {
+   "max_crosstrack_m": 1.5,
+   "rms_crosstrack_m": 0.353,
+   "final_e_m": -0.016,
+   "sat_events": 0,
+   "max_cmd_rad": 0.3,
+   "max_steer_rate": 0.2,
+   "smoothness_total_rad": 0.787,
+   "compute_ms_per_step": 0.002
+  },
+  "step_mpc": {
+   "max_crosstrack_m": 1.5,
+   "rms_crosstrack_m": 0.339,
+   "final_e_m": -0.0,
+   "sat_events": 24,
+   "max_cmd_rad": 0.5,
+   "max_steer_rate": 0.2,
+   "smoothness_total_rad": 1.072,
+   "compute_ms_per_step": 1.647
+  },
+  "disturb_pid": {
+   "max_crosstrack_m": 0.598,
+   "rms_crosstrack_m": 0.271,
+   "final_e_m": 0.33,
+   "sat_events": 0,
+   "max_cmd_rad": 0.129,
+   "max_steer_rate": 0.083,
+   "smoothness_total_rad": 0.624,
+   "compute_ms_per_step": 0.003
+  },
+  "disturb_mpc": {
+   "max_crosstrack_m": 0.178,
+   "rms_crosstrack_m": 0.053,
+   "final_e_m": 0.009,
+   "sat_events": 0,
+   "max_cmd_rad": 0.112,
+   "max_steer_rate": 0.134,
+   "smoothness_total_rad": 0.536,
+   "compute_ms_per_step": 1.687
+  }
+ },
+ "bars": {
+  "both_final_e_lt_0p6_sine_tight_disturb": true,
+  "both_step_final_e_lt_0p1": true,
+  "mpc_rms_lt_pid_rms_all": true,
+  "mpc_maxct_lt_pid_tight_disturb": true,
+  "cmd_within_0p5_all": true,
+  "steer_rate_within_0p6_all": true,
+  "mpc_compute_lt_25ms_step": true,
+  "checker_recount_ok": true
+ },
+ "checker_pass": true,
+ "prediction_pass": true,
+ "fence": "synthetic lateral model, chosen gains/weights, homemade DP solver, curvature preview is part of MPC arm, no hardware/solver-library claim"
+}

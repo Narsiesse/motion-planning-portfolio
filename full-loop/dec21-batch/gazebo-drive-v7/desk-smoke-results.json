@@ -1,0 +1,22 @@
+{
+  "build": "gazebo-drive phase3 v7",
+  "checker_pass": true,
+  "checks": {
+    "bridge_cmd_odom_pose": true,
+    "clean_zero_hits": true,
+    "endpoint_exact": true,
+    "hit_detected": true,
+    "no_contact_anchors": true,
+    "pose_consistency_gate": true,
+    "pose_publisher_on_model": true,
+    "robot_in_world": true,
+    "seam_smoke_present": true,
+    "self_collide_off": true,
+    "smac_double_colon": true,
+    "spawn_above_ground": true,
+    "terminal_servo": true
+  },
+  "lifecycle_log": [],
+  "note": "No ROS/Gazebo at desk; checker+static logic only, grade (b). Seat run is the claim.",
+  "status": "DESK_SELF_TEST_ONLY"
+}

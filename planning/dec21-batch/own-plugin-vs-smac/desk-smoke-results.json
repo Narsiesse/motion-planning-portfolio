@@ -1,0 +1,98 @@
+{
+  "status": "OK",
+  "scenarios": {
+    "gate": {
+      "own_plugin": {
+        "success": true,
+        "expansions": 452,
+        "runtime_ms": 7.2,
+        "length_m": 50.0,
+        "min_clearance_m": 4.0,
+        "total_turn_rad": 0.0,
+        "points": 2
+      },
+      "smac_like": {
+        "success": true,
+        "expansions": 42,
+        "runtime_ms": 4.8,
+        "length_m": 50.0,
+        "min_clearance_m": 4.0,
+        "total_turn_rad": 0.0,
+        "points": 43
+      }
+    },
+    "slalom": {
+      "own_plugin": {
+        "success": true,
+        "expansions": 5446,
+        "runtime_ms": 155.5,
+        "length_m": 53.123,
+        "min_clearance_m": 0.805,
+        "total_turn_rad": 1.143,
+        "points": 8
+      },
+      "smac_like": {
+        "success": true,
+        "expansions": 3800,
+        "runtime_ms": 863.9,
+        "length_m": 54.093,
+        "min_clearance_m": 0.916,
+        "total_turn_rad": 4.5,
+        "points": 47
+      }
+    },
+    "parked_row": {
+      "own_plugin": {
+        "success": true,
+        "expansions": 4045,
+        "runtime_ms": 87.6,
+        "length_m": 51.26,
+        "min_clearance_m": 0.763,
+        "total_turn_rad": 0.586,
+        "points": 12
+      },
+      "smac_like": {
+        "success": true,
+        "expansions": 2738,
+        "runtime_ms": 660.4,
+        "length_m": 50.697,
+        "min_clearance_m": 0.855,
+        "total_turn_rad": 2.053,
+        "points": 44
+      }
+    },
+    "offset_walls": {
+      "own_plugin": {
+        "success": true,
+        "expansions": 7956,
+        "runtime_ms": 255.8,
+        "length_m": 59.809,
+        "min_clearance_m": 0.946,
+        "total_turn_rad": 1.56,
+        "points": 4
+      },
+      "smac_like": {
+        "success": true,
+        "expansions": 18290,
+        "runtime_ms": 3365.5,
+        "length_m": 58.153,
+        "min_clearance_m": 0.77,
+        "total_turn_rad": 2.136,
+        "points": 50
+      }
+    }
+  },
+  "bars": {
+    "both_succeed_all_scenarios": true,
+    "plugin_lifecycle_gate_fires": true,
+    "own_length_within_10pct_of_smac_like": true,
+    "own_min_clearance_ge_0p6m": true,
+    "smac_like_min_clearance_ge_0p6m": true,
+    "own_total_turn_le_1p5x_smac_like": true,
+    "own_expansions_lt_smac_like_total": true,
+    "checker_recount_ok": true
+  },
+  "checker_pass": true,
+  "prediction_pass": true,
+  "fence": "own plugin lifecycle mocked in stdlib, Smac-like Hybrid A* reimplementation, not real Smac/ROS; synthetic costmaps, desk-chosen scenarios"
+}

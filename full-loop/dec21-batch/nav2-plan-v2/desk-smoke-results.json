@@ -1,0 +1,29 @@
+{
+  "build": "nav2-plan phase2 v2",
+  "checker_pass": true,
+  "lifecycle_log": [],
+  "note": "No ROS at desk; checker+params logic only, grade (b). Seat run is the claim.",
+  "plugin_double_colon": true,
+  "status": "DESK_SELF_TEST_ONLY",
+  "synthetic_clean_check": {
+    "blocked_hits": 0,
+    "goal_err_m": 0.0,
+    "hit_cells_sample": [],
+    "length_m": 63.079,
+    "poses": 3,
+    "start_err_m": 0.0
+  },
+  "synthetic_hit_check": {
+    "blocked_hits": 1,
+    "goal_err_m": 0.0,
+    "hit_cells_sample": [
+      [
+        30,
+        20
+      ]
+    ],
+    "length_m": 63.079,
+    "poses": 3,
+    "start_err_m": 0.0
+  }
+}

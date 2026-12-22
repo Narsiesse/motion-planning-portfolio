@@ -1,0 +1,125 @@
+{
+  "build": "yard-stages-chained dec21",
+  "checker_pass": true,
+  "checks": {
+    "astar_all_stages_clean": true,
+    "astar_zero_hits": true,
+    "bridge_cmd_odom_pose": true,
+    "closed_loop_gate": true,
+    "handoff_gap_zero_on_proxy": true,
+    "handoff_nominal_exact": true,
+    "hit_detected": true,
+    "pocket_waypoint": true,
+    "robot_kinematic": true,
+    "seam_smoke_present": true,
+    "spawn_gate": true,
+    "unique_results_name": true
+  },
+  "handoffs_proxy": [
+    {
+      "from_stage": "gate->stop",
+      "node": "stop",
+      "nominal_exact": true,
+      "pass": true,
+      "to_stage": "stop->B7",
+      "true_gap_m": 0.0
+    },
+    {
+      "from_stage": "stop->B7",
+      "node": "B7",
+      "nominal_exact": true,
+      "pass": true,
+      "to_stage": "B7->east",
+      "true_gap_m": 0.0
+    },
+    {
+      "from_stage": "B7->east",
+      "node": "east",
+      "nominal_exact": true,
+      "pass": true,
+      "to_stage": "east->gate",
+      "true_gap_m": 0.0
+    }
+  ],
+  "lifecycle_log": [],
+  "note": "No ROS/Gazebo at desk; checker+handoff logic only, grade (b). Seat run is the claim.",
+  "stage_proxy": [
+    {
+      "checker": {
+        "blocked_hit_cells": [],
+        "blocked_hits": 0,
+        "end_xy": [
+          63.5,
+          35.5
+        ],
+        "endpoint_err_m": 0.0,
+        "max_crosstrack_m": 0.0,
+        "samples": 54,
+        "start_xy": [
+          10.5,
+          35.5
+        ],
+        "travelled_m": 53.0
+      },
+      "stage": "gate->stop"
+    },
+    {
+      "checker": {
+        "blocked_hit_cells": [],
+        "blocked_hits": 0,
+        "end_xy": [
+          63.5,
+          1.5
+        ],
+        "endpoint_err_m": 0.0,
+        "max_crosstrack_m": 0.0,
+        "samples": 35,
+        "start_xy": [
+          63.5,
+          35.5
+        ],
+        "travelled_m": 34.0
+      },
+      "stage": "stop->B7"
+    },
+    {
+      "checker": {
+        "blocked_hit_cells": [],
+        "blocked_hits": 0,
+        "end_xy": [
+          200.5,
+          35.5
+        ],
+        "endpoint_err_m": 0.0,
+        "max_crosstrack_m": 0.0,
+        "samples": 139,
+        "start_xy": [
+          63.5,
+          1.5
+        ],
+        "travelled_m": 151.67
+      },
+      "stage": "B7->east"
+    },
+    {
+      "checker": {
+        "blocked_hit_cells": [],
+        "blocked_hits": 0,
+        "end_xy": [
+          10.5,
+          35.5
+        ],
+        "endpoint_err_m": 0.0,
+        "max_crosstrack_m": 0.0,
+        "samples": 191,
+        "start_xy": [
+          200.5,
+          35.5
+        ],
+        "travelled_m": 190.0
+      },
+      "stage": "east->gate"
+    }
+  ],
+  "status": "DESK_SELF_TEST_ONLY"
+}

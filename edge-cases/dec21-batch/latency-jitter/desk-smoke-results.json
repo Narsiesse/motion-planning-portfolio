@@ -1,0 +1,72 @@
+{
+  "build": "latency-jitter dec21",
+  "fence": "synthetic profiling, chosen rates/jitter/loss, no hardware claim",
+  "arms": [
+    {
+      "arm": "nominal",
+      "sent": 1000,
+      "delivered": 1000,
+      "holds": 0,
+      "deadline_misses_100ms": 0,
+      "age_ms": {
+        "mean": 7.547,
+        "p50": 7.604,
+        "p95": 9.762,
+        "p99": 9.934,
+        "max": 9.994
+      }
+    },
+    {
+      "arm": "jitter",
+      "sent": 1000,
+      "delivered": 1000,
+      "holds": 0,
+      "deadline_misses_100ms": 0,
+      "age_ms": {
+        "mean": 44.706,
+        "p50": 44.796,
+        "p95": 79.846,
+        "p99": 84.034,
+        "max": 84.895
+      }
+    },
+    {
+      "arm": "loss",
+      "sent": 1000,
+      "delivered": 901,
+      "holds": 99,
+      "deadline_misses_100ms": 0,
+      "age_ms": {
+        "mean": 7.474,
+        "p50": 7.398,
+        "p95": 9.766,
+        "p99": 9.955,
+        "max": 9.998
+      }
+    },
+    {
+      "arm": "combined",
+      "sent": 1000,
+      "delivered": 914,
+      "holds": 86,
+      "deadline_misses_100ms": 0,
+      "age_ms": {
+        "mean": 45.164,
+        "p50": 46.447,
+        "p95": 80.835,
+        "p99": 84.209,
+        "max": 84.945
+      }
+    }
+  ],
+  "bars": {
+    "nominal_p95_le_20ms": true,
+    "jitter_p95_gt_nominal": true,
+    "loss_holds_gt_0": true,
+    "combined_delivered_lt_sent": true,
+    "counts_reconcile": true,
+    "deadline_misses_recount": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}

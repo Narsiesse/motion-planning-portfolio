@@ -1,0 +1,58 @@
+{
+  "arms": {
+    "static_dwb": {
+      "reached": true,
+      "stopped": true,
+      "time_s": 27.9,
+      "max_crosstrack_m": 0.138,
+      "min_clearance_m": 0.118,
+      "mean_abs_dw": 0.0251,
+      "compute_ms_per_step": 1.49,
+      "steps": 280
+    },
+    "static_mppi": {
+      "reached": true,
+      "stopped": true,
+      "time_s": 31.9,
+      "max_crosstrack_m": 0.182,
+      "min_clearance_m": 0.177,
+      "mean_abs_dw": 0.0832,
+      "compute_ms_per_step": 5.12,
+      "steps": 320
+    },
+    "dynamic_dwb": {
+      "reached": true,
+      "stopped": true,
+      "time_s": 29.1,
+      "max_crosstrack_m": 0.106,
+      "min_clearance_m": 0.06,
+      "mean_abs_dw": 0.0321,
+      "compute_ms_per_step": 1.25,
+      "steps": 292
+    },
+    "dynamic_mppi": {
+      "reached": true,
+      "stopped": true,
+      "time_s": 32.4,
+      "max_crosstrack_m": 0.18,
+      "min_clearance_m": 0.064,
+      "mean_abs_dw": 0.089,
+      "compute_ms_per_step": 5.31,
+      "steps": 325
+    }
+  },
+  "bars": {
+    "both_reach_stop_static": true,
+    "both_reach_stop_dynamic": true,
+    "zero_hits_all": true,
+    "crosstrack_lt_1m_all": true,
+    "dwb_compute_lt_mppi": true,
+    "dwb_crosstrack_lt_mppi_static": true,
+    "mppi_clearance_gt_dwb_static": true,
+    "mppi_clearance_gt_dwb_dynamic": true,
+    "checker_recount_ok": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true,
+  "fence": "synthetic method reimplementation, same cost/dynamics; not Nav2 plugins, no ROS/hardware claim"
+}

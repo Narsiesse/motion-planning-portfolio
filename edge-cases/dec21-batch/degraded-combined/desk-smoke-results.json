@@ -1,0 +1,74 @@
+{
+  "build": "degraded-combined dec21",
+  "fence": "Grid sim, chosen fault schedule/noise, one actor; no hardware claim.",
+  "faults": {
+    "gps_drift_m": [
+      1.4,
+      -1.4
+    ],
+    "fault_steps": [
+      10,
+      39
+    ],
+    "cellular_loss_steps": [
+      18,
+      25
+    ]
+  },
+  "arms": {
+    "nominal": {
+      "reached": true,
+      "endpoint": [
+        63,
+        1
+      ],
+      "collisions": 0,
+      "static_hits": 0,
+      "min_dist_m": 3.606,
+      "steps": 60,
+      "waits": 0,
+      "holds": 0,
+      "max_belief_err_m": 0.055
+    },
+    "degraded_unmitigated": {
+      "reached": true,
+      "endpoint": [
+        63,
+        1
+      ],
+      "collisions": 0,
+      "static_hits": 5,
+      "min_dist_m": 2.828,
+      "steps": 61,
+      "waits": 0,
+      "holds": 0,
+      "max_belief_err_m": 2.283
+    },
+    "degraded_mitigated": {
+      "reached": true,
+      "endpoint": [
+        63,
+        1
+      ],
+      "collisions": 0,
+      "static_hits": 0,
+      "min_dist_m": 3.606,
+      "steps": 73,
+      "waits": 12,
+      "holds": 8,
+      "max_belief_err_m": 2.033
+    }
+  },
+  "bars": {
+    "mitigated_reached": true,
+    "mitigated_zero_collisions": true,
+    "mitigated_zero_static": true,
+    "mitigated_min_ge_1p41": true,
+    "mitigated_holds_during_cellular_loss": true,
+    "mitigated_belief_err_lt_unmitigated": true,
+    "mitigated_steps_le_nominal_plus_40": true,
+    "nominal_reached_clean": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}

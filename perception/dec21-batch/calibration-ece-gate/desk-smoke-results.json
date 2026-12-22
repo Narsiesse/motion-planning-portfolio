@@ -1,0 +1,120 @@
+{
+  "label": "SYNTHETIC desk smoke only - not a seat result, no real rows read",
+  "grade": "desk (a) for pack mechanics; seat gate itself unrun",
+  "synthetic_rows": 2005,
+  "synthetic_verdict": "BAR_MISS",
+  "synthetic_primary_ece": [
+    0.10143142144638408,
+    0.10804527238899614
+  ],
+  "checks": [
+    {
+      "check": "hand_ece_10ew",
+      "pass": true,
+      "detail": "0.45"
+    },
+    {
+      "check": "checker_hand_ece",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "temp_half_fixed",
+      "pass": true,
+      "detail": "0.5"
+    },
+    {
+      "check": "temp_sharpens_above",
+      "pass": true,
+      "detail": "0.812268223212867"
+    },
+    {
+      "check": "temp_sharpens_below",
+      "pass": true,
+      "detail": "0.18773177678713307"
+    },
+    {
+      "check": "temp_checker_agrees",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "temp_clip",
+      "pass": true,
+      "detail": "(1.0000013233348621e-08, 0.9999999899999868)"
+    },
+    {
+      "check": "verdict_PASS_unit",
+      "pass": true,
+      "detail": "('PASS', True, ['primary 10 equal-width ECE matches 0.1022 -> 0.0535 within 0.0005 and rows=25115'])"
+    },
+    {
+      "check": "verdict_PASS_within_rounding",
+      "pass": true,
+      "detail": "('PASS', True, ['primary 10 equal-width ECE matches 0.1022 -> 0.0535 within 0.0005 and rows=25115'])"
+    },
+    {
+      "check": "verdict_VARIANT_MATCH_unit",
+      "pass": true,
+      "detail": "('VARIANT_MATCH', False, ['primary variant does not match; matching variant(s): ece_15_equal_width', 'gate NOT passed until the ECE definition behind 0.1022 -> 0.0535 is confirmed'])"
+    },
+    {
+      "check": "verdict_primary_match_wrong_rows_BAR_MISS",
+      "pass": true,
+      "detail": "('BAR_MISS', False, ['primary ECE matches but row count 100 != 25115', 'BAR_MISS stands; calibration bootstrap stays BLOCKED'])"
+    },
+    {
+      "check": "verdict_BAR_MISS_unit",
+      "pass": true,
+      "detail": "('BAR_MISS', False, ['no pre-registered variant matches 0.1022 -> 0.0535 within 0.0005', 'BAR_MISS stands; calibration bootstrap stays BLOCKED'])"
+    },
+    {
+      "check": "synthetic_e2e_rows",
+      "pass": true,
+      "detail": "2005"
+    },
+    {
+      "check": "synthetic_e2e_checker_agree",
+      "pass": true,
+      "detail": "{'row_count_recount': 2005, 'invalid_recount': 0, 'ece_10_equal_width_before': 0.10143142144638406, 'ece_10_equal_width_after': 0.10804527238899611, 'ece_15_equal_width_before': 0.10143142144638405, 'ece_15_equal_width_after': 0.10932448129034314, 'ece_10_equal_mass_before': 0.10143142144638405, 'ece_10_equal_mass_after': 0.11015528565061622, 'max_abs_diff_vs_runner': 5.551115123125783e-17, 'agree': True}"
+    },
+    {
+      "check": "synthetic_e2e_not_pass_wrong_rows",
+      "pass": true,
+      "detail": "BAR_MISS"
+    },
+    {
+      "check": "synthetic_e2e_duplicates",
+      "pass": true,
+      "detail": "{'exact_tuple': 'drive+group+score+correct', 'unique_rows': 2000, 'duplicate_keys': 5, 'extra_duplicate_rows': 5, 'note': 'reported only; duplicates alone do not pass or fail the gate'}"
+    },
+    {
+      "check": "synthetic_e2e_per_group_sums",
+      "pass": true,
+      "detail": "dict_keys(['synth-A', 'synth-B'])"
+    },
+    {
+      "check": "synthetic_e2e_local_source_labelled",
+      "pass": true,
+      "detail": "local_beside_script"
+    },
+    {
+      "check": "synthetic_e2e_laps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "missing_BLOCKED_ROWS_MISSING",
+      "pass": true,
+      "detail": "('BLOCKED_ROWS_MISSING', 2)"
+    },
+    {
+      "check": "invalid_BLOCKED_INVALID_ROWS",
+      "pass": true,
+      "detail": "BLOCKED_INVALID_ROWS"
+    }
+  ],
+  "all_pass": true,
+  "n_checks": 21,
+  "n_pass": 21
+}

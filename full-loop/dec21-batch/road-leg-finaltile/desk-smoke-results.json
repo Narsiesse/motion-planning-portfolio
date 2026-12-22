@@ -1,0 +1,67 @@
+{
+  "boundaries": {
+    "chain_from_yard_gate_m_model_only": 5060.0,
+    "cruise_mps": 5.0,
+    "full_loop_claim_gate": "BLOCKED",
+    "graded_full_loop_model_m_unchanged": 9987.4,
+    "overlap_with_prev_tile_m": 0.0,
+    "overlap_with_yard_m": 0.0,
+    "prev_tile_nominal_end_xy": [
+      4895.5,
+      8.5
+    ],
+    "tile_end": "outbound terminus interface at (5065.5, 8.5) heading east",
+    "tile_length_m_model_only": 170.0,
+    "tile_start": "1000tile2/finaltile interface at (4895.5, 8.5) heading east"
+  },
+  "build": "road-leg-finaltile dec21",
+  "checker_pass": true,
+  "checks": {
+    "actors_in_world": true,
+    "astar_clean": true,
+    "boundaries_pinned": true,
+    "bridge_actors": true,
+    "cruise_5mps_lookahead_6m": true,
+    "hit_detected": true,
+    "proxy_cyclist_min_ge_2m": true,
+    "proxy_endpoint_le_1m": true,
+    "proxy_oncoming_min_ge_2m": true,
+    "proxy_ped_min_ge_2m": true,
+    "proxy_yield_occurred": true,
+    "proxy_zero_hits": true,
+    "sdf_xml_well_formed": true,
+    "spawn_tile_start": true,
+    "tile_length_170m": true,
+    "unique_results_name": true
+  },
+  "lifecycle_log": [],
+  "note": "No ROS/Gazebo at desk; checker/actor/yield logic proxy only, grade (b). Seat run is the claim.",
+  "proxy": {
+    "actors": {
+      "aligned_samples": 452,
+      "cyclist_min_m": 2.301,
+      "oncoming_min_m": 4.0,
+      "ped_min_m": 5.003
+    },
+    "astar_cells": 171,
+    "astar_cost": 1708,
+    "checker": {
+      "blocked_hit_cells": [],
+      "blocked_hits": 0,
+      "end_xy": [
+        5065.263725957342,
+        8.552005797219543
+      ],
+      "endpoint_err_m": 0.242,
+      "max_crosstrack_m": 0.834,
+      "samples": 452,
+      "start_xy": [
+        4895.5,
+        8.5
+      ],
+      "travelled_m": 169.89
+    },
+    "yield_s": 3.1
+  },
+  "status": "DESK_SELF_TEST_ONLY"
+}

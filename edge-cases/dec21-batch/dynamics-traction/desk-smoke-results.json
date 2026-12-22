@@ -1,0 +1,105 @@
+{
+  "build": "dynamics-traction disturbance dec21",
+  "fence": "synthetic bicycle sim; mu/load/disturbance chosen; no vehicle, tire, or hardware claim",
+  "arms": {
+    "nominal_dry": {
+      "final_x": 141.754,
+      "final_y": 3.997,
+      "stopped": true,
+      "reached": true,
+      "max_crosstrack_m": 0.258,
+      "max_lat_accel": 1.234,
+      "mu_g": 7.848,
+      "slip_events": 0,
+      "time_s": 20.14
+    },
+    "icy_unmitigated": {
+      "final_x": 142.678,
+      "final_y": 16.982,
+      "stopped": true,
+      "reached": true,
+      "max_crosstrack_m": 19.532,
+      "max_lat_accel": 0.597,
+      "mu_g": 1.472,
+      "slip_events": 1460,
+      "time_s": 22.24
+    },
+    "icy_mitigated": {
+      "final_x": 142.488,
+      "final_y": 3.988,
+      "stopped": true,
+      "reached": true,
+      "max_crosstrack_m": 0.37,
+      "max_lat_accel": 0.234,
+      "mu_g": 1.472,
+      "slip_events": 0,
+      "time_s": 46.36
+    },
+    "loaded_splitmu_unmitigated": {
+      "final_x": 141.833,
+      "final_y": 3.997,
+      "stopped": true,
+      "reached": true,
+      "max_crosstrack_m": 0.54,
+      "max_lat_accel": 3.411,
+      "mu_g": 3.433,
+      "slip_events": 209,
+      "time_s": 20.76
+    },
+    "loaded_splitmu_mitigated": {
+      "final_x": 142.044,
+      "final_y": 3.992,
+      "stopped": true,
+      "reached": true,
+      "max_crosstrack_m": 0.437,
+      "max_lat_accel": 0.486,
+      "mu_g": 3.433,
+      "slip_events": 0,
+      "time_s": 35.34
+    }
+  },
+  "checker": {
+    "nominal_dry": {
+      "ct_recount": 0.258,
+      "lat_recount": 1.233,
+      "ct_ok": true,
+      "lat_ok": true
+    },
+    "icy_unmitigated": {
+      "ct_recount": 19.532,
+      "lat_recount": 0.597,
+      "ct_ok": true,
+      "lat_ok": true
+    },
+    "icy_mitigated": {
+      "ct_recount": 0.37,
+      "lat_recount": 0.234,
+      "ct_ok": true,
+      "lat_ok": true
+    },
+    "loaded_splitmu_unmitigated": {
+      "ct_recount": 0.533,
+      "lat_recount": 3.411,
+      "ct_ok": true,
+      "lat_ok": true
+    },
+    "loaded_splitmu_mitigated": {
+      "ct_recount": 0.436,
+      "lat_recount": 0.486,
+      "ct_ok": true,
+      "lat_ok": true
+    }
+  },
+  "bars": {
+    "nominal_reaches_stops_ct_lt_1m": true,
+    "icy_unmitigated_slips": true,
+    "icy_mitigated_ct_lt_unmitigated": true,
+    "icy_mitigated_ct_lt_1p5m_reaches": true,
+    "mitigated_lat_within_mu_g": true,
+    "splitmu_mitigated_ct_lt_unmitigated": true,
+    "splitmu_mitigated_reaches_stops": true,
+    "checker_recount_ok": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}

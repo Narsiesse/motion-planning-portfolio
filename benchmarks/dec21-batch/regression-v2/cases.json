@@ -1,0 +1,132 @@
+[
+  {
+    "case": "latency",
+    "script": "run_latency.py",
+    "expected_pass": true
+  },
+  {
+    "case": "dynamic-actor",
+    "script": "run_dynamic_actor.py",
+    "expected_pass": true
+  },
+  {
+    "case": "localization",
+    "script": "run_localization_offset.py",
+    "expected_pass": true
+  },
+  {
+    "case": "safety-buffer",
+    "script": "run_safety_buffer.py",
+    "expected_pass": true
+  },
+  {
+    "case": "gps-loss",
+    "script": "run_gps_loss.py",
+    "expected_pass": true
+  },
+  {
+    "case": "gps-ekf",
+    "script": "run_gps_ekf.py",
+    "expected_pass": true
+  },
+  {
+    "case": "cellular-sensor",
+    "script": "run_cellular_sensor.py",
+    "expected_pass": true
+  },
+  {
+    "case": "traction-load-trailer",
+    "script": "run_traction_load_trailer.py",
+    "expected_pass": true
+  },
+  {
+    "case": "weather-light-snow-edge",
+    "script": "run_weather_light_snow_edge.py",
+    "expected_pass": true
+  },
+  {
+    "case": "stale-map",
+    "script": "run_stale_map.py",
+    "expected_pass": true
+  },
+  {
+    "case": "cpp-astar",
+    "script": "run_cpp_astar.py",
+    "expected_pass": true
+  },
+  {
+    "case": "prediction-module",
+    "script": "run_prediction.py",
+    "expected_pass": true
+  },
+  {
+    "case": "onboard-crawl",
+    "script": "run_onboard_crawl.py",
+    "expected_pass": true
+  },
+  {
+    "case": "mixed-hazard",
+    "script": "run_mixed_hazard.py",
+    "expected_pass": true
+  },
+  {
+    "case": "dynamics-traction",
+    "script": "run_dynamics_traction.py",
+    "expected_pass": true
+  },
+  {
+    "case": "sitl-transfer",
+    "script": "run_sitl_transfer.py",
+    "expected_pass": true
+  },
+  {
+    "case": "hal-socketcan",
+    "script": "run_hal_socketcan.py",
+    "expected_pass": true
+  },
+  {
+    "case": "log-replay",
+    "script": "run_log_replay.py",
+    "expected_pass": true
+  },
+  {
+    "case": "latency-jitter",
+    "script": "run_latency_jitter.py",
+    "expected_pass": true
+  },
+  {
+    "case": "degraded-combined",
+    "script": "run_degraded_combined.py",
+    "expected_pass": true
+  },
+  {
+    "case": "prediction-spike",
+    "script": "run_prediction_spike.py",
+    "expected_pass": true
+  },
+  {
+    "case": "prediction-multi",
+    "script": "run_prediction_multi.py",
+    "expected_pass": true
+  },
+  {
+    "case": "prediction-tubecap",
+    "script": "run_prediction_tubecap.py",
+    "expected_pass": false
+  },
+  {
+    "case": "prediction-independence",
+    "script": "run_prediction_independence.py",
+    "expected_pass": false
+  },
+  {
+    "case": "prediction-retune",
+    "script": "run_prediction_retune.py",
+    "expected_pass": false
+  },
+  {
+    "case": "rule36-writeup",
+    "script": "run_rule36_writeup.py",
+    "expected_pass": true
+  }
+]

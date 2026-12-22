@@ -1,0 +1,243 @@
+{
+  "instrument": "patch13 endpoint-vs-crosstrack separation",
+  "patch12_reference": {
+    "PN2_endpoint_m": 0.598,
+    "PN2_bar_m": 0.5,
+    "PN4_max_crosstrack_m": 1.309,
+    "PN4_bar_m": 1.0,
+    "PN5_time_s": 152.2,
+    "PN5_bar_s": 180,
+    "grade": "3 of 5"
+  },
+  "path_length_m": 67.15,
+  "arms": {
+    "baseline": {
+      "endpoint_m": 0.595,
+      "max_crosstrack_m": 1.097,
+      "time_s": 153.1,
+      "travel_m": 58.92,
+      "final": [
+        47.82,
+        7.36
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 58.92
+      }
+    },
+    "lookahead_only": {
+      "endpoint_m": 0.594,
+      "max_crosstrack_m": 0.354,
+      "time_s": 174.6,
+      "travel_m": 63.9,
+      "final": [
+        47.81,
+        7.21
+      ],
+      "checker": {
+        "max_crosstrack_m": 0.354,
+        "travel_m": 63.9
+      }
+    },
+    "goal_tol_only": {
+      "endpoint_m": 0.245,
+      "max_crosstrack_m": 1.097,
+      "time_s": 155.9,
+      "travel_m": 59.27,
+      "final": [
+        48.16,
+        7.28
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 59.27
+      }
+    },
+    "both": {
+      "endpoint_m": 0.244,
+      "max_crosstrack_m": 0.354,
+      "time_s": 177.4,
+      "travel_m": 64.25,
+      "final": [
+        48.16,
+        7.21
+      ],
+      "checker": {
+        "max_crosstrack_m": 0.354,
+        "travel_m": 64.25
+      }
+    },
+    "frame_offset": {
+      "endpoint_m": 0.915,
+      "max_crosstrack_m": 1.097,
+      "time_s": 153.5,
+      "travel_m": 59.29,
+      "final": [
+        48.18,
+        8.1
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 59.29
+      }
+    },
+    "slow_only": {
+      "endpoint_m": 0.597,
+      "max_crosstrack_m": 1.099,
+      "time_s": 218.7,
+      "travel_m": 58.93,
+      "final": [
+        47.82,
+        7.36
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.099,
+        "travel_m": 58.93
+      }
+    }
+  },
+  "sweep_lookahead": {
+    "0.8": {
+      "endpoint_m": 0.596,
+      "max_crosstrack_m": 0.174,
+      "time_s": 177.2,
+      "travel_m": 65.17,
+      "final": [
+        47.8,
+        7.21
+      ],
+      "checker": {
+        "max_crosstrack_m": 0.174,
+        "travel_m": 65.17
+      }
+    },
+    "1.5": {
+      "endpoint_m": 0.594,
+      "max_crosstrack_m": 0.354,
+      "time_s": 174.6,
+      "travel_m": 63.9,
+      "final": [
+        47.81,
+        7.21
+      ],
+      "checker": {
+        "max_crosstrack_m": 0.354,
+        "travel_m": 63.9
+      }
+    },
+    "2.5": {
+      "endpoint_m": 0.597,
+      "max_crosstrack_m": 0.698,
+      "time_s": 167.2,
+      "travel_m": 61.71,
+      "final": [
+        47.8,
+        7.24
+      ],
+      "checker": {
+        "max_crosstrack_m": 0.698,
+        "travel_m": 61.71
+      }
+    },
+    "4.0": {
+      "endpoint_m": 0.595,
+      "max_crosstrack_m": 1.097,
+      "time_s": 153.1,
+      "travel_m": 58.92,
+      "final": [
+        47.82,
+        7.36
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 58.92
+      }
+    },
+    "6.0": {
+      "endpoint_m": 0.6,
+      "max_crosstrack_m": 1.682,
+      "time_s": 141.7,
+      "travel_m": 56.49,
+      "final": [
+        47.81,
+        7.32
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.682,
+        "travel_m": 56.49
+      }
+    }
+  },
+  "sweep_goal_tol": {
+    "0.1": {
+      "endpoint_m": 0.095,
+      "max_crosstrack_m": 1.097,
+      "time_s": 157.1,
+      "travel_m": 59.42,
+      "final": [
+        48.31,
+        7.24
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 59.42
+      }
+    },
+    "0.25": {
+      "endpoint_m": 0.245,
+      "max_crosstrack_m": 1.097,
+      "time_s": 155.9,
+      "travel_m": 59.27,
+      "final": [
+        48.16,
+        7.28
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 59.27
+      }
+    },
+    "0.6": {
+      "endpoint_m": 0.595,
+      "max_crosstrack_m": 1.097,
+      "time_s": 153.1,
+      "travel_m": 58.92,
+      "final": [
+        47.82,
+        7.36
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 58.92
+      }
+    },
+    "1.0": {
+      "endpoint_m": 0.999,
+      "max_crosstrack_m": 1.097,
+      "time_s": 150.1,
+      "travel_m": 58.52,
+      "final": [
+        47.43,
+        7.44
+      ],
+      "checker": {
+        "max_crosstrack_m": 1.097,
+        "travel_m": 58.52
+      }
+    }
+  },
+  "bars": {
+    "baseline_misses_PN2_endpoint_gt_0p5": true,
+    "baseline_misses_PN4_crosstrack_gt_1p0": true,
+    "lookahead_only_fixes_crosstrack_not_endpoint": true,
+    "goal_tol_only_fixes_endpoint_not_crosstrack": true,
+    "both_pass_PN2_PN4_PN5_time_lt_180": true,
+    "frame_offset_worsens_endpoint_crosstrack_unchanged": true,
+    "slow_only_does_not_fix_crosstrack": true,
+    "checker_recount_ok": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true,
+  "reading": "Two separable causes in this instrument: lookahead corner-cutting drives crosstrack, terminal goal tolerance / frame offset drives endpoint; slowing alone fixes neither. Patch13 on the real stack should instrument both knobs separately before changing either.",
+  "fence": "Synthetic pure-pursuit instrument, desk-chosen path/parameters at plan-length scale only; not a reproduction of the Patch 12 run and no claim about its actual cause. Seat run is reproduction of this instrument."
+}

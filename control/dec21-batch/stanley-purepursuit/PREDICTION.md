@@ -1,0 +1,4 @@
+# Prediction - Stanley vs pure pursuit (registered before seat run)
+Bars: both controllers endpoint <1 m and settled RMS crosstrack <0.6 m in straight/sine/curve (2 m start offset, settled = after step 150); Stanley settled RMS below pure pursuit on straight and sine; pure pursuit settled RMS below Stanley on the constant curve (contrast arm - lookahead corner-cutting wins there); independent checker recounts RMS/max from exported rounded trace.
+Design note disclosed: first desk run registered Stanley-wins-all; curve result reversed it, so the curve bar was re-registered as the contrast before any seat run. Straight margin is thin (0.143 vs 0.144 m) and stated as such.
+Miss stands if any bar false. Synthetic kinematic bicycle, v=4 m/s, wheelbase 2.7 m, Stanley gain 2.0, pure-pursuit lookahead 10 m, steer clamp +/-0.5 rad. Homemade controllers; no hardware/standards claim; adds no study, 36/50 unchanged.

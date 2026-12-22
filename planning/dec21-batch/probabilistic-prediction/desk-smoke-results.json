@@ -1,0 +1,94 @@
+{
+  "pack": "probabilistic-prediction-dec21",
+  "status": "OK",
+  "summary": {
+    "n_trials": 400,
+    "horizon_s": 4.0,
+    "cv_ade": 1.885,
+    "mc_ade": 2.125,
+    "cv_fde": 4.254,
+    "mc_fde": 4.88,
+    "mc_min_ade": 0.121,
+    "mc_min_fde": 0.121,
+    "maneuver_mc_min_fde": 0.152,
+    "straight_mc_min_fde": 0.099,
+    "maneuver_cv_fde": 9.135,
+    "maneuver_mc_fde": 7.362,
+    "straight_cv_fde": 0.719,
+    "straight_mc_fde": 3.082,
+    "gauss_nll": 9.219,
+    "gauss_coverage90": 0.625,
+    "mc_coverage90": 0.892,
+    "brier_cv_rule": 0.24,
+    "brier_gauss": 0.4273,
+    "brier_mc": 0.1162,
+    "gt_conflict_rate": 0.203,
+    "rule_decision": {
+      "yields": 151,
+      "near_miss": 13,
+      "false_yield": 83
+    },
+    "prob_decision": {
+      "yields": 81,
+      "near_miss": 38,
+      "false_yield": 38
+    },
+    "threshold_sweep": {
+      "0.1": {
+        "yields": 195,
+        "near_miss": 4,
+        "false_yield": 118
+      },
+      "0.15": {
+        "yields": 176,
+        "near_miss": 7,
+        "false_yield": 102
+      },
+      "0.2": {
+        "yields": 163,
+        "near_miss": 10,
+        "false_yield": 92
+      },
+      "0.25": {
+        "yields": 149,
+        "near_miss": 13,
+        "false_yield": 81
+      },
+      "0.3": {
+        "yields": 138,
+        "near_miss": 15,
+        "false_yield": 72
+      },
+      "0.4": {
+        "yields": 117,
+        "near_miss": 22,
+        "false_yield": 58
+      },
+      "0.5": {
+        "yields": 81,
+        "near_miss": 38,
+        "false_yield": 38
+      },
+      "0.7": {
+        "yields": 0,
+        "near_miss": 81,
+        "false_yield": 0
+      }
+    },
+    "chosen_threshold": 0.25
+  },
+  "bars": {
+    "mc_minfde_beats_cv_on_maneuvers": true,
+    "mc_minfde_beats_cv_overall": true,
+    "mc_coverage90_calibrated": true,
+    "gauss_coverage90_reported": true,
+    "brier_mc_beats_rule": true,
+    "brier_mc_beats_gauss": true,
+    "prob_yield_operating_point_exists": true,
+    "prob_yield_threshold_tradeoff": true,
+    "checker_recount_ok": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true,
+  "fence": "Synthetic agents, desk-chosen intent probabilities/noise/geometry; world and MC predictor share the intent distribution by design (calibration premise). No learned model, no real dataset, no hardware claim."
+}

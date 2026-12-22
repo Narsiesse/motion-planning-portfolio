@@ -1,0 +1,75 @@
+{
+  "arms": {
+    "open_yard_grid": {
+      "reached": true,
+      "length_m": 61.53,
+      "min_clearance_m": 0.1,
+      "max_curvature_per_m": 0.651,
+      "final_heading_err_deg": 0.0,
+      "expansions": 643,
+      "compute_ms": 87.0,
+      "trace_points": 53
+    },
+    "open_yard_lattice": {
+      "reached": true,
+      "length_m": 60.0,
+      "min_clearance_m": 0.062,
+      "max_curvature_per_m": 0.196,
+      "final_heading_err_deg": 2.8,
+      "expansions": 576,
+      "compute_ms": 305.0,
+      "trace_points": 121
+    },
+    "narrow_gate_grid": {
+      "reached": true,
+      "length_m": 61.53,
+      "min_clearance_m": 1.928,
+      "max_curvature_per_m": 0.651,
+      "final_heading_err_deg": 0.0,
+      "expansions": 735,
+      "compute_ms": 176.3,
+      "trace_points": 53
+    },
+    "narrow_gate_lattice": {
+      "reached": true,
+      "length_m": 58.0,
+      "min_clearance_m": 0.884,
+      "max_curvature_per_m": 0.196,
+      "final_heading_err_deg": 2.8,
+      "expansions": 450,
+      "compute_ms": 150.4,
+      "trace_points": 117
+    },
+    "dock_turn_grid": {
+      "reached": true,
+      "length_m": 53.53,
+      "min_clearance_m": 0.1,
+      "max_curvature_per_m": 0.651,
+      "final_heading_err_deg": 0.0,
+      "expansions": 408,
+      "compute_ms": 54.6,
+      "trace_points": 45
+    },
+    "dock_turn_lattice": {
+      "reached": true,
+      "length_m": 52.0,
+      "min_clearance_m": 0.402,
+      "max_curvature_per_m": 0.196,
+      "final_heading_err_deg": 2.8,
+      "expansions": 734,
+      "compute_ms": 331.5,
+      "trace_points": 105
+    }
+  },
+  "bars": {
+    "all_reach": true,
+    "zero_collisions_checker": true,
+    "lattice_curvature_bounded_le_0.21": true,
+    "grid_curvature_sharper_every_scenario": true,
+    "lattice_final_heading_le_22.5deg": true,
+    "lattice_length_within_15pct_of_grid": true,
+    "lattice_length_le_grid_every_scenario": true
+  },
+  "prediction_pass": true,
+  "fence": "synthetic method reimplementation, forward-only primitives, chosen yard; not the Nav2 Smac plugin, no ROS/vehicle/hardware claim"
+}

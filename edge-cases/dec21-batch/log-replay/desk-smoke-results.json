@@ -1,0 +1,78 @@
+{
+  "build": "log-replay dec21",
+  "fence": "synthetic timestamped log replay; no real-log/hardware claim",
+  "seed": 20261221,
+  "log_events": 1804,
+  "log_sha256": "8830f32e133f9bc888b038b644be5cbc1f669af9e10a29121487501b3eea4909",
+  "arms": {
+    "nominal": {
+      "arm": "nominal",
+      "final_x_m": 59.91,
+      "final_v_mps": 0.0,
+      "accepted": {
+        "control": 801,
+        "localization": 401,
+        "perception": 401,
+        "planner": 201
+      },
+      "rejected": {},
+      "holds": 0
+    },
+    "jitter": {
+      "arm": "jitter",
+      "final_x_m": 59.9,
+      "final_v_mps": 0.0,
+      "accepted": {
+        "localization": 400,
+        "control": 743,
+        "perception": 400,
+        "planner": 200
+      },
+      "rejected": {
+        "control": 57
+      },
+      "holds": 0
+    },
+    "drop_burst": {
+      "arm": "drop_burst",
+      "final_x_m": 59.908,
+      "final_v_mps": 0.0,
+      "accepted": {
+        "control": 801,
+        "localization": 381,
+        "perception": 381,
+        "planner": 201
+      },
+      "rejected": {},
+      "holds": 5
+    },
+    "out_of_order": {
+      "arm": "out_of_order",
+      "final_x_m": 59.908,
+      "final_v_mps": 0.0,
+      "accepted": {
+        "control": 801,
+        "localization": 401,
+        "perception": 381,
+        "planner": 201
+      },
+      "rejected": {
+        "perception": 20
+      },
+      "holds": 0
+    }
+  },
+  "bars": {
+    "nominal_reaches": true,
+    "nominal_stopped": true,
+    "timestamps_preserved_nominal": true,
+    "jitter_reaches": true,
+    "drop_holds_and_recovers": true,
+    "out_of_order_rejected": true,
+    "out_of_order_reaches": true,
+    "traces_monotonic": true,
+    "log_streams_present": true
+  },
+  "prediction_pass": true,
+  "checker_pass": true
+}

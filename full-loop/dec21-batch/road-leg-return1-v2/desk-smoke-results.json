@@ -1,0 +1,71 @@
+{
+  "boundaries": {
+    "cruise_mps": 5.0,
+    "full_loop_claim_gate": "BLOCKED",
+    "graded_full_loop_model_m_unchanged": 9987.4,
+    "overlap_with_prev_tile_m": 0.0,
+    "overlap_with_yard_m": 0.0,
+    "prev_tile_nominal_end_xy": [
+      5065.5,
+      8.5
+    ],
+    "return_start_xy": [
+      5065.5,
+      12.5
+    ],
+    "tile_end": "return1/return2 interface at (4065.5, 12.5) heading west",
+    "tile_length_m_model_only": 1000.0,
+    "tile_start": "turnaround interface at (5065.5, 12.5) heading west",
+    "turnaround_gap_m_declared_not_driven": 4.0
+  },
+  "build": "road-leg-return1-v2 dec21",
+  "checker_pass": true,
+  "checks": {
+    "actors_in_world": true,
+    "astar_clean": true,
+    "boundaries_pinned": true,
+    "bridge_actors": true,
+    "cruise_5mps_lookahead_6m": true,
+    "hit_detected": true,
+    "proxy_cyclist_min_ge_2m": true,
+    "proxy_endpoint_le_1m": true,
+    "proxy_oncoming_min_ge_2m": true,
+    "proxy_ped_min_ge_2m": true,
+    "proxy_yield_occurred": true,
+    "proxy_zero_hits": true,
+    "sdf_xml_well_formed": true,
+    "spawn_tile_start": true,
+    "tile_length_1000m": true,
+    "unique_results_name": true
+  },
+  "lifecycle_log": [],
+  "note": "No ROS/Gazebo at desk; checker/actor/yield logic proxy only, grade (b). Seat run is the claim.",
+  "proxy": {
+    "actors": {
+      "aligned_samples": 2112,
+      "cyclist_min_m": 2.301,
+      "oncoming_min_m": 4.0,
+      "ped_min_m": 5.0
+    },
+    "astar_cells": 1001,
+    "astar_cost": 10008,
+    "checker": {
+      "blocked_hit_cells": [],
+      "blocked_hits": 0,
+      "end_xy": [
+        4065.739798657121,
+        12.499999939622457
+      ],
+      "endpoint_err_m": 0.24,
+      "max_crosstrack_m": 0.672,
+      "samples": 2112,
+      "start_xy": [
+        5065.5,
+        12.5
+      ],
+      "travelled_m": 999.84
+    },
+    "yield_s": 3.2
+  },
+  "status": "DESK_SELF_TEST_ONLY"
+}
