@@ -145,7 +145,7 @@ build VM, and cost a debugging round. It is harmless
 where it is not needed.)
 
 ```
-study "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu noble main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu noble main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
 ```
 
 ```
@@ -181,7 +181,7 @@ source /opt/ros/jazzy/setup.bash
 ```
 
 ```
-study $ROS_DISTRO && ros2 pkg list | wc -l
+echo $ROS_DISTRO && ros2 pkg list | wc -l
 ```
 
 Expected: `jazzy`, and a package count in the low

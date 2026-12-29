@@ -49,7 +49,7 @@ was translated.
                  mirror (why the core cells need no path edits).
     2  code      Environment probe: `!which python3.12` has no
                  Windows form -> `!py -3.12 --version`;
-                 `!nvidia-smi -L` kept. The `|| study` fallbacks
+                 `!nvidia-smi -L` kept. The `|| echo` fallbacks
                  dropped — cmd prints its own error, and cell 3
                  is the hard gate.
     4  code      Venv creation: `python3.12 -m venv /content/...`

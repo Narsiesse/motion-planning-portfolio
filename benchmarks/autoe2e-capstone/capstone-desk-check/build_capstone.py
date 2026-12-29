@@ -131,8 +131,8 @@ the driver in section 7.
 
 code(r"""import sys
 print("notebook kernel python:", sys.version.split()[0], "(report only - nothing installs here)")
-!which python3.12 || study "NO python3.12 on PATH"
-!nvidia-smi -L || study "NO GPU VISIBLE - stop and set Runtime > Change runtime type > GPU first"
+!which python3.12 || echo "NO python3.12 on PATH"
+!nvidia-smi -L || echo "NO GPU VISIBLE - stop and set Runtime > Change runtime type > GPU first"
 """)
 
 code(r"""import subprocess

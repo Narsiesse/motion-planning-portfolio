@@ -2,6 +2,8 @@
 
 New here? Start with MAP.md — every build and its relatives, one table.
 
+Build-out status: STAGE-LADDER.md — the 11-stage ladder, stage by stage.
+
 ## What this is
 
 A simulation motion-planning project built on one real, known yard

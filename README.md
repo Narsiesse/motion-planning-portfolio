@@ -1,15 +1,5 @@
 # Can It Fit? — Yard Planning and Validation
 
-**Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt — Faint, Still, Rare: night, winter, small animals (36 of 50).** 
-Release v1.0.1, archived at DOI: [10.5281/zenodo.25333962](https://doi.org/10.5281/zenodo.25333962)
-
-**Method — VRG: Verify, Reproduce, Grade.** Predictions are registered before a run, the run is reproduced, and the result is graded against the prediction — misses stand, and a fired gate is a finding, never a bypass. Every planner here is measured by an independent checker, not by its own output.
-
-Research note: `RESEARCH-NOTE.md` — headline intensity finding, quantified outcomes, dead ends.
-
-
-Verify the checker in minutes: `python3 benchmarks/fields2cover/turn_checker.py` (self-test: gentle arc PASS, tight arc FAIL at 2.00 m, straight PASS). Flagship checker: `planning/flagship-yard/cpp/checker-evaluator/`, tests `planning/flagship-yard/tests/test_frobi_checker.py`.
-
 New here? Start with `planning/flagship-yard/MAP.md` — every build and its relatives, one table.
 
 ## What this is
@@ -25,7 +15,7 @@ model disagrees with the measured yard, the model is fixed and the
 correction is kept in the record. The stack follows SEE → KNOW WHERE
 YOU ARE → DECIDE → DO; this repo covers DECIDE (the planner), its
 checker, the follower (DO), a behaviour layer, and a first
-localization layer (KNOW). It was not a random yard. I chose a
+localization layer (KNOW). It was not a random yard. We chose a
 bounded one on purpose — one geofenced yard — in the industry's
 term, a small operational design domain (ODD) — a problem small
 enough to build a planner against and check end to end.
@@ -47,7 +37,7 @@ disagreed with the yard, that experience let me say with complete
 conviction the planner was wrong — and the correction stayed in the
 record. The points come first, from the ground. The code follows.
 
-![The flagship yard round trip](flagship-route-gif-v25-legend-dec15.gif)
+![The flagship yard round trip](flagship-route-gif-v20-legend-dec11.gif)
 
 *A truck marker drives the round trip: out of the first yard from bay
 seven, along the fence road and the road between the yards to the
@@ -84,28 +74,10 @@ scale.*
   encounter (hold, horns, stop, walk over and talk). 75 of 75
   simulated encounters PASS. The standing rule is hard no-hit + wait:
   conflicts resolve by waiting, never by pricing a closer pass.
-- **Localization (KNOW), labelled by test** - five separate tests, LOC-A to LOC-E (table below; full record in `localization/LOCALIZATION-LABELS.md`). LOC-A yard estimator v5 (`planning/flagship-yard/python/localization-run2-v5.py`): max error 1.42 m, mean 0.30 m, final 0.07 m against ground truth, miss vs its own 1.0 m stretch bar standing. LOC-B offset injection, LOC-C GPS-outage EKF, LOC-D synthetic EKF and LOC-E particle filter are separate tests with separate bars - never combine their numbers with LOC-A.
-
-### Localization labels (LOC-A to LOC-E)
-
-No bare localization numbers. Every number carries label, build,
-bar, source, verdict. Five tests, five questions; combining them
-is the named error this table prevents.
-
-| Label | Test | Numbers | Bar | Verdict |
-|---|---|---|---|---|
-| LOC-A yard estimator v5 | Yard estimate vs taped/surveyed witnesses | max 1.42 m, mean 0.30 m, final 0.07 m | max <= 1.0 m stretch bar | MISS on max, stands |
-| LOC-B offset injection | Fixed shift injected into believed position | 0.30 m passes all directions; 1.42 m north pass, east/west/south fail | registered prediction | PASS; injected offset, not estimator error |
-| LOC-C GPS-outage EKF | Odometry EKF + gate vs raw GPS, scripted drift/stale/loss | 0 waits vs 22 raw, max moving error 0.62 m | max moving error <= 1.5 m, all 8 bars | PASS |
-| LOC-D synthetic EKF | EKF vs dead reckoning/GPS-only, synthetic unicycle | nominal RMS 0.212 m, dropout endpoint 0.171 m, gated outlier RMS 0.207 m | RMS < 0.5 m, dropout endpoint < 1.0 m | PASS |
-| LOC-E particle filter | Particle filter, synthetic landmark map | PF500 RMS 0.133 m, global PF2000 late RMS 0.111 m | registered RMS bars | PASS |
-
-Fences: LOC-A is measured yard geometry; LOC-B/C/D/E are
-simulation/model tests. No hardware claim. LOC-A miss does not
-contaminate LOC-C/D/E passes; they do not erase it. Count 36/50
-and graded loop 9,987.4 m unchanged. LOC-A/D source JSONs not
-yet filed: record-verified grade (b). LOC-B/C/E grade (a).
-Full record: `localization/LOCALIZATION-LABELS.md`.
+- **Localization (KNOW)** — `planning/flagship-yard/python/localization-run2-v5.py`: dead
+  reckoning corrected by position fixes, landmarks, a fence line, and
+  a two-line corridor. Adopted estimate (v5): max error 1.42 m, mean
+  0.30 m, final 0.07 m against ground truth.
 
 ## Areas
 
@@ -113,7 +85,7 @@ Full record: `localization/LOCALIZATION-LABELS.md`.
   yard planner, the Wiser build, and the chained loop (9,987.4 m,
   checker PASS).
 - **Perception** — `perception/` — the detector ladder
-  (`lidar-detector-ladder/`), the Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt edge-case programme
+  (`lidar-detector-ladder/`), the BIB edge-case programme
   (`bib-faint-still-rare/`), and the detection and transfer-learning
   studies: detector arms, calibration, conformal prediction, edge-case
   evaluation.
@@ -148,7 +120,7 @@ Full record: `localization/LOCALIZATION-LABELS.md`.
 - `docs/` — the working review questions, a plain-words definitions
   list, and the method statement.
 
-## C++ / ROS status (honest, as of Dec 18, 2026)
+## C++ / ROS status (honest, as of Nov 14, 2026)
 
 Builds exist **before** their teaching sessions, by design: each port
 was built and verified first; the explainer and accuracy review with
@@ -163,9 +135,9 @@ Python targets.
 | 1 | `planning/flagship-yard/cpp/run2-astar/` — yard A*, preset, back-up, exit | Exact (99/979, 27/342, 44/442, 142/1520, 74/832) | Built, verified. |
 | 2 | `planning/flagship-yard/cpp/checker-evaluator/` — footprint/articulation/grass/curb judge | Match to 6 decimals | Built, verified. |
 | 3 | `planning/flagship-yard/cpp/follower/` — look-ahead tracker | Match (biggest 3.77 m, final 0.21 m) | Built, verified. |
-| 4 | `planning/flagship-yard/cpp/localization-v5/` — LOC-A adopted yard estimator | Exact (max 1.42, mean 0.30, final 0.07) | Built, verified. |
+| 4 | `planning/flagship-yard/cpp/localization-v5/` — adopted estimator | Exact (max 1.42, mean 0.30, final 0.07) | Built, verified. |
 | 5 | `planning/flagship-yard/cpp/hybrid-astar/` — Hybrid A*, both variants | Output byte-for-byte identical | Built, verified. |
-| 6 | `planning/flagship-yard/ros/ros2-frobi/` — ROS 2 planner + checker nodes | Compiled and running on a VM (ROS 2 Jazzy); plan-check loop verified in Gazebo | Built, verified. Nav2 Smac Hybrid A* benchmarked Dec 14 (FAIL 0.43 m short, same checker); broader integration in progress. |
+| 6 | `planning/flagship-yard/ros/ros2-frobi/` — ROS 2 planner + checker nodes | Compiled and running on a VM (ROS 2 Jazzy); plan-check loop verified in Gazebo | Built, verified. Nav2 integration in progress. |
 | 7 | `planning/flagship-yard/cpp/behaviour-tree/` — decision-tree decider | Exact (75/75 PASS) | Built, verified. |
 | 8 | `planning/flagship-yard/cpp/standing-lines/` — both standing exit lines, graded | Exact match, both lines | Built, verified. |
 
@@ -190,7 +162,14 @@ result is graded against the prediction, and misses stand. A fired gate
 is a finding, never a bypass. Per-change records carry the requirement,
 the prediction, the change, the result, the test, the assistance, and
 the limit. Method documents
-live in `docs/`.
+live in `docs/` — the build method itself is written up in
+`docs/docs-first-build-method.md`, and a worked VRG case study
+(two seats, one DDS wall, cell-for-cell agreement) is in
+`docs/wsl2-two-vms-seam-solve.md`. The MineLoop S2 verification
+exhibits — the tau measurement, the 2×2 before-cells, the inflation
+replay, the living defect log, the checker charter, the dimension
+audit, and the separated 12 m learning set — live in
+`planning/mineloop-s2/`.
 
 *Built with AI assistance (Beulah), directed, run, and reviewed by Narsiesse — assistance labelled openly, per his standing rule.*
 
@@ -259,18 +238,11 @@ Verification grades: (a) ran here, output in hand; (b) pieces checked, seam unte
   0.5631 vs the 0.80 bar.
 - CADC frozen-test trip — (a): graded on the frozen test split, once.
 
-### Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt — `perception/bib-faint-still-rare/`
-
-*Faint, Still, Rare: night, winter, small animals.*
+### BIB — Faint, Still, Rare — `perception/bib-faint-still-rare/`
 
 An edge-case detection research programme: can a detector be made to see
 the faint, the still, and the rare — the animal at the roadside at night —
 when the benchmark corpora barely contain the class?
-36 of 50 graded. Headline intensity result: Paired ablation on identical actor placements: vehicle coincident share 22/480 live → 276/480 muted → 372/480 zeroed; Wilson 95% intervals non-overlapping, Cohen's h 1.29–1.72; leakage audit 75 drives, zero duplicates.
-Pedestrians barely moved on mute (9/330 → 15/330). Intervals are
-reported descriptively — paired cluster bootstrap by frame is the
-named formal upgrade. Full statistics in
-`RESEARCH-NOTE.md`.
 
 - Arm 1 (residual presence, GAP) — (a). Arm 2 (persistence) — (a).
   Arm 3 / Stage 3 (residual persistence) — (a) **as a graded negative**,
@@ -299,7 +271,7 @@ named formal upgrade. Full statistics in
 
 ## Why this problem, why this method
 
-Breadth chose the problem; constraints produce the proof. My path here sampled widely before it specialized — a Four-Year General BA in English Language and Literature (University of Waterloo, 2004), construction, then years driving fuel trucks on night roads. That sampling is why this portfolio aims where it does: winter, night, and wildlife edge cases are a wicked learning environment in David Epstein's sense (*Range*, 2019) — rules shift, feedback is noisy, and narrow drilling builds certainty without skill. The faint, still, rare animal at the roadside is visible first from the driver's seat; the programme exists because the road showed the problem before the benchmarks did.
+Breadth chose the problem; constraints produce the proof. My path here sampled widely before it specialized — a Four-Year General BA in English Language and Literature (University of Waterloo, 2004), construction, then years driving fuel trucks on night roads. That sampling is why this portfolio aims where it does: winter, night, and wildlife edge cases are a wicked learning environment in David Epstein's sense (*Range*, 2019) — rules shift, feedback is noisy, and narrow drilling builds certainty without skill. The faint, still, rare animal at the roadside is visible first from the driver's seat; the BIB programme exists because the road showed the problem before the benchmarks did.
 
 The proof side runs on constraints, deliberately (David Epstein, *Inside the Box*, 2026): predictions registered before runs, frozen tests, named gates, one variable per change. Each build precludes the familiar path and promotes a specific new rule, so the search is forced rather than habitual. Grades stand as graded; the count is whatever is finished — 36 of 50 studies graded, the programme in progress, holes named rather than hidden. Breadth never substitutes for the depth gate; it selects the problem, and VRG supplies the evidence.
 

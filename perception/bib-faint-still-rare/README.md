@@ -1,6 +1,4 @@
-# Rule of Nines: Finding the Long Tail of Grau KITTI on Grey Asphalt
-
-*Faint, Still, Rare: night, winter, small animals*
+# BIB — Faint, Still, Rare
 
 Fifty methods, one problem: a LiDAR detector that performs on ordinary winter traffic can still miss the objects that matter most — the faint, the still, and the rare. A dark vehicle at night. A pedestrian with almost no returns. An animal at the edge of the road in falling snow. This programme takes fifty published and classical methods for finding such objects, one at a time, and puts each one on real winter driving data (the CADC dataset) behind a PointPillars-class detector: a prediction pre-registered, the run itself, and a grade read against that prediction, with the verdict printed either way.
 
@@ -16,7 +14,7 @@ The ledger below lists all fifty: what each method is, what state it is in, and 
 
 ## Programme status
 
-![Programme status](bib50-scorecard-dec10.png)
+![BIB50 programme status](bib50-scorecard-dec10.png)
 
 *The 50-study programme as pictured at Dec 10, 2026; the ledger
 below is the current count.
@@ -127,23 +125,6 @@ sim-to-real gap; for pedestrians it is not the binding constraint —
 returns and placement are.
 Source: study 20 build note, Q4 diagnostic, seat run 20261210-084822
 (60 labelled sim frames, Q1 matcher at the 0.30 floor).*
-
-Statistics layer (Dec 16, 2026, computed from the record's own
-denominators): Paired ablation on identical actor placements: vehicle coincident share 22/480 live → 276/480 muted → 372/480 zeroed; Wilson 95% intervals non-overlapping, Cohen's h 1.29–1.72; leakage audit 75 drives, zero duplicates.
-Detail: vehicles 22/480 live (Wilson 95% interval
-0.030–0.068), 276/480 muted (0.530–0.618), 372/480 zeroed
-(0.736–0.810) — intervals non-overlapping, Cohen's h 1.29–1.72.
-Pedestrians 9/330 → 15/330 muted (intervals overlapping, h = 0.10)
-and 34/330 zeroed — the asymmetry quantified. Grey-cat suppression
-13/13 in its case series (exact interval 0.753–1.000; the claim
-stays "13 of 13 in this case"). Study 35 camera recovery
-1,797/4,649 = 38.65% (interval 37.3–40.1%). Fence: the same
-actors/boxes repeat across arms and cluster by frame/drive, so
-these intervals are a descriptive uncertainty floor, not an
-independent-sample test; paired McNemar / cluster bootstrap by
-frame or drive, on per-box outcomes, is the formal upgrade.
-Comparison families are declared before testing (intensity family:
-4 comparisons, Bonferroni α = 0.0125 if p-values are computed).
 
 ![xyz-only retrain, registered bands](bib20-xyzonly-bands.png)
 

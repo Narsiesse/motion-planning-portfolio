@@ -1,4 +1,4 @@
-# Fields2Cover / Fields2Benchmark — Turn-Feasibility Grading (Showpiece, Staged)
+# Fields2Cover / Fields2Benchmark — Turn-Feasibility Grading
 
 
 ---
@@ -212,13 +212,20 @@ vehicle: a geometrically complete path is drivable only for the
 vehicle it was planned for. The animation reproduces the Nov 17 v8
 run digit for digit.*
 
+v2.1.1 (git tag, not on PyPI) rerun Dec 14: 8,341 / 1,162.8 /
+2.00 — digit for digit.
+
 ## What is scaffold-only / not yet done
 
-- **No real Fields2Cover path has been graded yet.** The install
-  blocker above stopped the pipeline before any library call. The
-  Fields2Cover branch of the starter/notebook is written defensively
-  from the official 2.1.1 documentation and is **untested against a
-  live install**.
+- **A real Fields2Cover path has been graded.** The Nov 16 install
+  blocker above was closed on Nov 17: the v8 notebook installed
+  fields2cover 2.1.0, planned the 120 m × 80 m field through
+  `planCovPath`, and the checker graded the library's own path —
+  8,341 points, 1,162.8 m, worst turn radius 2.00 m (the coverage
+  run of record above). The Dec 14 rerun on the v2.1.1 git tag
+  reproduced those numbers digit for digit. The synthetic path
+  remains in the notebook as a labelled scaffold section only; it
+  is not a Fields2Cover result and is never graded as one.
 - The scale-up harness is a scaffold: it runs on synthetic fields so
   the verdict-table shape is proven. The benchmark loader is a stub.
 - Coverage is a rough swath-width × length estimate, not the library's
@@ -226,29 +233,34 @@ run digit for digit.*
 
 ## TO-VERIFY (against a live install / the benchmark, at review)
 
-1. **F2CPath point extraction.** The tutorials do not show how to read
-   (x, y) points back out of a path object. The starter tries the
-   documented `saveToFile("path.csv")` route first, then several
-   plausible state accessors, and reports which worked. CSV column
-   layout is likewise unverified.
-2. **In-code Field construction.** `f2c.Cells(f2c.Cell(f2c.LinearRing(
-   f2c.VectorPoint([...]))))` is verified from the objective-functions
-   tutorial, but wrapping Cells in an `F2CField` (`f2c.Field(cells)` /
-   `setField`) is not shown there — the starter tries both, then the
-   documented `f2c.Random(42).generateRandField(...)` as a labelled
-   last resort.
+1. **F2CPath point extraction — resolved Nov 17.** Points are read
+   straight off the path object: `path.getStates()`, each state's
+   `point.getX()` / `point.getY()`. The `saveToFile` fallback writes
+   eight space-separated numbers per state; a comma-splitting parser
+   silently drops every row, which is how the first live run still
+   printed the synthetic fallback. Both facts are recorded in the
+   v8 notebook.
+2. **In-code Field construction — resolved Nov 17.** The v8
+   notebook builds the field in code
+   (`Cells(Cell(LinearRing(VectorPoint([...]))))`, wrapped in
+   `f2c.Field`) and plans it live. One correction from that run:
+   `planCovPath`'s third argument is `local_crs` — a local metre
+   grid must pass `True`, or the library attempts a UTM conversion
+   and refuses.
 3. **Module class names.** The modular pipeline names in the tutorials
    (`HG_Const_gen`, `SG_BruteForce`, `RP_Snake`, `PP_PathPlanning`,
    `PP_DubinsCurves`) come from the tutorial pages; the API "is still
    evolving" per the project itself. This build deliberately uses the
    Quick Start's `planCovPath` instead, which the current docs present
    as the stable high-level call.
-4. **Version gap.** PyPI served 2.1.0 (source) while the docs are at
-   2.1.1 — recheck which version a Colab install gets.
-5. **Colab install.** Whether the docs' `apt` system packages are
-   sufficient in Colab for the source build (and how long it takes)
-   is untested. OR-tools in particular is a Fields2Cover dependency
-   per the docs and may be the slow/fragile part.
+4. **Version gap — resolved Dec 14.** PyPI served 2.1.0 (source)
+   while the docs are at 2.1.1. The v2.1.1 git tag was installed
+   and rerun Dec 14; it reproduces the pinned run digit for digit
+   (see the coverage run of record above).
+5. **Colab install — resolved Nov 17, rerun Dec 14.** The authors'
+   apt recipe plus the pinned install runs in Colab: 2.1.0 from
+   PyPI for the Nov 17 run of record, and the v2.1.1 git tag for
+   the Dec 14 rerun, which reproduced it digit for digit.
 6. **Benchmark access.** Fields2Benchmark's field files, their format,
    and any official loader were not verified in the staged research —
    the loader in the scaffold is a stub until that is checked.
@@ -259,12 +271,8 @@ run digit for digit.*
 
 ## Next step when this is reviewed
 
-Fix the install route first (system dependencies, then
-`pip install fields2cover` — Colab is the intended venue), run the
-starter for real, and see which extraction route in TO-VERIFY #1
-actually works. Only then does the first real grade exist, and only
-after the one-field grade is explained back does the 350-field
-scale-up mean anything.
-
-
-**Update Dec 14, 2026:** Fields2Cover v2.1.1 (git tag) rerun reproduced pinned numbers digit-for-digit — 8,341 points, 1,162.8 m, worst turn radius 2.00 m. No drift.
+The one-field grade exists and reproduces across versions. The
+next step is the scale-up: verify the benchmark loader
+(TO-VERIFY #6), then grade generated paths across the benchmark
+fields and report how often the geometrically best path is the
+drivable one.

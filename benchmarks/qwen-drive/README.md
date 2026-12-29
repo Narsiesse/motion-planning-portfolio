@@ -71,8 +71,8 @@ No other benchmark in the ledger is known at staging to carry this specific judg
 - Canonical repo, as reported: `github.com/QwenLM/Qwen-Drive-1.0` — **TO-VERIFY**.
   - What a builder text-fetch actually found on 2026-11-16: a search result and then a page fetch for that address returned a public repo page with that name, an Apache-2.0 licence label, a README whose planning table matches the as-reported NAVSIM / WOD-E2E figures in the ledger above, a model layout listing the VLM directory plus planner and perception subfolders at the as-reported sizes, and a "GPU with 24 GB+ recommended" install note.
   - What that does **not** establish: that we have cloned it, read the licence file itself, verified checkpoint files / hashes / sizes on Hugging Face, or reproduced anything. All of that remains Steps 1–2, done together on review — so the ledger status stays **verified_by_us = no**.
-- Mirror, as reported: `github.com/drivetstudydyssey-tech/qwen-drive-1.0` — **TO-VERIFY, sighting only**.
-  - What a builder search actually found on 2026-11-16: only a search-index entry under a near-identical name (`drivetstudydyssey-tech/Qwen-Drive-1.0`), with a different commit and a later creation date than the canonical address above. The mirror page itself was not opened / fetched in this staging build.
+- Mirror, as reported: `github.com/drivetechodyssey-tech/qwen-drive-1.0` — **TO-VERIFY, sighting only**.
+  - What a builder search actually found on 2026-11-16: only a search-index entry under a near-identical name (`drivetechodyssey-tech/Qwen-Drive-1.0`), with a different commit and a later creation date than the canonical address above. The mirror page itself was not opened / fetched in this staging build.
   - Treat the mirror as **not a source**. Do not download weights or code from a mirror when a canonical repo is the thing to verify.
 
 No URL in this file was fabricated: both addresses above are the ones supplied in the research brief, and the notes above record only what the fetch / search actually returned.
