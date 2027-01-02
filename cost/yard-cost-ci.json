@@ -1,0 +1,32 @@
+{
+ "astar_plan": {
+  "n": 100,
+  "mean_ms": 20.0645,
+  "median_ms": 19.4395,
+  "p95_ms": 24.1895,
+  "mean_ci95_ms": [
+   19.7288,
+   20.4575
+  ]
+ },
+ "check_path_segment": {
+  "n": 800,
+  "mean_ms": 0.0323,
+  "median_ms": 0.033,
+  "p95_ms": 0.088,
+  "mean_ci95_ms": [
+   0.0301,
+   0.0346
+  ]
+ },
+ "check_path_full": {
+  "n": 100,
+  "mean_ms": 0.1416,
+  "median_ms": 0.135,
+  "p95_ms": 0.1573,
+  "mean_ci95_ms": [
+   0.1387,
+   0.1456
+  ]
+ }
+}
