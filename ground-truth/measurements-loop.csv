@@ -1,0 +1,15 @@
+item,value,unit,method,note,record_date
+Outbound gate leg,5.1,km,vehicle trip meter,9 min - 0.8 kWh - 164.9 Wh/km,2026-12-20
+Return gate leg,5.1,km,vehicle trip meter,8 min - 0.7 kWh - 138.8 Wh/km,2026-12-20
+Return leg - lit pedestrian crosswalk,2.2,km from the far gate,driver callout against the trip meter,feature distance on the return leg,2026-12-20
+Return leg - dynamic speed sign,4.1,km from the far gate,driver callout against the trip meter,feature distance on the return leg,2026-12-20
+Return leg - lit intersection,4.4,km from the far gate,driver callout against the trip meter,feature distance on the return leg,2026-12-20
+Return leg - bus stop,4.7,km from the far gate,driver callout against the trip meter,feature distance on the return leg,2026-12-20
+Model road leg,4.60,km,segment-sum estimate inside the graded model,the trip meters corroborate about 5.06 km a leg - a correction of roughly +460 to 500 m a leg is flagged in the record and not silently applied,2026-12-20
+Loop measurement - outbound,5.6,km,vehicle trip meter,zeroed just before the far site's driveway turn-in,2026-12-25
+Loop measurement - return,5.1,km,vehicle trip meter,read at the far gate on entry,2026-12-25
+Loop measurement - driven total,10.7,km,sum of the two driven legs,,2026-12-25
+Loop measurement - his correction,+200,m,his ruling,applied to the driven figure,2026-12-25
+Measured loop - adopted,10903.5,m,average of his corrected 10900 m and the desk's 10907 m,adopted by his ruling - both parents kept in the record,2026-12-25
+Graded model loop,9987.4,m,the model as built and graded,never blended with the measured figure - model metres do not upgrade a measured claim,standing
+Yard stages,787.4,m,graded record,the yard portion of the chained loop,standing

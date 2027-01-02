@@ -1,0 +1,7 @@
+segment,measured,unit,as_taped,note,record_date
+Exit side - inside of curb to concrete post base,4.55,m,367 + 88 cm,taped on the ground at the post station,2026-11-14
+Entry side - inside of curb to concrete post base,5.67,m,367 + 200 cm,taped on the ground at the post station,2026-11-14
+The post itself - closed gate to its furthest-in part,4.54,m,366 + 88 cm,taped on the ground at the post station,2026-11-14
+Total clear width at the post station,10.22,m,sum of the three taped segments,supersedes the modelled post and corridor figures at this station,2026-11-14
+Model lane spacing at the same station,4.49,m,model figure,the model's gate cross-section is compressed against the tape,2026-11-14
+Corridor width,8.2,m,standing figure,a separate width - not the post station - and not to be conflated with it,2026-11-14

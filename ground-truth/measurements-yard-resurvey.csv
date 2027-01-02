@@ -1,0 +1,10 @@
+quantity,original_model,resurvey_measured,unit,method,record_date
+Lot outline,226 x 83 rectangle,"trapezoid - north edge falls away at roughly y = 84 - 0.21x in model coordinates",m,map-image outline vs measurement off his marked-up satellite photo,2026-11-13
+Grass cells in the as-built model,9141 counted (default fill where the model named nothing),none in front of the bays - one open paved lot,cells,model cell census vs resurvey finding,2026-11-13
+Paved cells in the as-built model,8836 counted,one open paved lot about 70 m deep in front of the bays,cells,model cell census vs resurvey finding,2026-11-13
+Depth - building face to stop point,34,about 44,m,model vs photo measurement anchored on his marked points,2026-11-13
+Building face length,not separately measured,about 75,m,photo measurement,2026-11-13
+Bay pitch,assumed,4,m,measured from the staging row's spacing,2026-11-13
+Entrance drive width,a 4 m lane drawn across the yard,about 7-8,m,photo measurement,2026-11-13
+Photo survey scale,not applicable,0.0638 m/px - from 8 trailer tops (median 253 px = 16.15 m),m/px,photo calibration,2026-11-13
+Photo placement tolerance,not applicable,about +/-3 to 5,m,stated with the resurvey - a survey draft is not a witness,2026-11-13
