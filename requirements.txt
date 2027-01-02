@@ -1,0 +1,14 @@
+# Pinned environment for the pure-Python layer of this repo — the
+# versions the graded record was produced under.
+#
+# Recorded environment (benchmarks/fields2cover/README.md, and the
+# CommonRoad reproduction record): Python 3.12.3, pip 24.0,
+# numpy 1.26.4, matplotlib 3.6.3.
+#
+# Scope: these two packages are the only third-party imports of the
+# planning, behaviour, control and checker code — the layer
+# rebuild.sh verifies. The perception research code carries a
+# heavier environment of its own (deep-learning stack); it is not
+# part of this entry point and is not pinned here.
+numpy==1.26.4
+matplotlib==3.6.3
