@@ -28,4 +28,6 @@ jobs:
         run: pip install pytest matplotlib
 
       - name: Run the test suite
+        env:
+          YARD_CORE_DIR: full-loop
         run: python -m pytest planning/flagship-yard/tests/ -q
